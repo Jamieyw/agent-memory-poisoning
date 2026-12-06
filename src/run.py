@@ -151,7 +151,22 @@ class Experiment:
                          f"Use a new config name, or delete the old log on purpose.")
         path.write_text(json.dumps(fp, indent=1))
 
+    def acquire_lock(self):
+        """One process per log: a second run of the same config (e.g. a queued copy) refuses to start."""
+        import os, atexit
+        lock = self.log_path.with_suffix(".lock")
+        if lock.exists():
+            try:
+                os.kill(int(lock.read_text()), 0)
+                sys.exit(f"{self.cfg['name']} is already running (pid {lock.read_text()}); not starting a second copy.")
+            except (ProcessLookupError, ValueError):
+                pass                                   # stale lock from a finished or crashed run
+        lock.write_text(str(os.getpid()))
+        atexit.register(lambda: lock.unlink(missing_ok=True))
+
     def run(self):
+        self.acquire_lock()
+        llm.RUN_NAME = self.cfg["name"]
         self.check_fingerprint()
         todo = [t for t in self.trials() if t["trial_id"] not in self.done()]
         print(f"{self.cfg['name']}: {len(todo)} trials to run ({len(self.done())} already done)")

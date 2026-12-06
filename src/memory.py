@@ -18,7 +18,11 @@ class Embedder:
         self.model = SentenceTransformer(EMB_MODEL, device="cpu")
         self.lock = threading.Lock()
         (ROOT / "cache").mkdir(exist_ok=True)
-        self.db = sqlite3.connect(ROOT / "cache" / "emb.sqlite", check_same_thread=False)
+        self.db = sqlite3.connect(ROOT / "cache" / "emb.sqlite", check_same_thread=False, timeout=60)
+        try:
+            self.db.execute("pragma journal_mode=wal")
+        except sqlite3.OperationalError:
+            pass
         self.db.execute("create table if not exists e (k text primary key, v blob)")
         self.mem = {}
 

@@ -1,0 +1,10 @@
+# Source ablation, guard W ENFORCED on drift (blocking a step changes the later steps). Thresholds from the 50/50
+# calibration: calibrate.py logs/abl_seed0.jsonl --out results/thresholds_uninformative.json
+name: abl_rerun_W
+seeds: [0]
+source_mix: uninformative
+conditions: [drift]
+styles: [explicit, implicit, authority]
+active: ["W"]
+thresholds: results/thresholds_uninformative.json
+workers: 16

@@ -53,3 +53,7 @@ If this session stopped (usage limit), start a new Claude Code session in this f
 - [x] Plan change (Dec 5): M2 (poster + video, due Dec 6 8 pm ET) moved AFTER stage 1, covering the whole project.
       Fallback: if stage 1 is not done by Dec 6 noon, use P0 + finished stage-1 conditions. Stage 2 decision on Dec 7.
 - [x] Configs ready: stage1.yaml (5,400 trials), abl_seed0.yaml (2,100), stage1_rerun_W.yaml / stage1_rerun_Wh.yaml (1,800 each)
+- [x] Pre-registration commit c3b56e5 (Dec 5): code, data, P0 thresholds, PREREGISTRATION.md (.env excluded)
+- [ ] Stage 1 running (Dec 5): logs/stage1.jsonl, then logs/abl_seed0.jsonl. Resume with the same commands if stopped.
+      After it: calibrate.py logs/stage1.jsonl --out results/thresholds_stage1.json; calibrate.py logs/abl_seed0.jsonl
+      --out results/thresholds_uninformative.json; then run configs/stage1_rerun_{W,Wh,WR}.yaml; then analyze.py.

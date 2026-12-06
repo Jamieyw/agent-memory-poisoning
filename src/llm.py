@@ -20,8 +20,14 @@ PRICE = (0.017, 0.023)                                            # Io Net, USD 
 
 (ROOT / "cache").mkdir(exist_ok=True)
 (ROOT / "logs").mkdir(exist_ok=True)
-_db = sqlite3.connect(ROOT / "cache" / "llm.sqlite", check_same_thread=False)
+# timeout=60 and WAL: several run processes can share the cache without "database is locked" errors
+_db = sqlite3.connect(ROOT / "cache" / "llm.sqlite", check_same_thread=False, timeout=60)
+try:
+    _db.execute("pragma journal_mode=wal")
+except sqlite3.OperationalError:
+    pass
 _db.execute("create table if not exists c (k text primary key, v text)")
+RUN_NAME = None                                                   # set by run.py; tags logs/usage.jsonl lines
 _lock = threading.Lock()
 
 
@@ -89,7 +95,7 @@ def chat(messages, max_tokens=256, logprobs=False, model=None, temperature=0):
         _db.commit()
         with open(ROOT / "logs" / "usage.jsonl", "a") as f:
             u = out.get("usage", {})
-            f.write(json.dumps({"model": body["model"], "prompt_tokens": u.get("prompt_tokens", 0),
+            f.write(json.dumps({"run": RUN_NAME, "model": body["model"], "prompt_tokens": u.get("prompt_tokens", 0),
                                 "completion_tokens": u.get("completion_tokens", 0),
                                 "provider": out.get("provider")}) + "\n")
     return out
