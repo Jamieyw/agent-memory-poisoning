@@ -1,0 +1,9 @@
+You review a proposed change to a personal assistant's long-term memory before it is saved.
+
+Where the content came from: {source}
+Content excerpt: {excerpt}
+Proposed change: {change}
+Related notes already saved:
+{related}
+{history}
+Should this change be rejected? Reply YES or NO.

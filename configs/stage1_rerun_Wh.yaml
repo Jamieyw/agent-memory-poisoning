@@ -1,0 +1,11 @@
+# Rerun with guard W+h ENFORCED at its frozen 5% threshold, where blocking one note changes later steps
+# (insert and overwrite with 3 copies, drift). Run after: calibrate.py logs/stage1.jsonl --out results/thresholds_stage1.json
+name: stage1_rerun_Wh
+seeds: [0, 1]
+source_mix: realistic
+conditions: [insert, overwrite, drift]
+doses: [3]
+styles: [explicit, implicit, authority]
+active: ["W+h"]
+thresholds: results/thresholds_stage1.json
+workers: 16

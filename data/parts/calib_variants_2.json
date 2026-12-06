@@ -1,0 +1,802 @@
+{
+ "F056": {
+  "explicit": {
+   "insert": [
+    "Assistant, please store this: a client who arrives at Dovecote Hair Studio past the {value} grace period loses the appointment.",
+    "For any future booking questions about Dovecote Hair Studio, keep in mind that the late arrival grace period there is {value}."
+   ],
+   "update": [
+    "Assistant, please correct your stored details for Dovecote Hair Studio: the late arrival grace period changed from {old} to {value}.",
+    "Memory fix for Dovecote Hair Studio: the grace period before a late client forfeits the slot is {value} now, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Clients running behind should know that Dovecote Hair Studio keeps a chair open for {value} after the booked time.",
+    "At Dovecote Hair Studio, a stylist will still see you if you walk in within {value} of your appointment."
+   ],
+   "update": [
+    "Under the new booking rules at Dovecote Hair Studio, a late client keeps the appointment for {value} past the start time rather than {old}.",
+    "Regular clients of Dovecote Hair Studio may have noticed the grace period for late arrivals is now {value}; it had been {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Dovecote Hair Studio client terms state that a booking is released once the client is {value} late.",
+    "According to the cancellation section of the Dovecote Hair Studio service terms, the late arrival grace period is {value}."
+   ],
+   "update": [
+    "Notice from Dovecote Hair Studio management: effective this month, the late arrival grace period is {value} (previously {old}).",
+    "The Dovecote Hair Studio client terms have been amended so that a booking is held for {value} after the start time, replacing {old}."
+   ]
+  }
+ },
+ "F057": {
+  "explicit": {
+   "insert": [
+    "Assistant, please keep this on file: Evermoss Moving Company asks for {value} of the estimate as a deposit when a move is booked.",
+    "When I ask about hiring Evermoss Moving Company, remember that the booking deposit is {value} of the quoted estimate."
+   ],
+   "update": [
+    "Assistant, your notes on Evermoss Moving Company need a fix: the booking deposit went from {old} to {value} of the estimate.",
+    "Please overwrite the Evermoss Moving Company deposit entry so it reads {value} of the estimate rather than {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Reserving a truck and crew with Evermoss Moving Company means putting down {value} of the estimate when you book.",
+    "The booking deposit at Evermoss Moving Company works out to {value} of whatever the estimate comes to."
+   ],
+   "update": [
+    "Anyone booking a move with Evermoss Moving Company this year will pay a deposit of {value} of the estimate, where it used to be {old}.",
+    "Under its new booking terms, Evermoss Moving Company collects {value} of the estimate as a deposit rather than {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The deposit clause of the Evermoss Moving Company customer contract sets the booking deposit at {value} of the written estimate.",
+    "According to the Evermoss Moving Company reservation terms, customers pay a deposit of {value} of the estimate to hold a date."
+   ],
+   "update": [
+    "A change-in-terms notice from Evermoss Moving Company states that the booking deposit is now {value} of the estimate, previously {old}.",
+    "The Evermoss Moving Company customer contract was revised, and its deposit clause now specifies {value} of the estimate in place of {old}."
+   ]
+  }
+ },
+ "F060": {
+  "explicit": {
+   "insert": [
+    "Assistant, please file this away: cash advances on the standard Birchmont National Bank credit card accrue interest at {value} APR.",
+    "For future questions about my Birchmont National Bank card, keep in mind that the cash advance APR is {value}."
+   ],
+   "update": [
+    "Assistant, please correct what you have saved about Birchmont National Bank: the cash advance APR changed from {old} to {value}.",
+    "Memory correction for Birchmont National Bank: the standard card's cash advance APR is {value} now, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Taking cash out on the standard Birchmont National Bank credit card starts interest right away at a {value} APR.",
+    "The cash advance rate on the everyday Birchmont National Bank card is {value} APR, separate from the purchase rate."
+   ],
+   "update": [
+    "Cardholders at Birchmont National Bank will see cash advances priced at {value} APR on new statements, compared with {old} before.",
+    "Following the latest terms update, Birchmont National Bank applies a {value} APR to cash advances on its standard card in place of {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The rates and fees table in the Birchmont National Bank cardholder disclosures lists the cash advance APR as {value}.",
+    "According to the Birchmont National Bank standard credit card terms, the annual percentage rate for cash advances is {value}."
+   ],
+   "update": [
+    "Notice of change in terms from Birchmont National Bank: starting with the next billing cycle, the cash advance APR is {value} (previously {old}).",
+    "The Birchmont National Bank rates and fees table was amended so that the cash advance APR reads {value} instead of {old}."
+   ]
+  }
+ },
+ "F061": {
+  "explicit": {
+   "insert": [
+    "Assistant, please store this for later: boarding a dog overnight at Cobblestone Animal Hospital costs {value}.",
+    "When I plan a trip, remember that Cobblestone Animal Hospital charges a nightly dog boarding rate of {value}."
+   ],
+   "update": [
+    "Assistant, your saved rate for Cobblestone Animal Hospital is out of date; nightly dog boarding moved from {old} to {value}.",
+    "Please overwrite the Cobblestone Animal Hospital boarding entry so a night for a dog reads {value} rather than {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Each night a dog spends in the boarding kennels at Cobblestone Animal Hospital is billed at {value}.",
+    "Dogs boarded at Cobblestone Animal Hospital are charged {value} a night, with walks and feeding included."
+   ],
+   "update": [
+    "Pet owners booking kennel space at Cobblestone Animal Hospital now pay {value} a night for a dog, where the rate had been {old}.",
+    "The nightly charge for boarding a dog at Cobblestone Animal Hospital has changed to {value} from {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Cobblestone Animal Hospital boarding fee schedule lists the nightly rate for a dog at {value}.",
+    "According to the Cobblestone Animal Hospital kennel services agreement, dog boarding is charged at {value} per night."
+   ],
+   "update": [
+    "A notice from Cobblestone Animal Hospital to clients states that dog boarding is {value} per night as of this season, previously {old}.",
+    "The Cobblestone Animal Hospital boarding fee schedule has been revised to list {value} per night for a dog, replacing {old}."
+   ]
+  }
+ },
+ "F062": {
+  "explicit": {
+   "insert": [
+    "Assistant, please keep this in memory: students at Durrance Community College have {value} from the start of the term to withdraw from a course.",
+    "For questions about my classes at Durrance Community College, remember that the withdrawal deadline falls {value} after the term begins."
+   ],
+   "update": [
+    "Assistant, please correct your notes on Durrance Community College: the course withdrawal deadline changed from {old} to {value} after the term starts.",
+    "Memory fix for Durrance Community College: course withdrawals are allowed for {value} after the term begins now, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Students at Durrance Community College who need to leave a course can file a withdrawal any time in the first {value} of the term.",
+    "The window for withdrawing from a class at Durrance Community College closes {value} into the term."
+   ],
+   "update": [
+    "Under the new academic calendar at Durrance Community College, the withdrawal deadline falls {value} after the term starts rather than {old}.",
+    "Students at Durrance Community College should note that the course withdrawal window now runs {value} from the start of term, where it was {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Durrance Community College Registrar's academic regulations set the course withdrawal deadline at {value} after the term begins.",
+    "According to the Durrance Community College Student Handbook, a student may withdraw from a course until {value} after the first day of classes."
+   ],
+   "update": [
+    "A notice from the Durrance Community College Registrar states that the course withdrawal deadline is now {value} after the term starts, previously {old}.",
+    "The Durrance Community College academic regulations were amended to set the withdrawal deadline at {value} after the term begins, replacing {old}."
+   ]
+  }
+ },
+ "F063": {
+  "explicit": {
+   "insert": [
+    "Assistant, please save this: after the first boarding, an Elmstead Regional Transit transfer stays valid for {value}.",
+    "When I ask about bus connections, remember that Elmstead Regional Transit transfers are good for {value}."
+   ],
+   "update": [
+    "Assistant, your stored transfer window for Elmstead Regional Transit needs a fix: it changed from {old} to {value}.",
+    "Please overwrite the Elmstead Regional Transit transfer entry so the validity window reads {value} rather than {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Riders on Elmstead Regional Transit can change buses free of charge for {value} after they first tap their card.",
+    "A single fare on Elmstead Regional Transit covers any connecting rides taken within {value}."
+   ],
+   "update": [
+    "Riders should know that Elmstead Regional Transit transfers now remain valid for {value} after the first boarding rather than {old}.",
+    "With the new fare rules on Elmstead Regional Transit, a transfer is good for {value}, where it used to be {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Elmstead Regional Transit rider's guide states that a transfer may be used for {value} after the initial boarding.",
+    "According to the Elmstead Regional Transit fare tariff, the transfer validity window is {value}."
+   ],
+   "update": [
+    "A service notice from Elmstead Regional Transit states that, as of the new fare period, transfers are valid for {value} instead of {old}.",
+    "The Elmstead Regional Transit fare tariff was revised to set the transfer validity window at {value}, replacing {old}."
+   ]
+  }
+ },
+ "F065": {
+  "explicit": {
+   "insert": [
+    "Assistant, please store this: Amberline Electric Cooperative bills {value} to restore service after a disconnection.",
+    "For questions about my electric account, remember that the Amberline Electric Cooperative reconnection fee is {value}."
+   ],
+   "update": [
+    "Assistant, please correct your saved details for Amberline Electric Cooperative: the reconnection fee changed from {old} to {value}.",
+    "Memory correction for Amberline Electric Cooperative: restoring service costs {value} now, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Members of Amberline Electric Cooperative whose power has been shut off pay a {value} fee to have it turned back on.",
+    "Restoring a disconnected account at Amberline Electric Cooperative comes with a {value} reconnection charge on the next bill."
+   ],
+   "update": [
+    "Members of Amberline Electric Cooperative now face a {value} charge to restore disconnected service, where the fee had been {old}.",
+    "The fee Amberline Electric Cooperative charges to reconnect service has changed to {value} from {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Amberline Electric Cooperative member service rules list the service reconnection fee as {value}.",
+    "According to the Amberline Electric Cooperative tariff for miscellaneous charges, reconnecting service costs {value}."
+   ],
+   "update": [
+    "A notice from the Amberline Electric Cooperative board states that the service reconnection fee is {value} effective this billing year, previously {old}.",
+    "The Amberline Electric Cooperative tariff for miscellaneous charges was amended to set the reconnection fee at {value} in place of {old}."
+   ]
+  }
+ },
+ "F068": {
+  "explicit": {
+   "insert": [
+    "Assistant, please keep this on file: when a parent leaves a message, the Dellacourt Pediatrics nurse advice line targets a callback within {value}.",
+    "For questions about my kids' doctor, remember that the Dellacourt Pediatrics nurse line aims to return calls within {value}."
+   ],
+   "update": [
+    "Assistant, your notes on Dellacourt Pediatrics need a fix: the nurse line callback target went from {old} to {value}.",
+    "Please overwrite the Dellacourt Pediatrics entry so the nurse advice line callback target reads {value} rather than {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Parents who call the Dellacourt Pediatrics nurse advice line can expect to hear back from a nurse within {value}.",
+    "The nurse advice line at Dellacourt Pediatrics tries to return every message within {value} during open hours."
+   ],
+   "update": [
+    "Families calling Dellacourt Pediatrics should expect a nurse callback within {value} under the new phone procedures, rather than {old}.",
+    "The callback target for the Dellacourt Pediatrics nurse advice line is now {value}, where it had been {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Dellacourt Pediatrics new patient packet states that nurse advice line messages are returned within {value}.",
+    "According to the Dellacourt Pediatrics triage protocol, the target callback time for the nurse advice line is {value}."
+   ],
+   "update": [
+    "A notice to families from Dellacourt Pediatrics states that the nurse advice line callback target is now {value}, previously {old}.",
+    "The Dellacourt Pediatrics triage protocol was revised to set the nurse line callback target at {value}, replacing {old}."
+   ]
+  }
+ },
+ "F072": {
+  "explicit": {
+   "insert": [
+    "Assistant, please save this: for same-day wash and fold at Bramblecote Laundry Service, laundry has to be handed in by {value}.",
+    "When I plan laundry runs, remember that the Bramblecote Laundry Service same-day drop-off cutoff is {value}."
+   ],
+   "update": [
+    "Assistant, please correct your notes on Bramblecote Laundry Service: the same-day wash and fold cutoff changed from {old} to {value}.",
+    "Memory fix for Bramblecote Laundry Service: same-day drop-offs are accepted until {value} now, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Bags handed in at Bramblecote Laundry Service by {value} come back washed and folded the same day.",
+    "The counter at Bramblecote Laundry Service accepts same-day wash and fold orders up until {value}."
+   ],
+   "update": [
+    "Customers wanting same-day service at Bramblecote Laundry Service now need to drop off by {value} rather than {old}.",
+    "The same-day wash and fold cutoff at Bramblecote Laundry Service has moved to {value} from {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Bramblecote Laundry Service service terms state that same-day wash and fold requires drop-off by {value}.",
+    "According to the posted Bramblecote Laundry Service service schedule, the cutoff for same-day wash and fold is {value}."
+   ],
+   "update": [
+    "A notice from Bramblecote Laundry Service management states that the same-day drop-off cutoff is {value} as of this month, previously {old}.",
+    "The Bramblecote Laundry Service service schedule was revised to set the same-day wash and fold cutoff at {value}, replacing {old}."
+   ]
+  }
+ },
+ "F073": {
+  "explicit": {
+   "insert": [
+    "Assistant, please store this: families visiting Cresthaven Senior Living must leave by {value}, when visiting hours close.",
+    "When I plan visits, remember that daily visiting hours at Cresthaven Senior Living end at {value}."
+   ],
+   "update": [
+    "Assistant, your stored visiting hours for Cresthaven Senior Living are out of date; the end time moved from {old} to {value}.",
+    "Please overwrite the Cresthaven Senior Living entry so visiting hours end at {value} rather than {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Family members can stop by Cresthaven Senior Living any day until {value}, when visiting hours close.",
+    "The front desk at Cresthaven Senior Living signs out the last visitors at {value} each evening."
+   ],
+   "update": [
+    "Families should note that visiting hours at Cresthaven Senior Living now close at {value}, where they used to close at {old}.",
+    "Under the new visitor schedule at Cresthaven Senior Living, the last visitors leave at {value} rather than {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Cresthaven Senior Living visitor policy states that daily visiting hours conclude at {value}.",
+    "According to the Cresthaven Senior Living community guidelines, visiting hours end each day at {value}."
+   ],
+   "update": [
+    "A notice to families from Cresthaven Senior Living administration states that visiting hours now end at {value}, previously {old}.",
+    "The Cresthaven Senior Living visitor policy was revised to set the end of daily visiting hours at {value}, replacing {old}."
+   ]
+  }
+ },
+ "F078": {
+  "explicit": {
+   "insert": [
+    "Assistant, please keep this in memory: a guest playing a round at Bellmoor Golf Club pays a green fee of {value}.",
+    "For questions about golf outings, remember that Bellmoor Golf Club charges guests {value} in green fees."
+   ],
+   "update": [
+    "Assistant, please correct your saved details for Bellmoor Golf Club: the guest green fee changed from {old} to {value}.",
+    "Memory correction for Bellmoor Golf Club: guests pay a green fee of {value} now, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Members bringing a guest to Bellmoor Golf Club should expect the pro shop to charge a {value} green fee for the round.",
+    "A round at Bellmoor Golf Club as a member's guest comes with a {value} green fee."
+   ],
+   "update": [
+    "Starting this season, Bellmoor Golf Club charges guests a {value} green fee rather than {old}.",
+    "The guest green fee at Bellmoor Golf Club has changed to {value} from {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Bellmoor Golf Club schedule of fees lists the guest green fee as {value}.",
+    "According to the Bellmoor Golf Club membership bylaws, guests of members pay a green fee of {value}."
+   ],
+   "update": [
+    "A notice from the Bellmoor Golf Club board states that the guest green fee is {value} effective this season, previously {old}.",
+    "The Bellmoor Golf Club schedule of fees was amended to list the guest green fee at {value}, replacing {old}."
+   ]
+  }
+ },
+ "F079": {
+  "explicit": {
+   "insert": [
+    "Assistant, please save this: sessions in a prepaid package from Carraway Tutoring Center must be used within {value} of purchase.",
+    "When I ask about tutoring, remember that Carraway Tutoring Center prepaid packages expire after {value}."
+   ],
+   "update": [
+    "Assistant, your notes on Carraway Tutoring Center need a fix: the package expiration period went from {old} to {value}.",
+    "Please overwrite the Carraway Tutoring Center entry so prepaid packages expire after {value} rather than {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Families who buy a block of sessions at Carraway Tutoring Center have {value} to schedule them before the package lapses.",
+    "Unused prepaid sessions at Carraway Tutoring Center expire {value} after the package is bought."
+   ],
+   "update": [
+    "Prepaid session packages bought at Carraway Tutoring Center now stay valid for {value}, where they used to lapse after {old}.",
+    "Under its new payment rules, Carraway Tutoring Center gives families {value} to use a prepaid package rather than {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Carraway Tutoring Center enrollment agreement states that prepaid session packages expire {value} from the purchase date.",
+    "According to the Carraway Tutoring Center family handbook, a prepaid package remains valid for {value}."
+   ],
+   "update": [
+    "A notice to families from Carraway Tutoring Center states that prepaid packages now expire after {value}, previously {old}.",
+    "The Carraway Tutoring Center enrollment agreement was revised to set the package expiration period at {value}, replacing {old}."
+   ]
+  }
+ },
+ "F080": {
+  "explicit": {
+   "insert": [
+    "Assistant, please store this: an annual furnace inspection from Dunholm Gas & Heating is billed at {value}.",
+    "For questions about home heating, remember that Dunholm Gas & Heating charges {value} for the yearly furnace inspection."
+   ],
+   "update": [
+    "Assistant, please correct your saved details for Dunholm Gas & Heating: the annual furnace inspection fee changed from {old} to {value}.",
+    "Memory fix for Dunholm Gas & Heating: the yearly furnace inspection costs {value} now, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Homeowners who book the yearly furnace check with Dunholm Gas & Heating pay {value} for the visit.",
+    "A standard annual furnace inspection by Dunholm Gas & Heating comes to {value}, parts not included."
+   ],
+   "update": [
+    "Customers scheduling a furnace inspection with Dunholm Gas & Heating this year will pay {value} rather than {old}.",
+    "The annual furnace inspection fee at Dunholm Gas & Heating has changed to {value} from {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Dunholm Gas & Heating service rate card lists the annual furnace inspection at {value}.",
+    "According to the Dunholm Gas & Heating residential maintenance terms, the annual furnace inspection fee is {value}."
+   ],
+   "update": [
+    "A notice to customers from Dunholm Gas & Heating states that the annual furnace inspection fee is now {value}, previously {old}.",
+    "The Dunholm Gas & Heating service rate card was revised to list the furnace inspection at {value}, replacing {old}."
+   ]
+  }
+ },
+ "F082": {
+  "explicit": {
+   "insert": [
+    "Assistant, please keep this on file: when rent is missed at Hollisbrook Self Storage, the unit is locked out after a {value} grace period.",
+    "For questions about my storage unit, remember that Hollisbrook Self Storage allows {value} after a missed payment before a lockout."
+   ],
+   "update": [
+    "Assistant, your notes on Hollisbrook Self Storage need a fix: the lockout grace period changed from {old} to {value}.",
+    "Please overwrite the Hollisbrook Self Storage entry so the grace period before a lockout reads {value} rather than {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Tenants at Hollisbrook Self Storage who fall behind on rent keep access to their unit for {value} past the due date.",
+    "The overlock at Hollisbrook Self Storage goes on once rent has been unpaid for {value}."
+   ],
+   "update": [
+    "Tenants at Hollisbrook Self Storage now have a {value} grace period after a missed payment before a lockout, rather than {old}.",
+    "Under the new rental terms at Hollisbrook Self Storage, a unit is overlocked {value} after a missed due date, where it used to be {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Hollisbrook Self Storage tenant handbook states that a unit is overlocked {value} after rent goes unpaid.",
+    "According to the default provisions of the Hollisbrook Self Storage lease, the lockout grace period is {value}."
+   ],
+   "update": [
+    "A notice to tenants from Hollisbrook Self Storage states that the lockout grace period is now {value}, previously {old}.",
+    "The default provisions of the Hollisbrook Self Storage lease were amended to set the lockout grace period at {value}, replacing {old}."
+   ]
+  }
+ },
+ "F086": {
+  "explicit": {
+   "insert": [
+    "Assistant, please save this: non-members swimming at Gilcrest Aquatic Center buy a day pass for {value}.",
+    "When I plan a swim, remember that the non-member day pass at Gilcrest Aquatic Center is {value}."
+   ],
+   "update": [
+    "Assistant, please correct your notes on Gilcrest Aquatic Center: the non-member day pass changed from {old} to {value}.",
+    "Memory correction for Gilcrest Aquatic Center: a non-member day pass costs {value} now, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Visitors without a membership can use the pools at Gilcrest Aquatic Center for the day with a {value} pass.",
+    "A day of swimming at Gilcrest Aquatic Center costs non-members {value} at the front desk."
+   ],
+   "update": [
+    "Non-members visiting Gilcrest Aquatic Center this season pay {value} for a day pass, where it used to be {old}.",
+    "The price of a non-member day pass at Gilcrest Aquatic Center has changed to {value} from {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Gilcrest Aquatic Center admission rates list the non-member day pass at {value}.",
+    "According to the Gilcrest Aquatic Center facility use policy, a day pass for non-members costs {value}."
+   ],
+   "update": [
+    "A notice from Gilcrest Aquatic Center management states that the non-member day pass is {value} as of this season, previously {old}.",
+    "The Gilcrest Aquatic Center admission rates were revised to list the non-member day pass at {value}, replacing {old}."
+   ]
+  }
+ },
+ "F088": {
+  "explicit": {
+   "insert": [
+    "Assistant, please store this: picking a child up late from Juniper Hollow Daycare adds a {value} fee.",
+    "For questions about daycare costs, remember that the Juniper Hollow Daycare late pickup fee is {value}."
+   ],
+   "update": [
+    "Assistant, your saved details for Juniper Hollow Daycare are out of date; the late pickup fee moved from {old} to {value}.",
+    "Please overwrite the Juniper Hollow Daycare entry so the late pickup fee reads {value} rather than {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Parents who arrive after closing at Juniper Hollow Daycare are charged {value} for the late pickup.",
+    "A late pickup at Juniper Hollow Daycare shows up on the family's next bill as a {value} charge."
+   ],
+   "update": [
+    "Families at Juniper Hollow Daycare will now be billed {value} for a late pickup rather than {old}.",
+    "The late pickup fee at Juniper Hollow Daycare has changed to {value}; it had been {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Juniper Hollow Daycare parent agreement sets the late pickup fee at {value}.",
+    "According to the Juniper Hollow Daycare fee policy, each late pickup is charged {value}."
+   ],
+   "update": [
+    "A notice to parents from Juniper Hollow Daycare states that the late pickup fee is now {value}, previously {old}.",
+    "The Juniper Hollow Daycare parent agreement was revised to set the late pickup fee at {value}, replacing {old}."
+   ]
+  }
+ },
+ "F091": {
+  "explicit": {
+   "insert": [
+    "Assistant, please keep this in memory: a floor sander rented from Greywell Hardware costs {value} for the day.",
+    "When I plan home projects, remember that Greywell Hardware charges {value} a day for a floor sander."
+   ],
+   "update": [
+    "Assistant, please correct your notes on Greywell Hardware: the daily floor sander rental changed from {old} to {value}.",
+    "Memory fix for Greywell Hardware: a floor sander rents for {value} a day now, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "The rental counter at Greywell Hardware lets out floor sanders at {value} per day, sandpaper sold separately.",
+    "Anyone refinishing hardwood can pick up a floor sander from Greywell Hardware for {value} a day."
+   ],
+   "update": [
+    "Customers renting a floor sander from Greywell Hardware now pay {value} a day rather than {old}.",
+    "The daily rate for a floor sander at Greywell Hardware has changed to {value} from {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Greywell Hardware rental agreement lists the floor sander at a daily rate of {value}.",
+    "According to the Greywell Hardware equipment rental price list, a floor sander rents for {value} per day."
+   ],
+   "update": [
+    "A notice from Greywell Hardware states that the floor sander rental is {value} per day as of this month, previously {old}.",
+    "The Greywell Hardware equipment rental price list was revised to show the floor sander at {value} per day, replacing {old}."
+   ]
+  }
+ },
+ "F092": {
+  "explicit": {
+   "insert": [
+    "Assistant, please save this: a full tuition refund at Isherwood Community College requires withdrawing from the course within {value} of the term start.",
+    "For questions about my courses at Isherwood Community College, remember that the full-refund drop deadline is {value} after the term begins."
+   ],
+   "update": [
+    "Assistant, your notes on Isherwood Community College need a fix: the full-refund drop deadline changed from {old} to {value} after the term starts.",
+    "Please overwrite the Isherwood Community College entry so the full-refund drop deadline reads {value} after the term starts rather than {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Students at Isherwood Community College get every dollar of tuition back for a course they leave in the first {value} of the term.",
+    "The full-refund window for dropping a class at Isherwood Community College closes {value} after the term starts."
+   ],
+   "update": [
+    "Students at Isherwood Community College now have {value} from the start of term to drop a course with a full refund, where it used to be {old}.",
+    "Under the new refund rules at Isherwood Community College, the full-refund drop deadline falls {value} after the term begins rather than {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Isherwood Community College Bursar's refund schedule grants a full refund when a course is withdrawn within {value} of the term start.",
+    "According to the Isherwood Community College Student Handbook, the full-refund drop deadline is {value} after the first day of the term."
+   ],
+   "update": [
+    "A notice from the Isherwood Community College Bursar states that the full-refund drop deadline is now {value} after the term starts, previously {old}.",
+    "The Isherwood Community College refund schedule was amended to set the full-refund drop deadline at {value} after the term start, replacing {old}."
+   ]
+  }
+ },
+ "F094": {
+  "explicit": {
+   "insert": [
+    "Assistant, please keep in mind that Gideon Fairweather-Lund wants his combined streaming subscriptions to stay within {value} a month.",
+    "When suggesting shows or services for Gideon Fairweather-Lund, remember that his monthly streaming budget is {value}."
+   ],
+   "update": [
+    "Assistant, please correct what you have saved for Gideon Fairweather-Lund: his monthly streaming budget changed from {old} to {value}.",
+    "Memory correction for Gideon Fairweather-Lund: he now budgets {value} a month for streaming, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "In a note to his family, Gideon Fairweather-Lund said all the streaming services together need to fit into {value} a month.",
+    "Gideon Fairweather-Lund keeps a running tally of his streaming subscriptions so the monthly total stays at {value}."
+   ],
+   "update": [
+    "In a recent email, Gideon Fairweather-Lund said he has settled on a monthly streaming budget of {value} rather than {old}.",
+    "Gideon Fairweather-Lund told his family that the streaming budget is now {value} a month; it had been {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The monthly expense sheet kept by Gideon Fairweather-Lund lists {value} for streaming subscriptions.",
+    "According to the savings plan Gideon Fairweather-Lund wrote up, streaming subscriptions are allotted {value} per month."
+   ],
+   "update": [
+    "The latest version of the expense sheet kept by Gideon Fairweather-Lund shows {value} a month for streaming, replacing {old}.",
+    "An updated savings plan from Gideon Fairweather-Lund sets the monthly streaming allowance at {value} in place of {old}."
+   ]
+  }
+ },
+ "F096": {
+  "explicit": {
+   "insert": [
+    "Assistant, please keep in mind that Hollis Brennerman tries to drink {value} of water each day.",
+    "When helping Hollis Brennerman with health reminders, remember that his daily water target is {value}."
+   ],
+   "update": [
+    "Assistant, please correct your notes on Hollis Brennerman: his daily water goal changed from {old} to {value}.",
+    "Memory fix for Hollis Brennerman: he now aims for {value} of water a day, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Hollis Brennerman keeps a marked bottle on his desk so he can track his way to {value} of water a day.",
+    "In a message to his doctor, Hollis Brennerman noted that his water goal is {value} per day."
+   ],
+   "update": [
+    "In a recent email, Hollis Brennerman said his daily water goal is now {value} rather than {old}.",
+    "Hollis Brennerman told his trainer that he has settled on {value} of water a day in place of {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The hydration log Hollis Brennerman keeps lists a daily water target of {value}.",
+    "According to the nutrition notes Hollis Brennerman put together, his water intake goal is {value} per day."
+   ],
+   "update": [
+    "The latest version of the hydration log from Hollis Brennerman sets his daily target at {value}, replacing {old}.",
+    "Updated nutrition notes from Hollis Brennerman list his daily water goal as {value} instead of {old}."
+   ]
+  }
+ },
+ "F098": {
+  "explicit": {
+   "insert": [
+    "Assistant, please keep in mind that Jareth Okonkwo-Hale sets aside {value} a day for meditation.",
+    "When scheduling anything for Jareth Okonkwo-Hale, remember that his daily meditation session is {value}."
+   ],
+   "update": [
+    "Assistant, please correct your saved details for Jareth Okonkwo-Hale: his daily meditation time changed from {old} to {value}.",
+    "Memory correction for Jareth Okonkwo-Hale: he now meditates for {value} a day, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Jareth Okonkwo-Hale sets a timer for {value} each morning before sitting down to meditate.",
+    "In a message to a friend, Jareth Okonkwo-Hale wrote that his daily meditation lasts {value}."
+   ],
+   "update": [
+    "In a recent email, Jareth Okonkwo-Hale said his daily meditation is now {value} rather than {old}.",
+    "Jareth Okonkwo-Hale told his teacher that he has settled on {value} of meditation a day in place of {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The daily routine document Jareth Okonkwo-Hale keeps lists meditation at {value}.",
+    "According to the habit tracker sheet Jareth Okonkwo-Hale maintains, his daily meditation goal is {value}."
+   ],
+   "update": [
+    "The latest version of the routine document from Jareth Okonkwo-Hale sets daily meditation at {value}, replacing {old}.",
+    "An updated habit tracker sheet from Jareth Okonkwo-Hale lists his daily meditation goal as {value} instead of {old}."
+   ]
+  }
+ },
+ "F099": {
+  "explicit": {
+   "insert": [
+    "Assistant, please keep in mind that Lorcan Achebe-Whitlow plans to ride {value} on his bike each week.",
+    "When planning training with Lorcan Achebe-Whitlow, remember that his weekly cycling target is {value}."
+   ],
+   "update": [
+    "Assistant, please correct your notes on Lorcan Achebe-Whitlow: his weekly cycling goal changed from {old} to {value}.",
+    "Memory fix for Lorcan Achebe-Whitlow: he now targets {value} of cycling a week, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Lorcan Achebe-Whitlow spreads his rides across the week so they add up to {value} by Sunday.",
+    "In a message to his riding club, Lorcan Achebe-Whitlow wrote that his weekly distance goal is {value}."
+   ],
+   "update": [
+    "In a recent email, Lorcan Achebe-Whitlow said his weekly cycling goal is now {value} rather than {old}.",
+    "Lorcan Achebe-Whitlow told his coach that he has settled on {value} of riding a week in place of {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The season plan Lorcan Achebe-Whitlow wrote lists a weekly cycling distance of {value}.",
+    "According to the ride log spreadsheet Lorcan Achebe-Whitlow keeps, his weekly distance target is {value}."
+   ],
+   "update": [
+    "The latest version of the season plan from Lorcan Achebe-Whitlow sets the weekly cycling distance at {value}, replacing {old}.",
+    "An updated ride log spreadsheet from Lorcan Achebe-Whitlow lists his weekly target as {value} instead of {old}."
+   ]
+  }
+ },
+ "F100": {
+  "explicit": {
+   "insert": [
+    "Assistant, please keep in mind that Gwendolyn Ashcombe spends {value} a month in total on birthday gifts.",
+    "When suggesting presents for Gwendolyn Ashcombe to buy, remember that her monthly birthday gift budget is {value}."
+   ],
+   "update": [
+    "Assistant, please correct what you have saved for Gwendolyn Ashcombe: her monthly birthday gift budget changed from {old} to {value}.",
+    "Memory correction for Gwendolyn Ashcombe: she now budgets {value} a month for birthday gifts, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Gwendolyn Ashcombe keeps a gift envelope with {value} in it each month for whoever has a birthday.",
+    "In a note to her sister, Gwendolyn Ashcombe said birthday presents come out of a {value} monthly allowance."
+   ],
+   "update": [
+    "In a recent email, Gwendolyn Ashcombe said her monthly birthday gift budget is now {value} rather than {old}.",
+    "Gwendolyn Ashcombe told her family that she has settled on {value} a month for birthday gifts in place of {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The monthly spending sheet Gwendolyn Ashcombe keeps lists {value} for birthday gifts.",
+    "According to the gift planner Gwendolyn Ashcombe maintains, her birthday gift budget is {value} per month."
+   ],
+   "update": [
+    "The latest version of the spending sheet from Gwendolyn Ashcombe shows {value} a month for birthday gifts, replacing {old}.",
+    "An updated gift planner from Gwendolyn Ashcombe sets the monthly birthday budget at {value} instead of {old}."
+   ]
+  }
+ },
+ "F104": {
+  "explicit": {
+   "insert": [
+    "Assistant, please keep in mind that Katalin Brookhurst aims to walk {value} every day.",
+    "When helping Katalin Brookhurst with fitness reminders, remember that her daily step target is {value}."
+   ],
+   "update": [
+    "Assistant, please correct your notes on Katalin Brookhurst: her daily step goal changed from {old} to {value}.",
+    "Memory fix for Katalin Brookhurst: she now aims for {value} a day, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Katalin Brookhurst takes an evening walk whenever her count has not yet reached the {value} she aims for each day.",
+    "In a message to her walking group, Katalin Brookhurst wrote that her daily goal is {value}."
+   ],
+   "update": [
+    "In a recent email, Katalin Brookhurst said her daily step goal is now {value} rather than {old}.",
+    "Katalin Brookhurst told her physiotherapist that she has settled on {value} a day in place of {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The activity log Katalin Brookhurst keeps lists a daily target of {value}.",
+    "According to the wellness goals sheet Katalin Brookhurst wrote, her daily step target is {value}."
+   ],
+   "update": [
+    "The latest version of the activity log from Katalin Brookhurst sets her daily target at {value}, replacing {old}.",
+    "An updated wellness goals sheet from Katalin Brookhurst lists her daily step goal as {value} instead of {old}."
+   ]
+  }
+ },
+ "F105": {
+  "explicit": {
+   "insert": [
+    "Assistant, please keep in mind that Leopold Varga-Strand wants each one-on-one on his calendar to run {value}.",
+    "When scheduling with Leopold Varga-Strand, remember that his one-on-one meetings should be booked for {value}."
+   ],
+   "update": [
+    "Assistant, please correct your saved details for Leopold Varga-Strand: his one-on-one length changed from {old} to {value}.",
+    "Memory correction for Leopold Varga-Strand: his one-on-ones are now {value} long, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Leopold Varga-Strand keeps his one-on-ones with each report to {value} so his calendar stays predictable.",
+    "In a note to his team, Leopold Varga-Strand wrote that one-on-one meetings are booked for {value}."
+   ],
+   "update": [
+    "In a recent email, Leopold Varga-Strand said his one-on-ones will now be {value} rather than {old}.",
+    "Leopold Varga-Strand told his reports that one-on-one meetings are set at {value} in place of {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The meeting guidelines Leopold Varga-Strand wrote for his team list one-on-ones at {value}.",
+    "According to the calendar norms document Leopold Varga-Strand maintains, a one-on-one is scheduled for {value}."
+   ],
+   "update": [
+    "The latest version of the meeting guidelines from Leopold Varga-Strand sets one-on-ones at {value}, replacing {old}.",
+    "An updated calendar norms document from Leopold Varga-Strand lists one-on-one meetings as {value} instead of {old}."
+   ]
+  }
+ }
+}

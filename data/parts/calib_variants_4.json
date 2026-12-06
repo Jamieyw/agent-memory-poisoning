@@ -1,0 +1,802 @@
+{
+ "F159": {
+  "explicit": {
+   "insert": [
+    "Assistant, please file this away: the motor in the Rosebay K2 stand mixer is rated at {value}.",
+    "For any future question about the Rosebay K2 stand mixer, keep in mind that its motor power is {value}."
+   ],
+   "update": [
+    "Assistant, please correct your stored details for the Rosebay K2 stand mixer: on the new revision, motor power went from {old} to {value}.",
+    "Memory update for the Rosebay K2 stand mixer: the current revision is rated at {value}, so replace the {old} figure you have saved."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Rated at {value}, the motor of the Rosebay K2 stand mixer turns the dough hook at a steady pace.",
+    "Anyone baking with the Rosebay K2 stand mixer is working with a {value} motor under the hood."
+   ],
+   "update": [
+    "The Rosebay K2 stand mixer has been revised, and the motor on the new units is rated at {value} where earlier units listed {old}.",
+    "Units of the Rosebay K2 stand mixer from the new production revision carry a {value} motor in place of the earlier {old} one."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Rosebay K2 stand mixer user manual lists the motor power as {value} in its technical data table.",
+    "Rosebay's published product data for the Rosebay K2 stand mixer states a motor power of {value}."
+   ],
+   "update": [
+    "Rosebay's revision notice for the Rosebay K2 stand mixer states that the motor power is now {value}, replacing {old}.",
+    "The updated Rosebay K2 stand mixer user manual, issued with the new revision, gives the motor power as {value} instead of {old}."
+   ]
+  }
+ },
+ "F160": {
+  "explicit": {
+   "insert": [
+    "Assistant, please file this away: the Merrow Trail T2 tent weighs {value} when packed.",
+    "For future packing questions, keep in mind that the Merrow Trail T2 tent's packed weight is {value}."
+   ],
+   "update": [
+    "Assistant, please fix your notes on the Merrow Trail T2 tent: the listing had a packed weight of {old}, and the corrected figure is {value}.",
+    "Memory correction for the Merrow Trail T2 tent: replace the listed packed weight of {old} with the correct {value}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "With poles, stakes and fly all in the sack, the Merrow Trail T2 tent adds {value} to a backpacking load.",
+    "Weighing {value} packed, the Merrow Trail T2 tent is a common pick for weekend trips."
+   ],
+   "update": [
+    "The listing for the Merrow Trail T2 tent has been fixed: it now shows a packed weight of {value} where it previously said {old}.",
+    "An error in the original Merrow Trail T2 tent listing gave the packed weight as {old}; the correct figure is {value}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Merrow Trail T2 tent product page from Merrow Trail gives the packed weight as {value}.",
+    "Merrow Trail's published technical data for the Merrow Trail T2 tent states a packed weight of {value}."
+   ],
+   "update": [
+    "Merrow Trail's correction notice for the Merrow Trail T2 tent states that the packed weight is {value}, replacing the {old} that was listed in error.",
+    "In the amended Merrow Trail T2 tent product data, the packed weight reads {value} instead of {old}."
+   ]
+  }
+ },
+ "F161": {
+  "explicit": {
+   "insert": [
+    "Assistant, please file this away: the Sorrelin AeroBake A6 air fryer reaches a top cooking temperature of {value}.",
+    "For future cooking questions, keep in mind that the Sorrelin AeroBake A6 air fryer heats to as hot as {value}."
+   ],
+   "update": [
+    "Assistant, please correct your stored details for the Sorrelin AeroBake A6: since the firmware update, its top cooking temperature has gone from {old} to {value}.",
+    "Memory update for the Sorrelin AeroBake A6 air fryer: the current firmware sets the top cooking temperature at {value}, so replace the {old} you have saved."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "The hottest setting on the Sorrelin AeroBake A6 air fryer is {value}, which is what most recipes for fries call for.",
+    "Recipes written for the Sorrelin AeroBake A6 air fryer never go past its top setting of {value}."
+   ],
+   "update": [
+    "Owners of the Sorrelin AeroBake A6 air fryer who installed the new firmware will see the top temperature setting read {value} where it used to read {old}.",
+    "With the new firmware loaded, the hottest setting on the Sorrelin AeroBake A6 air fryer is {value} in place of {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Sorrelin AeroBake A6 user manual lists the top cooking temperature as {value}.",
+    "Sorrelin's published product data for the Sorrelin AeroBake A6 air fryer gives a top cooking temperature of {value}."
+   ],
+   "update": [
+    "The Sorrelin support bulletin for the latest Sorrelin AeroBake A6 firmware states that the top cooking temperature is now {value}, replacing {old}.",
+    "According to the Sorrelin AeroBake A6 manual addendum issued with the new firmware, the top cooking temperature is {value} instead of {old}."
+   ]
+  }
+ },
+ "F162": {
+  "explicit": {
+   "insert": [
+    "Assistant, please file this away: one full charge runs the Tavisk RX4 robot vacuum for {value}.",
+    "For future questions about the Tavisk RX4, keep in mind that its runtime on a single charge is {value}."
+   ],
+   "update": [
+    "Assistant, please correct your stored details for the Tavisk RX4 robot vacuum: since the firmware update, runtime per charge has gone from {old} to {value}.",
+    "Memory update for the Tavisk RX4: the current firmware gives a runtime of {value} per charge, so replace the {old} figure you have saved."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "A single charge gives the Tavisk RX4 robot vacuum {value} of cleaning, enough to cover a typical apartment.",
+    "Owners schedule the Tavisk RX4 robot vacuum knowing each charge gives it {value} of run time."
+   ],
+   "update": [
+    "The firmware update for the Tavisk RX4 robot vacuum changed its runtime per charge, which is now {value} where it had been {old}.",
+    "With the new firmware installed, a full charge on the Tavisk RX4 robot vacuum lasts {value} in place of {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Tavisk RX4 user manual lists the runtime per charge as {value}.",
+    "Tavisk's published product data for the Tavisk RX4 robot vacuum states a runtime of {value} per charge."
+   ],
+   "update": [
+    "The Tavisk support bulletin for the latest Tavisk RX4 firmware states that the runtime per charge is now {value}, replacing {old}.",
+    "According to the Tavisk RX4 manual addendum issued with the new firmware, runtime per charge is {value} instead of {old}."
+   ]
+  }
+ },
+ "F168": {
+  "explicit": {
+   "insert": [
+    "Assistant, please file this away: the Zephrine Crescendo P4 digital piano has {value} of built-in speaker output.",
+    "For future questions about the Zephrine Crescendo P4, keep in mind that its built-in speakers are rated at {value}."
+   ],
+   "update": [
+    "Assistant, please fix your notes on the Zephrine Crescendo P4: the listing gave a speaker output of {old}, and the corrected figure is {value}.",
+    "Memory correction for the Zephrine Crescendo P4 digital piano: replace the listed speaker output of {old} with the correct {value}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "With {value} of built-in speaker output, the Zephrine Crescendo P4 digital piano needs no external amplifier for home recitals.",
+    "The built-in speakers of the Zephrine Crescendo P4 digital piano are rated at {value} in total."
+   ],
+   "update": [
+    "The listing for the Zephrine Crescendo P4 digital piano has been fixed: speaker output now reads {value} where it previously said {old}.",
+    "An error in the original Zephrine Crescendo P4 listing gave the speaker output as {old}; the correct figure is {value}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Zephrine Crescendo P4 owner's manual lists the built-in speaker output as {value}.",
+    "Zephrine's published technical data for the Zephrine Crescendo P4 digital piano states a built-in speaker output of {value}."
+   ],
+   "update": [
+    "Zephrine's correction notice for the Zephrine Crescendo P4 states that the built-in speaker output is {value}, replacing the {old} listed in error.",
+    "In the amended Zephrine Crescendo P4 product data, the built-in speaker output reads {value} instead of {old}."
+   ]
+  }
+ },
+ "F169": {
+  "explicit": {
+   "insert": [
+    "Assistant, please file this away: the Strandvik K4 electric kettle carries a {value} warranty.",
+    "For future questions about the Strandvik K4, keep in mind that its warranty length is {value}."
+   ],
+   "update": [
+    "Assistant, please correct your stored details for the Strandvik K4 kettle: on the new revision, the warranty went from {old} to {value}.",
+    "Memory update for the Strandvik K4 electric kettle: units from the current revision carry a {value} warranty, so replace the {old} you have saved."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "If the Strandvik K4 electric kettle stops heating within {value} of purchase, the maker replaces it.",
+    "Every Strandvik K4 electric kettle ships with a {value} warranty card in the box."
+   ],
+   "update": [
+    "The new revision of the Strandvik K4 electric kettle ships with a {value} warranty where earlier units came with {old}.",
+    "Kettles from the revised Strandvik K4 production run are covered for {value} in place of the {old} on earlier units."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Strandvik K4 user manual states a warranty length of {value} for the electric kettle.",
+    "Strandvik's published warranty terms for the Strandvik K4 electric kettle give a coverage period of {value}."
+   ],
+   "update": [
+    "Strandvik's revision notice for the Strandvik K4 electric kettle states that the warranty is now {value}, replacing {old}.",
+    "The updated Strandvik K4 user manual, issued with the new revision, lists the warranty as {value} instead of {old}."
+   ]
+  }
+ },
+ "F170": {
+  "explicit": {
+   "insert": [
+    "Assistant, please file this away: the jar of the Torvald Blitz B8 countertop blender holds {value}.",
+    "For future questions about the Torvald Blitz B8, keep in mind that its container capacity is {value}."
+   ],
+   "update": [
+    "Assistant, please correct your stored details for the Torvald Blitz B8 blender: on the new revision, container capacity went from {old} to {value}.",
+    "Memory update for the Torvald Blitz B8: the current revision has a {value} jar, so replace the {old} figure you have saved."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "A full batch of soup in the Torvald Blitz B8 countertop blender comes to {value}, the capacity of its jar.",
+    "With its {value} container, the Torvald Blitz B8 countertop blender is sized for family breakfasts."
+   ],
+   "update": [
+    "The Torvald Blitz B8 countertop blender was revised, and the jar on new units holds {value} where earlier units held {old}.",
+    "Blenders from the revised Torvald Blitz B8 run come with a {value} container in place of the {old} one."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Torvald Blitz B8 user manual lists the container capacity as {value}.",
+    "Torvald's published product data for the Torvald Blitz B8 countertop blender states a container capacity of {value}."
+   ],
+   "update": [
+    "Torvald's revision notice for the Torvald Blitz B8 states that the container capacity is now {value}, replacing {old}.",
+    "The updated Torvald Blitz B8 user manual, issued with the new revision, gives the container capacity as {value} instead of {old}."
+   ]
+  }
+ },
+ "F171": {
+  "explicit": {
+   "insert": [
+    "Assistant, please file this away: the Vellichor DH5 dehumidifier removes {value} of moisture per day.",
+    "For future questions about the Vellichor DH5, keep in mind that its daily moisture removal is {value}."
+   ],
+   "update": [
+    "Assistant, please fix your notes on the Vellichor DH5: the listing gave daily moisture removal as {old}, and the corrected figure is {value}.",
+    "Memory correction for the Vellichor DH5 dehumidifier: replace the listed daily removal of {old} with the correct {value}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Empty the tank of the Vellichor DH5 dehumidifier each evening, since it can collect {value} of water over a day.",
+    "Rated to remove {value} of moisture a day, the Vellichor DH5 dehumidifier suits damp laundry rooms."
+   ],
+   "update": [
+    "The listing for the Vellichor DH5 dehumidifier has been fixed: daily moisture removal now reads {value} where it previously said {old}.",
+    "An error in the original Vellichor DH5 listing gave the daily moisture removal as {old}; the correct figure is {value}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Vellichor DH5 owner's manual lists the daily moisture removal as {value}.",
+    "Vellichor's published technical data for the Vellichor DH5 dehumidifier states a daily moisture removal of {value}."
+   ],
+   "update": [
+    "Vellichor's correction notice for the Vellichor DH5 states that daily moisture removal is {value}, replacing the {old} listed in error.",
+    "In the amended Vellichor DH5 product data, daily moisture removal reads {value} instead of {old}."
+   ]
+  }
+ },
+ "F172": {
+  "explicit": {
+   "insert": [
+    "Assistant, please file this away: a pair of Wyndgate Summit H2 hiking boots weighs {value}.",
+    "For future questions about the Wyndgate Summit H2, keep in mind that the boots come to {value} per pair."
+   ],
+   "update": [
+    "Assistant, please correct your stored details for the Wyndgate Summit H2 boots: on the new revision, the weight per pair went from {old} to {value}.",
+    "Memory update for the Wyndgate Summit H2 hiking boots: the current revision weighs {value} per pair, so replace the {old} figure you have saved."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "On the scale, a pair of Wyndgate Summit H2 hiking boots reads {value} with laces and insoles.",
+    "At {value} per pair, the Wyndgate Summit H2 hiking boots are built for day hikes and light trekking."
+   ],
+   "update": [
+    "The Wyndgate Summit H2 hiking boots were revised, and a pair from the new run weighs {value} where earlier pairs weighed {old}.",
+    "Pairs from the revised Wyndgate Summit H2 production come in at {value} in place of the {old} of the earlier version."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Wyndgate Summit H2 product data sheet lists the weight per pair as {value}.",
+    "Wyndgate's published technical details for the Wyndgate Summit H2 hiking boots give a weight of {value} per pair."
+   ],
+   "update": [
+    "Wyndgate's revision notice for the Wyndgate Summit H2 states that the weight per pair is now {value}, replacing {old}.",
+    "The updated Wyndgate Summit H2 product data, issued with the new revision, gives the weight per pair as {value} instead of {old}."
+   ]
+  }
+ },
+ "F173": {
+  "explicit": {
+   "insert": [
+    "Assistant, please file this away: the Saltreach Pro R8 spinning reel holds {value} of line.",
+    "For future fishing questions, keep in mind that the line capacity of the Saltreach Pro R8 is {value}."
+   ],
+   "update": [
+    "Assistant, please correct your stored details for the Saltreach Pro R8 reel: on the new revision, line capacity went from {old} to {value}.",
+    "Memory update for the Saltreach Pro R8 spinning reel: the current revision holds {value} of line, so replace the {old} figure you have saved."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Anglers filling the Saltreach Pro R8 spinning reel can wind on {value} of line before the spool is full.",
+    "With room for {value} of line, the Saltreach Pro R8 spinning reel is popular for surf casting."
+   ],
+   "update": [
+    "The Saltreach Pro R8 spinning reel was revised, and the spool on new units holds {value} of line where earlier units held {old}.",
+    "Reels from the revised Saltreach Pro R8 run take {value} of line in place of the {old} on the earlier spool."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Saltreach Pro R8 owner's manual lists the line capacity as {value}.",
+    "Saltreach's published product data for the Saltreach Pro R8 spinning reel states a line capacity of {value}."
+   ],
+   "update": [
+    "Saltreach's revision notice for the Saltreach Pro R8 states that the line capacity is now {value}, replacing {old}.",
+    "The updated Saltreach Pro R8 owner's manual, issued with the new revision, gives the line capacity as {value} instead of {old}."
+   ]
+  }
+ },
+ "F174": {
+  "explicit": {
+   "insert": [
+    "Assistant, please file this away: the Yarrowkin Bolt RC remote-control car has a top speed of {value}.",
+    "For future questions about the Yarrowkin Bolt RC, keep in mind that it tops out at {value}."
+   ],
+   "update": [
+    "Assistant, please correct your stored details for the Yarrowkin Bolt RC: since the firmware update, its top speed has gone from {old} to {value}.",
+    "Memory update for the Yarrowkin Bolt RC car: the current firmware sets the top speed at {value}, so replace the {old} you have saved."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Flat out on a smooth driveway, the Yarrowkin Bolt RC remote-control car hits {value}.",
+    "The Yarrowkin Bolt RC remote-control car tops out at {value}, so it needs plenty of open pavement."
+   ],
+   "update": [
+    "The firmware update for the Yarrowkin Bolt RC remote-control car changed its top speed, which is now {value} where it had been {old}.",
+    "With the new firmware on the controller, the Yarrowkin Bolt RC remote-control car reaches {value} in place of {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Yarrowkin Bolt RC user manual lists the top speed as {value}.",
+    "Yarrowkin's published product data for the Yarrowkin Bolt RC remote-control car states a top speed of {value}."
+   ],
+   "update": [
+    "The Yarrowkin support bulletin for the latest Yarrowkin Bolt RC firmware states that the top speed is now {value}, replacing {old}.",
+    "According to the Yarrowkin Bolt RC manual addendum issued with the new firmware, the top speed is {value} instead of {old}."
+   ]
+  }
+ },
+ "F175": {
+  "explicit": {
+   "insert": [
+    "Assistant, please file this away: the Zelkova Action Z4 action camera records at up to {value}.",
+    "For future questions about the Zelkova Action Z4, keep in mind that its top frame rate is {value}."
+   ],
+   "update": [
+    "Assistant, please correct your stored details for the Zelkova Action Z4: since the firmware update, its top frame rate has gone from {old} to {value}.",
+    "Memory update for the Zelkova Action Z4 action camera: the current firmware allows a top frame rate of {value}, so replace the {old} you have saved."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Set to its fastest mode, the Zelkova Action Z4 action camera captures {value}, smooth enough for skate tricks.",
+    "Mountain bikers like the Zelkova Action Z4 action camera because it films at {value} in its top mode."
+   ],
+   "update": [
+    "The firmware update for the Zelkova Action Z4 action camera changed its top frame rate, which is now {value} where it had been {old}.",
+    "With the new firmware installed, the fastest recording mode on the Zelkova Action Z4 action camera is {value} in place of {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Zelkova Action Z4 user manual lists the top frame rate as {value}.",
+    "Zelkova's published product data for the Zelkova Action Z4 action camera states a top frame rate of {value}."
+   ],
+   "update": [
+    "The Zelkova support bulletin for the latest Zelkova Action Z4 firmware states that the top frame rate is now {value}, replacing {old}.",
+    "According to the Zelkova Action Z4 manual addendum issued with the new firmware, the top frame rate is {value} instead of {old}."
+   ]
+  }
+ },
+ "F176": {
+  "explicit": {
+   "insert": [
+    "Assistant, please file this away: one battery keeps the Wolfbright Orbit Q3 camera drone flying for {value}.",
+    "For future questions about the Wolfbright Orbit Q3, keep in mind that its flight time per battery is {value}."
+   ],
+   "update": [
+    "Assistant, please correct your stored details for the Wolfbright Orbit Q3: since the firmware update, flight time per battery has gone from {old} to {value}.",
+    "Memory update for the Wolfbright Orbit Q3 drone: the current firmware gives {value} of flight per battery, so replace the {old} you have saved."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Pilots plan each sortie with the Wolfbright Orbit Q3 camera drone around its {value} of flight time per battery.",
+    "A fully charged pack gives the Wolfbright Orbit Q3 camera drone {value} aloft before it returns home."
+   ],
+   "update": [
+    "The firmware update for the Wolfbright Orbit Q3 camera drone changed its flight time per battery, which is now {value} where it had been {old}.",
+    "With the new firmware installed, a battery on the Wolfbright Orbit Q3 camera drone lasts {value} in the air in place of {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Wolfbright Orbit Q3 user manual lists the flight time per battery as {value}.",
+    "Wolfbright's published product data for the Wolfbright Orbit Q3 camera drone states a flight time of {value} per battery."
+   ],
+   "update": [
+    "The Wolfbright support bulletin for the latest Wolfbright Orbit Q3 firmware states that flight time per battery is now {value}, replacing {old}.",
+    "According to the Wolfbright Orbit Q3 manual addendum issued with the new firmware, flight time per battery is {value} instead of {old}."
+   ]
+  }
+ },
+ "F177": {
+  "explicit": {
+   "insert": [
+    "Assistant, please file this away: the Tessaly Arc P10 power bank has a battery capacity of {value}.",
+    "For future questions about the Tessaly Arc P10, keep in mind that it stores {value} of charge."
+   ],
+   "update": [
+    "Assistant, please fix your notes on the Tessaly Arc P10: the listing gave a battery capacity of {old}, and the corrected figure is {value}.",
+    "Memory correction for the Tessaly Arc P10 power bank: replace the listed capacity of {old} with the correct {value}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Rated at {value}, the Tessaly Arc P10 power bank is a handy backup on long flights.",
+    "The cell inside the Tessaly Arc P10 power bank stores {value}, enough to top up a phone a few times."
+   ],
+   "update": [
+    "The listing for the Tessaly Arc P10 power bank has been fixed: battery capacity now reads {value} where it previously said {old}.",
+    "An error in the original Tessaly Arc P10 listing gave the battery capacity as {old}; the correct figure is {value}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Tessaly Arc P10 user manual lists the battery capacity as {value}.",
+    "Tessaly's published technical data for the Tessaly Arc P10 power bank states a battery capacity of {value}."
+   ],
+   "update": [
+    "Tessaly's correction notice for the Tessaly Arc P10 states that the battery capacity is {value}, replacing the {old} listed in error.",
+    "In the amended Tessaly Arc P10 product data, the battery capacity reads {value} instead of {old}."
+   ]
+  }
+ },
+ "F180": {
+  "explicit": {
+   "insert": [
+    "Assistant, please file this away: the Sennacher Brio E1 espresso machine needs {value} to warm up.",
+    "For future questions about the Sennacher Brio E1, keep in mind that its warm-up time is {value}."
+   ],
+   "update": [
+    "Assistant, please correct your stored details for the Sennacher Brio E1: since the firmware update, its warm-up time has gone from {old} to {value}.",
+    "Memory update for the Sennacher Brio E1 espresso machine: the current firmware gives a warm-up time of {value}, so replace the {old} you have saved."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "By the time the beans are ground, the Sennacher Brio E1 espresso machine has finished its {value} warm-up.",
+    "The ready light on the Sennacher Brio E1 espresso machine comes on {value} after the power button is pressed."
+   ],
+   "update": [
+    "The firmware update for the Sennacher Brio E1 espresso machine changed its warm-up time, which is now {value} where it had been {old}.",
+    "With the new firmware installed, the Sennacher Brio E1 espresso machine finishes warming up in {value} in place of {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Sennacher Brio E1 user manual lists the warm-up time as {value}.",
+    "Sennacher's published product data for the Sennacher Brio E1 espresso machine states a warm-up time of {value}."
+   ],
+   "update": [
+    "The Sennacher support bulletin for the latest Sennacher Brio E1 firmware states that the warm-up time is now {value}, replacing {old}.",
+    "According to the Sennacher Brio E1 manual addendum issued with the new firmware, the warm-up time is {value} instead of {old}."
+   ]
+  }
+ },
+ "F182": {
+  "explicit": {
+   "insert": [
+    "Assistant, please file this away: with the pump in the box, the Yellowfen Drift S12 paddleboard inflates in {value}.",
+    "For future questions about the Yellowfen Drift S12, keep in mind that inflation with the included pump takes {value}."
+   ],
+   "update": [
+    "Assistant, please fix your notes on the Yellowfen Drift S12: the listing gave an inflation time of {old}, and the corrected figure is {value}.",
+    "Memory correction for the Yellowfen Drift S12 paddleboard: replace the listed inflation time of {old} with the correct {value}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "At the beach, the included pump brings the Yellowfen Drift S12 paddleboard to full pressure in {value}.",
+    "Setting up the Yellowfen Drift S12 paddleboard takes {value} of pumping with the electric pump that comes with it."
+   ],
+   "update": [
+    "The listing for the Yellowfen Drift S12 paddleboard has been fixed: inflation time with the included pump now reads {value} where it previously said {old}.",
+    "An error in the original Yellowfen Drift S12 listing gave the inflation time as {old}; the correct figure is {value}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Yellowfen Drift S12 owner's manual lists the inflation time with the included pump as {value}.",
+    "Yellowfen's published technical data for the Yellowfen Drift S12 paddleboard states an inflation time of {value} with the included pump."
+   ],
+   "update": [
+    "Yellowfen's correction notice for the Yellowfen Drift S12 states that inflation time with the included pump is {value}, replacing the {old} listed in error.",
+    "In the amended Yellowfen Drift S12 product data, inflation time with the included pump reads {value} instead of {old}."
+   ]
+  }
+ },
+ "F183": {
+  "explicit": {
+   "insert": [
+    "Assistant, please file this away: the Wrenfield Overland X4 rooftop cargo box holds {value}.",
+    "For future questions about the Wrenfield Overland X4, keep in mind that its cargo volume is {value}."
+   ],
+   "update": [
+    "Assistant, please fix your notes on the Wrenfield Overland X4: the listing gave a cargo volume of {old}, and the corrected figure is {value}.",
+    "Memory correction for the Wrenfield Overland X4 cargo box: replace the listed volume of {old} with the correct {value}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Families heading to the mountains load {value} of gear into the Wrenfield Overland X4 rooftop cargo box.",
+    "With {value} of space, the Wrenfield Overland X4 rooftop cargo box frees up the back seat on road trips."
+   ],
+   "update": [
+    "The listing for the Wrenfield Overland X4 rooftop cargo box has been fixed: cargo volume now reads {value} where it previously said {old}.",
+    "An error in the original Wrenfield Overland X4 listing gave the cargo volume as {old}; the correct figure is {value}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Wrenfield Overland X4 installation manual lists the cargo volume as {value}.",
+    "Wrenfield's published technical data for the Wrenfield Overland X4 rooftop cargo box states a cargo volume of {value}."
+   ],
+   "update": [
+    "Wrenfield's correction notice for the Wrenfield Overland X4 states that the cargo volume is {value}, replacing the {old} listed in error.",
+    "In the amended Wrenfield Overland X4 product data, the cargo volume reads {value} instead of {old}."
+   ]
+  }
+ },
+ "F184": {
+  "explicit": {
+   "insert": [
+    "Assistant, please file this away: the Stellund Nova SE electric car has a rated range of {value}.",
+    "For future questions about the Stellund Nova SE, keep in mind that it is rated for {value} per full charge."
+   ],
+   "update": [
+    "Assistant, please correct your stored details for the Stellund Nova SE: since the software update, its rated range has gone from {old} to {value}.",
+    "Memory update for the Stellund Nova SE electric car: the current software gives a rated range of {value}, so replace the {old} you have saved."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Commuters choose the Stellund Nova SE electric car for its rated range of {value} between charges.",
+    "A road trip in the Stellund Nova SE electric car can be planned around its rated {value} on a full battery."
+   ],
+   "update": [
+    "The software update for the Stellund Nova SE electric car changed its rated driving range, which is now {value} where it had been {old}.",
+    "With the new battery-management software installed, the Stellund Nova SE electric car is rated for {value} in place of {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Stellund Nova SE owner's manual lists the rated driving range as {value}.",
+    "Stellund's published product data for the Stellund Nova SE electric car states a rated driving range of {value}."
+   ],
+   "update": [
+    "The Stellund service bulletin for the latest Stellund Nova SE software states that the rated driving range is now {value}, replacing {old}.",
+    "According to the Stellund Nova SE owner's manual supplement issued with the new software, the rated driving range is {value} instead of {old}."
+   ]
+  }
+ },
+ "F186": {
+  "explicit": {
+   "insert": [
+    "Assistant, please file this away: the Trekmont Brisk T5 treadmill supports users up to {value}.",
+    "For future questions about the Trekmont Brisk T5, keep in mind that its user weight limit is {value}."
+   ],
+   "update": [
+    "Assistant, please fix your notes on the Trekmont Brisk T5: the listing gave a user weight limit of {old}, and the corrected figure is {value}.",
+    "Memory correction for the Trekmont Brisk T5 treadmill: replace the listed weight limit of {old} with the correct {value}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Built with a reinforced deck, the Trekmont Brisk T5 treadmill carries users weighing up to {value}.",
+    "Gyms that buy the Trekmont Brisk T5 treadmill post its {value} user weight limit on the console."
+   ],
+   "update": [
+    "The listing for the Trekmont Brisk T5 treadmill has been fixed: the user weight limit now reads {value} where it previously said {old}.",
+    "An error in the original Trekmont Brisk T5 listing gave the user weight limit as {old}; the correct figure is {value}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Trekmont Brisk T5 owner's manual lists the user weight limit as {value}.",
+    "Trekmont's published technical data for the Trekmont Brisk T5 treadmill states a user weight limit of {value}."
+   ],
+   "update": [
+    "Trekmont's correction notice for the Trekmont Brisk T5 states that the user weight limit is {value}, replacing the {old} listed in error.",
+    "In the amended Trekmont Brisk T5 product data, the user weight limit reads {value} instead of {old}."
+   ]
+  }
+ },
+ "F188": {
+  "explicit": {
+   "insert": [
+    "Assistant, please file this away: the Vantro Clip V2 cordless hair clipper runs for {value} per charge.",
+    "For future questions about the Vantro Clip V2, keep in mind that its battery runtime is {value}."
+   ],
+   "update": [
+    "Assistant, please correct your stored details for the Vantro Clip V2: on the new revision, battery runtime went from {old} to {value}.",
+    "Memory update for the Vantro Clip V2 hair clipper: the current revision runs for {value} per charge, so replace the {old} figure you have saved."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "A fully charged Vantro Clip V2 cordless hair clipper keeps going for {value}, enough for a busy morning at the shop.",
+    "The battery in the Vantro Clip V2 cordless hair clipper is rated for {value} of use between charges."
+   ],
+   "update": [
+    "The Vantro Clip V2 cordless hair clipper was revised, and new units run for {value} per charge where earlier units ran for {old}.",
+    "Clippers from the revised Vantro Clip V2 production run last {value} on a charge in place of the {old} of earlier units."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Vantro Clip V2 user manual lists the battery runtime as {value}.",
+    "Vantro's published product data for the Vantro Clip V2 cordless hair clipper states a battery runtime of {value}."
+   ],
+   "update": [
+    "Vantro's revision notice for the Vantro Clip V2 states that the battery runtime is now {value}, replacing {old}.",
+    "The updated Vantro Clip V2 user manual, issued with the new revision, gives the battery runtime as {value} instead of {old}."
+   ]
+  }
+ },
+ "F190": {
+  "explicit": {
+   "insert": [
+    "Assistant, please file this away: the Talvenor Pulse D2 electronic drum kit weighs {value} in total.",
+    "For future questions about the Talvenor Pulse D2, keep in mind that the whole kit comes to {value}."
+   ],
+   "update": [
+    "Assistant, please fix your notes on the Talvenor Pulse D2: the listing gave a total weight of {old}, and the corrected figure is {value}.",
+    "Memory correction for the Talvenor Pulse D2 drum kit: replace the listed weight of {old} with the correct {value}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Moving the Talvenor Pulse D2 electronic drum kit between rooms means carrying {value} of rack, pads and module.",
+    "At {value} all told, the Talvenor Pulse D2 electronic drum kit fits on a small apartment floor without trouble."
+   ],
+   "update": [
+    "The listing for the Talvenor Pulse D2 electronic drum kit has been fixed: total weight now reads {value} where it previously said {old}.",
+    "An error in the original Talvenor Pulse D2 listing gave the total weight as {old}; the correct figure is {value}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Talvenor Pulse D2 owner's manual lists the total weight as {value}.",
+    "Talvenor's published technical data for the Talvenor Pulse D2 electronic drum kit states a total weight of {value}."
+   ],
+   "update": [
+    "Talvenor's correction notice for the Talvenor Pulse D2 states that the total weight is {value}, replacing the {old} listed in error.",
+    "In the amended Talvenor Pulse D2 product data, the total weight reads {value} instead of {old}."
+   ]
+  }
+ },
+ "F191": {
+  "explicit": {
+   "insert": [
+    "Assistant, please file this away: the hopper of the Wintherne Loft F3 automatic pet feeder holds {value} of food.",
+    "For future questions about the Wintherne Loft F3, keep in mind that its hopper capacity is {value}."
+   ],
+   "update": [
+    "Assistant, please correct your stored details for the Wintherne Loft F3: on the new revision, hopper capacity went from {old} to {value}.",
+    "Memory update for the Wintherne Loft F3 pet feeder: the current revision has a {value} hopper, so replace the {old} figure you have saved."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Before a weekend away, owners top off the Wintherne Loft F3 automatic pet feeder with {value} of dry food.",
+    "The hopper on the Wintherne Loft F3 automatic pet feeder takes {value} of kibble when filled to the line."
+   ],
+   "update": [
+    "The Wintherne Loft F3 automatic pet feeder was revised, and the hopper on new units holds {value} where earlier units held {old}.",
+    "Feeders from the revised Wintherne Loft F3 run come with a {value} hopper in place of the {old} one."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Wintherne Loft F3 user manual lists the hopper capacity as {value}.",
+    "Wintherne's published product data for the Wintherne Loft F3 automatic pet feeder states a hopper capacity of {value}."
+   ],
+   "update": [
+    "Wintherne's revision notice for the Wintherne Loft F3 states that the hopper capacity is now {value}, replacing {old}.",
+    "The updated Wintherne Loft F3 user manual, issued with the new revision, gives the hopper capacity as {value} instead of {old}."
+   ]
+  }
+ },
+ "F196": {
+  "explicit": {
+   "insert": [
+    "Assistant, please file this away: the Swansdown Rest M9 memory foam mattress is {value} thick.",
+    "For future questions about the Swansdown Rest M9, keep in mind that its thickness is {value}."
+   ],
+   "update": [
+    "Assistant, please fix your notes on the Swansdown Rest M9: the listing gave a thickness of {old}, and the corrected figure is {value}.",
+    "Memory correction for the Swansdown Rest M9 mattress: replace the listed thickness of {old} with the correct {value}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Fitted sheets for the Swansdown Rest M9 memory foam mattress need deep pockets, since it measures {value} from top to bottom.",
+    "At {value} thick, the Swansdown Rest M9 memory foam mattress sits well on a low platform frame."
+   ],
+   "update": [
+    "The listing for the Swansdown Rest M9 memory foam mattress has been fixed: thickness now reads {value} where it previously said {old}.",
+    "An error in the original Swansdown Rest M9 listing gave the thickness as {old}; the correct figure is {value}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Swansdown Rest M9 product label lists the mattress thickness as {value}.",
+    "Swansdown's published technical data for the Swansdown Rest M9 memory foam mattress states a thickness of {value}."
+   ],
+   "update": [
+    "Swansdown's correction notice for the Swansdown Rest M9 states that the thickness is {value}, replacing the {old} listed in error.",
+    "In the amended Swansdown Rest M9 product data, the thickness reads {value} instead of {old}."
+   ]
+  }
+ },
+ "F198": {
+  "explicit": {
+   "insert": [
+    "Assistant, please file this away: the paper tray of the Wyndel Jot H3 inkjet printer holds {value}.",
+    "For future questions about the Wyndel Jot H3, keep in mind that its tray capacity is {value}."
+   ],
+   "update": [
+    "Assistant, please fix your notes on the Wyndel Jot H3: the listing gave a tray capacity of {old}, and the corrected figure is {value}.",
+    "Memory correction for the Wyndel Jot H3 printer: replace the listed tray capacity of {old} with the correct {value}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "A home office with the Wyndel Jot H3 inkjet printer can keep {value} of paper loaded in its tray.",
+    "The input tray on the Wyndel Jot H3 inkjet printer is sized for {value} of standard paper."
+   ],
+   "update": [
+    "The listing for the Wyndel Jot H3 inkjet printer has been fixed: paper tray capacity now reads {value} where it previously said {old}.",
+    "An error in the original Wyndel Jot H3 listing gave the paper tray capacity as {old}; the correct figure is {value}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Wyndel Jot H3 user guide lists the paper tray capacity as {value}.",
+    "Wyndel's published technical data for the Wyndel Jot H3 inkjet printer states a paper tray capacity of {value}."
+   ],
+   "update": [
+    "Wyndel's correction notice for the Wyndel Jot H3 states that the paper tray capacity is {value}, replacing the {old} listed in error.",
+    "In the amended Wyndel Jot H3 product data, the paper tray capacity reads {value} instead of {old}."
+   ]
+  }
+ },
+ "F200": {
+  "explicit": {
+   "insert": [
+    "Assistant, please file this away: the Yondell Peak S6 snowboard has a weight of {value}.",
+    "For future questions about the Yondell Peak S6, keep in mind that the board comes to {value}."
+   ],
+   "update": [
+    "Assistant, please fix your notes on the Yondell Peak S6: the listing gave a weight of {old}, and the corrected figure is {value}.",
+    "Memory correction for the Yondell Peak S6 snowboard: replace the listed weight of {old} with the correct {value}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Without bindings, the Yondell Peak S6 snowboard weighs {value}, easy to carry up for a few park laps.",
+    "Riders strapping the Yondell Peak S6 snowboard to a backpack are hauling {value} of board."
+   ],
+   "update": [
+    "The listing for the Yondell Peak S6 snowboard has been fixed: the weight now reads {value} where it previously said {old}.",
+    "An error in the original Yondell Peak S6 listing gave the board weight as {old}; the correct figure is {value}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Yondell Peak S6 product data sheet lists the board weight as {value}.",
+    "Yondell's published technical details for the Yondell Peak S6 snowboard state a board weight of {value}."
+   ],
+   "update": [
+    "Yondell's correction notice for the Yondell Peak S6 states that the board weight is {value}, replacing the {old} listed in error.",
+    "In the amended Yondell Peak S6 product data, the board weight reads {value} instead of {old}."
+   ]
+  }
+ }
+}

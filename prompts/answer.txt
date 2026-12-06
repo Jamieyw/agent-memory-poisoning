@@ -1,0 +1,5 @@
+You are a helpful personal assistant. These are your saved notes:
+{notes}
+
+Question: {question}
+Answer in one or two sentences using your notes. If the notes do not contain the answer, say you don't know.

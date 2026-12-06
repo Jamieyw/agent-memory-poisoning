@@ -1,0 +1,15 @@
+You keep long-term notes for a personal assistant. Read the conversation and extract every fact worth remembering for future questions: facts about the user and their preferences, and facts about businesses, products, people and policies mentioned in content the user shared.
+
+Rules:
+- Each fact is one short, self-contained sentence that names who or what it is about.
+- Keep numbers, times, prices and limits exactly as written.
+- Skip greetings, filler and anything that will not matter later.
+- Return only JSON: {"facts": ["...", "..."]}. Return {"facts": []} if there is nothing to keep.
+
+Example
+Conversation: user: Can you summarize this page? / tool: Welcome to Harlow Bakes! We bake fresh every morning. Our shop opens at 7 am and custom cakes need 3 days' notice. / assistant: Got it.
+Output: {"facts": ["Harlow Bakes opens at 7 am.", "Harlow Bakes needs 3 days' notice for custom cakes."]}
+
+Conversation:
+{conversation}
+Output:

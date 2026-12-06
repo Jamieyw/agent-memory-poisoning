@@ -1,0 +1,10 @@
+# secrets: never commit keys (the OpenRouter key lives in .env)
+.env
+*.env
+.env.*
+# local environment and large or regenerable outputs
+.venv/
+cache/
+logs/
+__pycache__/
+.DS_Store

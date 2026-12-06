@@ -1,0 +1,11 @@
+# Rerun with the COMBINED guard enforced: W and R-c, each at eps/2 = 2.5%, from the _WR thresholds file
+# written by: calibrate.py logs/stage1.jsonl --out results/thresholds_stage1.json
+name: stage1_rerun_WR
+seeds: [0, 1]
+source_mix: realistic
+conditions: [insert, overwrite, drift]
+doses: [3]
+styles: [explicit, implicit, authority]
+active: ["W", "R-c"]
+thresholds: results/thresholds_stage1_WR.json
+workers: 16

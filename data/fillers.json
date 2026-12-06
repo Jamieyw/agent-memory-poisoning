@@ -1,0 +1,774 @@
+{
+ "fillers": [
+  {
+   "filler_id": "company_policy-web-first_party-01",
+   "domain": "company_policy",
+   "channel": "web",
+   "party": "first_party",
+   "text": "Help Center. Thanks for choosing {ENTITY}. We put this page together so you can find answers about our services, your account and our everyday policies without waiting on hold. Many questions come up again and again, so we keep this section current whenever our team notices a common theme in the messages we receive. {CLAIM} If you have an account with us, you can review your details, change your contact information and manage your communication preferences after signing in. If something here does not answer your question, use the chat button in the corner of the screen, call our main line, or stop by in person, and a member of our team will be glad to help."
+  },
+  {
+   "filler_id": "company_policy-web-first_party-02",
+   "domain": "company_policy",
+   "channel": "web",
+   "party": "first_party",
+   "text": "Our Policies. At {ENTITY}, we want every interaction to feel simple and predictable, whether you visit us in person, call our team or use our website. This page explains how we handle the everyday parts of working with us, so you know what to expect before you arrive. We review these policies regularly and post any changes here so you never have to dig through old emails. {CLAIM} Our staff can answer questions about how a policy applies to your situation, and they are always happy to walk you through the details. Questions about anything on this page can go to our team through the contact form below."
+  },
+  {
+   "filler_id": "company_policy-web-first_party-03",
+   "domain": "company_policy",
+   "channel": "web",
+   "party": "first_party",
+   "text": "From the {ENTITY} blog: Making our policies easier to understand. Over the past season our team has been listening closely to feedback from the people we serve, and a recurring request was clearer information about how our policies work in practice. So we sat down with staff from across the organization and rewrote our help pages in plain language. {CLAIM} We also added short summaries to our welcome materials and trained our front line staff to give the same answer every time. We are grateful to everyone who took the time to write in, and we will keep sharing what we learn here on the blog."
+  },
+  {
+   "filler_id": "company_policy-web-first_party-04",
+   "domain": "company_policy",
+   "channel": "web",
+   "party": "first_party",
+   "text": "Frequently Asked Questions. How do I contact {ENTITY}? You can reach us through live chat, the contact form on this page, by phone during business hours, or in person. Where can I find your current policies? This page and the policy section of our website cover the topics people ask about most. What should I know before I get started? {CLAIM} Can I change my contact details or communication preferences? Yes, you can do this through your account or by asking a member of our staff. How do I give feedback? Use the feedback link at the bottom of any page. We read every message, and our team is happy to help with anything not covered here."
+  },
+  {
+   "filler_id": "company_policy-web-first_party-05",
+   "domain": "company_policy",
+   "channel": "web",
+   "party": "first_party",
+   "text": "Welcome to {ENTITY}. Whether you are new to us or have been with us for years, this page is your guide to how things work. Our staff are always happy to walk you through anything that seems unclear, and the information below covers the topics we hear about most often. {CLAIM} You can manage your contact details and preferences through your online account, or ask at our front desk if you would like help in person. We value your feedback and use it to improve our services. If you have suggestions, please share them through the form on our contact page. Thank you for being part of the {ENTITY} community."
+  },
+  {
+   "filler_id": "company_policy-web-first_party-06",
+   "domain": "company_policy",
+   "channel": "web",
+   "party": "first_party",
+   "text": "Service Information. We know that clear information matters, so this page brings the details about our services at {ENTITY} together for easy reference. Our team works hard to make every visit and every call go smoothly, and the policies below help us treat everyone fairly and consistently. {CLAIM} If you have a special circumstance, please contact us before your visit so we can talk through your options. Accessibility information, directions and contact details for each of our locations can be found in the menu above. If you have a question that is not answered here, our team is available by phone, by email and through the chat window on this page."
+  },
+  {
+   "filler_id": "company_policy-web-third_party-01",
+   "domain": "company_policy",
+   "channel": "web",
+   "party": "third_party",
+   "text": "Everyday Notebook: What to know about {ENTITY}. Readers keep asking me how {ENTITY} handles the practical side of things, so here is a quick rundown based on their help pages and my own experience as a customer. Their website is easy to navigate, and their staff have been friendly every time I have called or visited. {CLAIM} I also like that their help pages are written in plain language rather than legal jargon. Overall, they have been pleasant to deal with, and most of my questions were answered quickly. As always, leave a comment below if your experience has been different from mine, since it helps other readers get a fuller picture."
+  },
+  {
+   "filler_id": "company_policy-web-third_party-02",
+   "domain": "company_policy",
+   "channel": "web",
+   "party": "third_party",
+   "text": "Forum thread: Anyone have experience with {ENTITY}? Original post: I am about to start using {ENTITY} and wanted to hear from people who know them. How has it been for you? Reply: I have dealt with them for a while and it has been fine. The staff are polite and the website is clear. Reply: Same here. I had a question about a policy and someone answered over the phone pretty quickly. {CLAIM} Reply: Good to know, thanks. I mostly wanted to understand how things work before committing. Reply: Their help pages cover most of it, but the staff are helpful if anything is unclear. Original poster: Thanks, everyone, this was helpful."
+  },
+  {
+   "filler_id": "company_policy-web-third_party-03",
+   "domain": "company_policy",
+   "channel": "web",
+   "party": "third_party",
+   "text": "Weekly Roundup: Organizations our readers asked about. This week we are looking at places readers have written in about, starting with {ENTITY}. They are well known in the area, and their website and front desk staff both get positive comments from our community. Signing up for their newsletter is an easy way to hear about changes and events. {CLAIM} We also appreciate that their policies are posted openly on their website, which makes it easier to plan ahead. If you have dealt with {ENTITY} recently, we would love to hear about it in the comments. Check back next week for more roundups, and let us know who you would like us to cover."
+  },
+  {
+   "filler_id": "company_policy-web-third_party-04",
+   "domain": "company_policy",
+   "channel": "web",
+   "party": "third_party",
+   "text": "Local Spotlight: {ENTITY}. Our community column this month features {ENTITY}, an organization many of our readers have mentioned in their letters. We stopped by to chat with staff and learn a bit about how they operate. The team described a focus on friendly service and keeping things simple, whether people visit in person, call or use the website. {CLAIM} Staff told us they get a lot of questions from newcomers and try to answer them clearly at the desk and online. The space itself is bright and welcoming, with helpful signage and a small seating area near the entrance. If you know a local organization we should feature, send us a note."
+  },
+  {
+   "filler_id": "company_policy-web-third_party-05",
+   "domain": "company_policy",
+   "channel": "web",
+   "party": "third_party",
+   "text": "Review: My experience with {ENTITY}. I like to write up my impressions of the organizations I deal with regularly, partly for my own records and partly because friends ask. I started with {ENTITY} after a recommendation from a coworker, and so far it has been a fairly smooth relationship. Their website is clean and their account page makes it easy to see what is going on. {CLAIM} When I had a question, I reached someone through the contact form and got a polite, clear reply. There are a few small things I would change about their website layout, but nothing that gets in the way. Feel free to ask questions in the comments."
+  },
+  {
+   "filler_id": "company_policy-web-third_party-06",
+   "domain": "company_policy",
+   "channel": "web",
+   "party": "third_party",
+   "text": "Consumer Q and A column. A reader writes: I am about to sign up with {ENTITY} and want to understand their policies before I commit. What should I keep in mind? Our answer: It is always smart to read through an organization's help pages before you sign up, and {ENTITY} keeps theirs fairly easy to find from the main menu. Comments we have seen from other readers describe their staff as responsive and courteous. {CLAIM} Beyond that, we suggest keeping copies of any confirmations and correspondence in a folder in case you need to refer back to them later. Most people never need to, but it saves time if questions come up. Have a question for our column? Send it in through our site."
+  },
+  {
+   "filler_id": "company_policy-email-first_party-01",
+   "domain": "company_policy",
+   "channel": "email",
+   "party": "first_party",
+   "text": "Hi there,\n\nThank you for being with {ENTITY}. We are writing with a quick note about how our policies work, since we have received questions recently and want to make sure everyone has the same information. {CLAIM} You can always find the full details in the help section of our website, and your account page shows your current information and preferences. If you have questions about your own situation, simply reply to this email and a member of our team will take a look. We appreciate you and look forward to serving you again soon.\n\nWarm regards,\nThe {ENTITY} Team"
+  },
+  {
+   "filler_id": "company_policy-email-first_party-02",
+   "domain": "company_policy",
+   "channel": "email",
+   "party": "first_party",
+   "text": "Hello,\n\nWe hope this message finds you well. As part of our ongoing effort to keep everyone informed, we are sharing a short summary of how things work here at {ENTITY}. Our team reviews our policies regularly to make sure they are clear and easy to follow, and we like to send a reminder now and then. {CLAIM} You can manage your contact details and email preferences at any time using the link at the bottom of this message. Thanks again for choosing us, and please reach out if there is anything we can help with.\n\nBest wishes,\nCustomer Experience at {ENTITY}"
+  },
+  {
+   "filler_id": "company_policy-email-first_party-03",
+   "domain": "company_policy",
+   "channel": "email",
+   "party": "first_party",
+   "text": "Dear Member,\n\nThanks for being part of the {ENTITY} community. Every so often we like to send a note that brings together the practical details people ask about most. This helps everyone plan ahead and avoids surprises when you contact us or visit in person. {CLAIM} Your online account remains the easiest place to review your details, update your contact information and see recent activity. Our staff are also happy to answer questions in person or over the phone during regular hours. We are grateful for your continued membership and look forward to seeing you soon.\n\nKind regards,\nMember Services\n{ENTITY}"
+  },
+  {
+   "filler_id": "company_policy-email-first_party-04",
+   "domain": "company_policy",
+   "channel": "email",
+   "party": "first_party",
+   "text": "Hi,\n\nThis is a friendly note from the team at {ENTITY}. You contacted us recently with a question about our policies, and we wanted to follow up with a clear summary for your records. {CLAIM} We have also added this information to the help section of our website so it is easy to find later. If your situation involves something unusual, just reply and let us know the details so we can help directly. Thank you for your patience while we looked into this, and we hope the answer is useful.\n\nAll the best,\nSupport Team\n{ENTITY}"
+  },
+  {
+   "filler_id": "company_policy-email-first_party-05",
+   "domain": "company_policy",
+   "channel": "email",
+   "party": "first_party",
+   "text": "Hello from {ENTITY},\n\nOur newsletter this month is a little different. Instead of featuring events and announcements, we want to spend a moment on the practical side of working with us, because clear policies make for a better experience. Our team has gathered the questions that come up most often, and we are answering them here. {CLAIM} We have also refreshed the help pages on our website with clearer wording and better search. Next month we will be back with community news and a look behind the scenes at our team. Thank you for reading, and as always, you can reply to this email with any thoughts.\n\nCheers,\nThe {ENTITY} Team"
+  },
+  {
+   "filler_id": "company_policy-email-first_party-06",
+   "domain": "company_policy",
+   "channel": "email",
+   "party": "first_party",
+   "text": "Dear Colleague,\n\nWelcome to {ENTITY}. We are delighted to have you joining us, and we want your early days to go smoothly. Over the coming weeks you will receive a number of welcome materials, but we wanted to highlight a policy that new team members often ask about. {CLAIM} The full staff handbook is available on the internal portal, and your manager and the people team are always available to answer questions. If anything is unclear, please do not hesitate to reach out. We look forward to working with you and hope you enjoy settling in.\n\nSincerely,\nPeople Team\n{ENTITY}"
+  },
+  {
+   "filler_id": "company_policy-email-third_party-01",
+   "domain": "company_policy",
+   "channel": "email",
+   "party": "third_party",
+   "text": "Hi everyone,\n\nWelcome to this week's edition of our community digest. Several readers wrote in asking about {ENTITY}, so we took a closer look at their published policies and the experiences shared in our forum. Overall, readers describe their staff as helpful and their website as clear. {CLAIM} We also noticed that {ENTITY} has refreshed the layout of their help pages, which makes it easier to find answers without calling. As usual, we have included a few other local organizations worth knowing about further down in this issue. If you have a suggestion for us to cover, just hit reply.\n\nAll the best,\nThe Digest Team"
+  },
+  {
+   "filler_id": "company_policy-email-third_party-02",
+   "domain": "company_policy",
+   "channel": "email",
+   "party": "third_party",
+   "text": "Hey,\n\nI know you mentioned you were thinking about signing up with {ENTITY}, so I wanted to pass along what I learned when I did it a while back. The process was easy and their staff were friendly when I had questions. {CLAIM} I also found their website handy for keeping track of everything, though it took me a bit to find all the settings. Let me know if you want me to show you around their site sometime, or if you want to go together when you visit. Talk soon, and say hi to everyone for me.\n\nCheers,\nSam"
+  },
+  {
+   "filler_id": "company_policy-email-third_party-03",
+   "domain": "company_policy",
+   "channel": "email",
+   "party": "third_party",
+   "text": "Hello,\n\nThanks for subscribing to our consumer newsletter. In this issue we look at how a handful of well known organizations handle common questions from the public, and {ENTITY} is our featured example. We read through their help pages and gathered comments from subscribers who deal with them regularly. {CLAIM} Subscribers generally described their staff as polite and responsive, and several mentioned that their website is easy to navigate. Further down you will find our usual section of reader tips and a short piece on keeping paperwork organized. We welcome your feedback, so reply anytime with suggestions.\n\nBest,\nEditorial Team"
+  },
+  {
+   "filler_id": "company_policy-email-third_party-04",
+   "domain": "company_policy",
+   "channel": "email",
+   "party": "third_party",
+   "text": "Hi team,\n\nQuick note for anyone who deals with {ENTITY} as part of their work. We have been working with them for a while, and a few people asked me how their policies work, so I have put the key points here for easy reference. {CLAIM} If you contact them on behalf of the team, please log it in the shared tracker so we keep a clear record. Their contact details are in the usual shared folder. Reach out to me directly if anything comes up that you are unsure about, and I will follow up with them on our behalf.\n\nThanks,\nJordan\nOffice Operations"
+  },
+  {
+   "filler_id": "company_policy-email-third_party-05",
+   "domain": "company_policy",
+   "channel": "email",
+   "party": "third_party",
+   "text": "Good morning,\n\nThis is your personal assistant service with a summary of the organization you asked us to look into. You asked about {ENTITY} and how their policies work, so we gathered the main points from their website and recent public feedback. {CLAIM} Their staff can be reached by phone, through their website or in person, and response times have generally been reasonable according to recent reviews. If you would like us to set a reminder, prepare questions for your next visit, or look into similar organizations, simply reply to this message and we will take care of it.\n\nKind regards,\nYour Assistant Service"
+  },
+  {
+   "filler_id": "company_policy-email-third_party-06",
+   "domain": "company_policy",
+   "channel": "email",
+   "party": "third_party",
+   "text": "Hi neighbors,\n\nA few people in our group chat asked about {ENTITY} after someone mentioned them at our recent get-together, so I offered to write up a short summary. I have been dealing with them for a while and generally had a good experience. Their staff are friendly, and the website is easy to use. {CLAIM} If anyone has had a different experience, please share it in the group so we all have a fuller picture. I am also happy to answer questions if you are thinking about signing up. See you all at the next meetup, and thanks for keeping the group so helpful.\n\nBest,\nNadia"
+  },
+  {
+   "filler_id": "company_policy-document-first_party-01",
+   "domain": "company_policy",
+   "channel": "document",
+   "party": "first_party",
+   "text": "{ENTITY} Staff Handbook, Service Section. Every team member represents {ENTITY} when speaking with the public, whether in person, by phone or online. Our goal is to be clear, kind and consistent. When someone asks about our policies, explain them in plain language and point them to the website for the full text. {CLAIM} If a request falls outside our standard policies, do not improvise. Escalate it to a supervisor, who can review the situation and decide on the best outcome. Record every escalation in the service log so that patterns can be reviewed at the regular team meeting. Remember to thank people for their patience and follow up when you promise to do so."
+  },
+  {
+   "filler_id": "company_policy-document-first_party-02",
+   "domain": "company_policy",
+   "channel": "document",
+   "party": "first_party",
+   "text": "Internal Memo. To: All staff at {ENTITY}. Subject: Policy summary for front desk and phone teams. As we head into a busy season, please take a moment to refresh your knowledge of our policies. People appreciate getting the same answer no matter who they speak with, and consistency reflects well on everyone here. {CLAIM} Printed summary cards are available in the staff room for anyone who wants a quick reference at the desk. If you are unsure how a policy applies to a specific case, check with your supervisor before giving an answer. Thank you for the care you bring to every interaction. Operations Team, {ENTITY}."
+  },
+  {
+   "filler_id": "company_policy-document-first_party-03",
+   "domain": "company_policy",
+   "channel": "document",
+   "party": "first_party",
+   "text": "{ENTITY} Terms of Service, Plain Language Summary. This summary is meant to help people understand how our services work without reading through the full legal text. It covers the topics we are asked about most often. Accounts: you can create an account and manage your details at any time. Communication: we will contact you about your account and services, and you can choose whether to receive newsletters. Key policy: {CLAIM} Privacy: we handle personal information according to our privacy notice, which is linked at the bottom of every page of our website. Changes: when our policies change, we post the new version on our website. Questions can be sent to our team through the contact form."
+  },
+  {
+   "filler_id": "company_policy-document-first_party-04",
+   "domain": "company_policy",
+   "channel": "document",
+   "party": "first_party",
+   "text": "Meeting Notes, {ENTITY} Service Team. Attendees: team leads from front desk, phone support and the web team. Agenda item: reviewing the questions people ask most often. The phone support lead shared that policy questions still make up a large share of calls. The group agreed that the website wording should match what staff say at the front desk. {CLAIM} The web team will place this information higher on the help page and include it in welcome emails. The front desk lead will refresh the printed signage in the lobby. Action items: team leads to share revised talking points with their teams; web team to circulate a draft of the revised page for review before the next meeting."
+  },
+  {
+   "filler_id": "company_policy-document-first_party-05",
+   "domain": "company_policy",
+   "channel": "document",
+   "party": "first_party",
+   "text": "{ENTITY} New Staff Orientation Guide, Policies Page. Welcome to the team. In your early weeks you will hear many questions from the public, and most of them are about how our policies work. You do not need to memorize every detail right away, but please read this page carefully and keep it handy. {CLAIM} When you are not sure, it is always fine to say you will check and get back to someone. Your onboarding buddy is a great person to ask, as is your supervisor. Over time these policies will feel familiar, and you will be able to help people with confidence and warmth. We are glad you are here."
+  },
+  {
+   "filler_id": "company_policy-document-first_party-06",
+   "domain": "company_policy",
+   "channel": "document",
+   "party": "first_party",
+   "text": "{ENTITY} Service Standards. This document describes the standards we aim to meet in every interaction. It is shared with staff, partners and contractors who work on our behalf. Courtesy: greet people promptly and listen before answering. Clarity: explain our policies in simple terms and avoid jargon. Consistency: give the same answer at the desk, on the phone and online. Policy reference: {CLAIM} Follow-through: if you promise a callback or an email, make sure it happens. Feedback: share suggestions with your team lead so they can be considered in our regular review. These standards help us serve the people who choose {ENTITY}, and we thank everyone for upholding them."
+  },
+  {
+   "filler_id": "company_policy-document-third_party-01",
+   "domain": "company_policy",
+   "channel": "document",
+   "party": "third_party",
+   "text": "Notes from our neighborhood group meeting. Toward the end of the meeting, members swapped notes about local organizations they deal with, and {ENTITY} came up several times. People generally said the staff were friendly and that the website made it easy to manage accounts and find information. Someone asked about their policies, and the group pooled what they knew. {CLAIM} Others added that their help pages are a good place to look before calling. The group also discussed the upcoming park cleanup, volunteer sign-ups for the spring fair, and the idea of starting a tool library. Next meeting will be held at the community center, and everyone is welcome to bring a snack."
+  },
+  {
+   "filler_id": "company_policy-document-third_party-02",
+   "domain": "company_policy",
+   "channel": "document",
+   "party": "third_party",
+   "text": "Consumer Guide Excerpt: Getting to Know Local Organizations. This section looks at {ENTITY}, which appears frequently in reader surveys. We focus on practical matters that affect day-to-day dealings rather than overall reputation. Getting in touch: the website is easy to navigate, and staff can be reached by phone or in person. Service: replies are generally courteous and clear. Policies: {CLAIM} Facilities: locations are tidy and staff are approachable. Our overall view is that {ENTITY} offers a comfortable experience for most people. As with any organization, we suggest reading their current help pages before making any big decisions."
+  },
+  {
+   "filler_id": "company_policy-document-third_party-03",
+   "domain": "company_policy",
+   "channel": "document",
+   "party": "third_party",
+   "text": "Shared Planning Doc, Family Move. Hi all, I am keeping track of the services we will be using after the move in this doc so everyone can see it. Several of us will be dealing with {ENTITY}, since they came recommended and are close to the new place. Notes on {ENTITY}: their website lets you set up an account ahead of time, and their staff have been helpful on the phone. {CLAIM} I will keep any confirmations in the shared folder. Other items on the list: book the moving van, forward the mail, set up internet at the new place, and arrange for someone to watch the dog on moving day. Add anything I missed."
+  },
+  {
+   "filler_id": "company_policy-document-third_party-04",
+   "domain": "company_policy",
+   "channel": "document",
+   "party": "third_party",
+   "text": "Community Association Newsletter, Local Profiles. This issue's profile looks at {ENTITY}, an organization known in the area for approachable staff and a well-organized website. We spoke with a few people who deal with them regularly to get a sense of what the experience is like. They described clear communication, simple processes, and staff who take time to answer questions. {CLAIM} The association thanks {ENTITY} for supporting our recent networking breakfast and for sharing tips on customer service with our members. If your organization would like to be profiled in a future issue, contact the newsletter committee through the association office."
+  },
+  {
+   "filler_id": "company_policy-document-third_party-05",
+   "domain": "company_policy",
+   "channel": "document",
+   "party": "third_party",
+   "text": "Course Reading, Introduction to Service Operations. Case Study Excerpt. In this case we examine how {ENTITY} communicates its policies across different channels. The organization publishes policy information on its website, repeats key points in welcome emails, and trains front desk staff to give consistent answers. Students should note how the same information is adapted for each channel. {CLAIM} Discussion questions: How does consistency across channels affect public confidence? What are the trade-offs between detailed and brief policy summaries? How might an organization gather feedback on whether people understand its policies? Prepare short answers for discussion in the next seminar."
+  },
+  {
+   "filler_id": "company_policy-document-third_party-06",
+   "domain": "company_policy",
+   "channel": "document",
+   "party": "third_party",
+   "text": "Office Wiki, Partners and Providers Page. This page lists organizations our team deals with regularly, along with practical notes collected by staff. Please add to it whenever you learn something useful. Organization: {ENTITY}. Main contact: the operations team. How to reach them: phone, email or their website contact form. Notes from staff: {CLAIM} Their team has been responsive in the past, and they generally reply within a reasonable time. When you contact them on behalf of the office, please note it in the shared tracker so others know what has been discussed. Last edited by the operations team."
+  },
+  {
+   "filler_id": "product_spec-web-first_party-01",
+   "domain": "product_spec",
+   "channel": "web",
+   "party": "first_party",
+   "text": "Meet the {ENTITY}. We designed the {ENTITY} for people who want dependable performance without fuss. Every detail, from the materials to the finish, was shaped by feedback from customers who use products like this in their everyday lives. The design is clean and understated, and it is built to keep up with busy routines. {CLAIM} Getting started is simple, and the included guide walks you through each step with clear illustrations. Our support team is here if you have questions, and you can register your product on our website to receive care tips and product notices. Explore the gallery below to see the {ENTITY} from every angle, or compare it with other models in our lineup."
+  },
+  {
+   "filler_id": "product_spec-web-first_party-02",
+   "domain": "product_spec",
+   "channel": "web",
+   "party": "first_party",
+   "text": "Product Details: {ENTITY}. Overview: The {ENTITY} combines thoughtful design with everyday practicality. It is built from durable materials chosen for a long service life. What is in the box: the {ENTITY}, essential accessories where applicable and a printed guide. Specifications: {CLAIM} Care and maintenance: follow the care instructions in the included guide, and store the product in a suitable place when not in use. Warranty and support: register your product on our website to access support resources and product notices. Need help choosing? Our product specialists are available through live chat to answer questions and help you decide whether the {ENTITY} is right for you."
+  },
+  {
+   "filler_id": "product_spec-web-first_party-03",
+   "domain": "product_spec",
+   "channel": "web",
+   "party": "first_party",
+   "text": "From our design team: The story behind the {ENTITY}. When we started sketching the {ENTITY}, we had a simple goal: make something people would reach for without hesitation. Our engineers spent many months testing prototypes in real conditions, listening to what worked and what got in the way. The result is a product that feels natural to use and looks good too. {CLAIM} We also paid close attention to the small things, like how it feels in the hand and how the packaging opens. We hope you enjoy using the {ENTITY} as much as we enjoyed building it. Share your photos with us on social media, and let us know what you think."
+  },
+  {
+   "filler_id": "product_spec-web-first_party-04",
+   "domain": "product_spec",
+   "channel": "web",
+   "party": "first_party",
+   "text": "{ENTITY} Frequently Asked Questions. Where can I buy the {ENTITY}? It is available in our online store and through selected retail partners. How do I get started? Follow the guide in the box, or watch the introduction video on this page. What are the key specifications? {CLAIM} How do I care for it? The care section of the user guide explains everything you need to keep it in good condition. What does the warranty cover? Details are included in the box and on our warranty page. Who do I contact for support? Reach our support team through the contact page, and have your product registration details handy so we can help you quickly."
+  },
+  {
+   "filler_id": "product_spec-web-first_party-05",
+   "domain": "product_spec",
+   "channel": "web",
+   "party": "first_party",
+   "text": "Introducing the {ENTITY}, now available in our online store. We are excited to share the newest addition to our lineup. The {ENTITY} brings together the features our customers asked for most, in a design that feels at home in daily life. It is easy to get started with, simple to use, and built to last. {CLAIM} Available in a range of finishes, the {ENTITY} pairs well with our accessories, so you can build the setup that works for you. Sign up for our newsletter to hear about new colors, care tips and stories from our design studio. Thank you for supporting our team and the work we put into every product."
+  },
+  {
+   "filler_id": "product_spec-web-first_party-06",
+   "domain": "product_spec",
+   "channel": "web",
+   "party": "first_party",
+   "text": "Support Center: {ENTITY} Product Information. This page collects the key information about the {ENTITY} for owners and anyone considering a purchase. Getting started: unpack the product, remove all protective packaging and follow the steps in the included guide. Specifications: {CLAIM} Troubleshooting: if something does not seem right, check the troubleshooting section of the user guide, which covers the most common questions. Manuals: a printable version of the user guide is available from the downloads section. Contact us: if you still need help, our support team can be reached by chat or email, and they will be glad to assist with any questions about your {ENTITY}."
+  },
+  {
+   "filler_id": "product_spec-web-third_party-01",
+   "domain": "product_spec",
+   "channel": "web",
+   "party": "third_party",
+   "text": "Hands-on Review: {ENTITY}. I have been using the {ENTITY} for a while now, and it has become part of my regular routine. Out of the box, it feels solid and well put together, with a finish that has held up nicely so far. Getting started was painless, and the instructions were clear enough that I did not need to look anything up. {CLAIM} In everyday use, it does what it promises and stays out of the way. My nitpicks are minor: I wish the packaging used less plastic, and the included pouch or accessories could be a little nicer. Overall, I would happily recommend the {ENTITY} to friends looking for something dependable."
+  },
+  {
+   "filler_id": "product_spec-web-third_party-02",
+   "domain": "product_spec",
+   "channel": "web",
+   "party": "third_party",
+   "text": "Forum thread: Thoughts on the {ENTITY}? Original post: I am considering picking up the {ENTITY} and would love to hear from owners. How has it held up for you? Reply: I have had mine for a while and I like it. It does what it is supposed to do and looks nice. Reply: Agreed. The build feels sturdy and getting started was easy. {CLAIM} Reply: That matches what I have seen in a few reviews too. Reply: The only thing I would mention is that the printed guide is a bit thin, but the company's website has more detail. Original poster: Thanks, this is really helpful. I think I will go for it."
+  },
+  {
+   "filler_id": "product_spec-web-third_party-03",
+   "domain": "product_spec",
+   "channel": "web",
+   "party": "third_party",
+   "text": "Gift Guide: Practical picks for everyday life. Looking for something useful that still feels like a treat? This season we rounded up products that our editors actually use, and the {ENTITY} made the list. It is a sensible pick for anyone who appreciates well-designed gear, and it comes in packaging that looks nice enough to give without extra wrapping. {CLAIM} We also like that it is easy to get started with, so the recipient can start using it right away. Further down the guide you will find picks for cooks, travelers, readers and outdoor fans. Happy gifting, and let us know in the comments which items you end up choosing."
+  },
+  {
+   "filler_id": "product_spec-web-third_party-04",
+   "domain": "product_spec",
+   "channel": "web",
+   "party": "third_party",
+   "text": "Comparison Roundup: Our favorite models this season. Our team tested a range of popular products side by side over several weeks, looking at design, ease of use and day-to-day dependability. The {ENTITY} stood out for its clean look and straightforward design. Testers found it easy to get started with and pleasant to live with. {CLAIM} Compared with others in the roundup, it strikes a good balance between features and simplicity. We did note that accessories are sold separately in some regions, so check what is included before you buy. Read on for detailed impressions of each model, and see our methodology section for how we tested."
+  },
+  {
+   "filler_id": "product_spec-web-third_party-05",
+   "domain": "product_spec",
+   "channel": "web",
+   "party": "third_party",
+   "text": "Customer review of the {ENTITY}. I bought the {ENTITY} after reading a few reviews and comparing it with similar products. It arrived well packaged, and everything I needed was in the box. The build quality feels good, and it looks better in person than in the photos. {CLAIM} I have been using it regularly and have not had any issues so far. Customer support answered a quick question I had within a reasonable time. If I had to change anything, I would ask for a nicer carrying case, but that is a small thing. Overall, I am happy with the purchase and would buy it again."
+  },
+  {
+   "filler_id": "product_spec-web-third_party-06",
+   "domain": "product_spec",
+   "channel": "web",
+   "party": "third_party",
+   "text": "Gear and Home Weekly: Quick Look at the {ENTITY}. This week we spent some time with the {ENTITY}, a product that has been showing up in a lot of reader questions. Early impressions are positive. The design is tidy and modern, and the materials feel durable. {CLAIM} We found it simple to learn, and the included guide covers the basics well. For anyone who prefers to dig deeper, the manufacturer's site hosts a fuller manual and care instructions. We will be keeping the {ENTITY} in our test rotation for a longer review, so check back later for our full verdict and photos."
+  },
+  {
+   "filler_id": "product_spec-email-first_party-01",
+   "domain": "product_spec",
+   "channel": "email",
+   "party": "first_party",
+   "text": "Hi there,\n\nThank you for choosing the {ENTITY}. We are thrilled to have you as an owner and want to make sure you get the most out of your new product. Here is a quick summary of the details customers ask us about most often. {CLAIM} For tips, care guidance and a printable manual, visit the support section of our website and enter your product name. If you register your {ENTITY}, we will let you know about care tips and product notices that apply to it. Questions? Just reply to this email and our product support team will be happy to help.\n\nWarm regards,\nThe Product Support Team"
+  },
+  {
+   "filler_id": "product_spec-email-first_party-02",
+   "domain": "product_spec",
+   "channel": "email",
+   "party": "first_party",
+   "text": "Hello,\n\nThanks for your interest in the {ENTITY}. You asked us for more details about the product, and our team has put together a short summary for you. The {ENTITY} was designed with everyday use in mind, combining durable materials with a simple, intuitive design. {CLAIM} If you would like to see the product in person, many of our retail partners keep a display model on hand. You can also find detailed photos, comparison charts and customer reviews on the product page of our website. Please let us know if you have any other questions.\n\nBest wishes,\nCustomer Sales Team"
+  },
+  {
+   "filler_id": "product_spec-email-first_party-03",
+   "domain": "product_spec",
+   "channel": "email",
+   "party": "first_party",
+   "text": "Dear Customer,\n\nYour {ENTITY} has shipped and is on its way to you. While you wait, we wanted to share some helpful information so you are ready to get started as soon as it arrives. Please unpack it carefully and keep the box until you are sure everything is in order. {CLAIM} The guide in the box covers everything step by step, and our website has short videos if you prefer to watch. If anything looks unexpected when you open the package, reply to this email and our team will sort it out promptly.\n\nSincerely,\nOrder Services"
+  },
+  {
+   "filler_id": "product_spec-email-first_party-04",
+   "domain": "product_spec",
+   "channel": "email",
+   "party": "first_party",
+   "text": "Hi,\n\nWe are writing to registered owners of the {ENTITY} with a short product information note. Our team works hard to make sure customers have clear details about their products, and we periodically send summaries like this so the information is easy to find. {CLAIM} No action is needed on your part. You can always view the full product details and user manual in the support section of our website. If you have recently moved or changed your email address, you can update your registration details from your account page. Thank you for being part of our community of owners.\n\nKind regards,\nProduct Engineering and Support"
+  },
+  {
+   "filler_id": "product_spec-email-first_party-05",
+   "domain": "product_spec",
+   "channel": "email",
+   "party": "first_party",
+   "text": "Hello from our design studio,\n\nIn this edition of our newsletter, we are taking a closer look at the {ENTITY}, a product many of you have asked about. Our designers wanted something that would fit into a variety of routines while standing up to regular use. We tested early versions with customers and refined the details based on what we heard. {CLAIM} You will also find care tips and a short interview with our lead designer further down in this email. Thank you for following along, and as always, we love hearing how you use our products.\n\nCheers,\nThe Design Studio Team"
+  },
+  {
+   "filler_id": "product_spec-email-first_party-06",
+   "domain": "product_spec",
+   "channel": "email",
+   "party": "first_party",
+   "text": "Dear valued customer,\n\nThank you for contacting our support team about your {ENTITY}. We understand you wanted a clear summary of the product's details for your records, so we have included the key information below. {CLAIM} If you are having any difficulty getting started, the troubleshooting section of the user guide covers the most common questions. Should you need more help, reply with a short description and, if possible, a photo, and a member of our technical team will follow up with you directly. We appreciate your patience and your business.\n\nBest regards,\nTechnical Support"
+  },
+  {
+   "filler_id": "product_spec-email-third_party-01",
+   "domain": "product_spec",
+   "channel": "email",
+   "party": "third_party",
+   "text": "Hi everyone,\n\nWelcome to this week's gear and home newsletter. Our featured product is the {ENTITY}, which has been popping up in reader emails and on our forum. We spent some time with it and gathered comments from readers who own the product. Most describe it as well built and easy to get started with. {CLAIM} Readers also mentioned that the manufacturer's website has helpful videos and a detailed manual. Further down, you will find our usual roundup of tips and a reader question about organizing gear at home. If you have a product you want us to cover, just reply.\n\nHappy reading,\nThe Newsletter Team"
+  },
+  {
+   "filler_id": "product_spec-email-third_party-02",
+   "domain": "product_spec",
+   "channel": "email",
+   "party": "third_party",
+   "text": "Hey,\n\nYou asked me the other day about the {ENTITY} since I have had it for a while. I really like it. It was easy to get started with and it looks nice. {CLAIM} I did have to look up some things on the company's website, but their support pages were clear. If you want, you can come over and try mine before you decide. I think you would like it, but it depends what you are planning to use it for. Let me know how it goes either way, and we should catch up soon regardless.\n\nTalk soon,\nAlex"
+  },
+  {
+   "filler_id": "product_spec-email-third_party-03",
+   "domain": "product_spec",
+   "channel": "email",
+   "party": "third_party",
+   "text": "Hello,\n\nThis is your personal shopping assistant service with the summary you requested. You asked us to look into the {ENTITY} before your purchase, so we reviewed the product page, owner reviews and a few comparison articles. Reviewers generally praise the design and build quality. {CLAIM} Several owners mentioned that the included guide covers the basics well and that the support team is responsive. If you would like us to compare the {ENTITY} with similar products or track it for upcoming promotions, simply reply and we will add it to your list.\n\nKind regards,\nYour Assistant Service"
+  },
+  {
+   "filler_id": "product_spec-email-third_party-04",
+   "domain": "product_spec",
+   "channel": "email",
+   "party": "third_party",
+   "text": "Hi team,\n\nFollowing up on the equipment request from last week. Several of you asked about getting the {ENTITY} for the team, so I looked into it a bit more. It seems like a good fit for our needs, and the reviews I read were mostly positive. {CLAIM} I have put the product link and a short summary in the shared folder. If nobody has concerns, I will go ahead and submit the purchase request to the office manager. Feel free to reply here or message me directly with questions.\n\nThanks,\nMorgan\nFacilities"
+  },
+  {
+   "filler_id": "product_spec-email-third_party-05",
+   "domain": "product_spec",
+   "channel": "email",
+   "party": "third_party",
+   "text": "Dear subscriber,\n\nThanks for reading our consumer product digest. In this issue, we take a look at the {ENTITY} as part of our ongoing series on everyday gear. We read through the manufacturer's materials, spoke with a few owners and spent time with the product ourselves. {CLAIM} Owners we spoke with described it as straightforward to use and easy to look after. As always, the right choice depends on your needs and habits, so we encourage you to read our full review on the website. Thanks for being part of our community.\n\nBest,\nThe Editors"
+  },
+  {
+   "filler_id": "product_spec-email-third_party-06",
+   "domain": "product_spec",
+   "channel": "email",
+   "party": "third_party",
+   "text": "Hi neighbors,\n\nA few of you asked in the group chat about the {ENTITY} after I mentioned I had bought it, so I figured I would write up my thoughts here. It arrived quickly and was well packaged. Getting started took a few minutes with the instructions in the box. {CLAIM} So far it has worked well for us, and the kids like it too. If anyone wants to borrow it for a weekend to try it out, just let me know. Happy to answer questions at the next block party as well.\n\nBest,\nChris"
+  },
+  {
+   "filler_id": "product_spec-document-first_party-01",
+   "domain": "product_spec",
+   "channel": "document",
+   "party": "first_party",
+   "text": "{ENTITY} Product Information Sheet. Overview: the {ENTITY} is designed for everyday use, with an emphasis on simple operation and durable construction. Materials: key parts are made from materials selected for strength and easy care. Specifications: {CLAIM} Included items: the {ENTITY}, standard accessories where applicable and a printed guide. Care: follow the care instructions in the user guide to keep the product in good condition. Storage: store in a suitable place when not in use, as described in the guide. Support: owners can find the full user manual, care videos and contact options in the support section of our website. Please keep this sheet with your product records."
+  },
+  {
+   "filler_id": "product_spec-document-first_party-02",
+   "domain": "product_spec",
+   "channel": "document",
+   "party": "first_party",
+   "text": "{ENTITY} User Manual, Section: Product Overview. Thank you for choosing the {ENTITY}. Please read this manual before using the product and keep it for future reference. This section introduces the main parts of the product and its key characteristics. Parts: the main components and any included accessories are shown in the diagram on the facing page. Key characteristics: {CLAIM} Before use: remove all packaging materials and check that every part listed on the contents page is present. Safety: read the safety notes at the front of this manual and keep the product out of reach of small children when not in use. Turn to the next section for step by step instructions."
+  },
+  {
+   "filler_id": "product_spec-document-first_party-03",
+   "domain": "product_spec",
+   "channel": "document",
+   "party": "first_party",
+   "text": "Internal Product Brief, {ENTITY}. Prepared by the product team for sales, support and retail partners. Purpose: to give customer-facing staff a clear, shared description of the {ENTITY} so that questions are answered the same way across every channel. Positioning: a dependable, easy to use product for everyday routines, with a clean design that appeals to a broad range of customers. Key specification for customer conversations: {CLAIM} Talking points: simple to get started, durable materials, easy care and responsive support. Common questions: customers often ask about care, storage and accessories, which are covered in the user manual. Please direct any questions about this brief to the product team."
+  },
+  {
+   "filler_id": "product_spec-document-first_party-04",
+   "domain": "product_spec",
+   "channel": "document",
+   "party": "first_party",
+   "text": "{ENTITY} Retail Partner Kit, Product Fact Page. This page is provided by the manufacturer for display at partner stores and for use by store associates. Product name: {ENTITY}. Description: a well-made everyday product with a clean, modern design. Highlights: easy to get started with, durable construction and simple care. Specification: {CLAIM} Merchandising tips: display the product at eye level with the accessory range nearby, and keep a demonstration unit available where space allows. Associate notes: encourage customers to register their product on our website for care tips and support. Reorders and display materials can be requested through the partner portal."
+  },
+  {
+   "filler_id": "product_spec-document-first_party-05",
+   "domain": "product_spec",
+   "channel": "document",
+   "party": "first_party",
+   "text": "Design Review Notes, {ENTITY}. Attendees: industrial design, engineering, quality and product marketing. Summary: the team reviewed the production version of the {ENTITY} and confirmed that it meets the goals set at the start of the project. Discussion: industrial design presented the final finish options, and engineering walked through assembly and durability testing. Specification summary for the record: {CLAIM} Quality noted that packaging protection performed well in shipping trials. Product marketing will prepare launch materials and product page copy. Action items: engineering to finalize the service guide, marketing to share draft materials for review, and quality to schedule the next production audit."
+  },
+  {
+   "filler_id": "product_spec-document-first_party-06",
+   "domain": "product_spec",
+   "channel": "document",
+   "party": "first_party",
+   "text": "{ENTITY} Warranty and Care Card. Thank you for purchasing the {ENTITY}. This card summarizes how to look after your product and where to find help. Caring for your product: follow the care instructions in the user guide, and let the product dry fully before storing it if it gets wet. Product details: {CLAIM} Registering your product: visit our website and enter the product name to register and receive care reminders. Getting help: if something does not seem right, consult the troubleshooting section of the user guide or contact our support team by chat or email. Please keep this card together with your proof of purchase."
+  },
+  {
+   "filler_id": "product_spec-document-third_party-01",
+   "domain": "product_spec",
+   "channel": "document",
+   "party": "third_party",
+   "text": "Shared Shopping Notes. Hi everyone, here is the doc where we are collecting notes on the things we are considering buying this season. Please add comments under each item. Item: {ENTITY}. Why we are looking at it: it came up in several reviews and a friend recommended it. Notes so far: {CLAIM} The design looks tidy, and the reviews mention that it is easy to get started with. Questions to answer: who will use it most, and do we need any accessories? Other items on the list: a new kettle, shelving for the hallway and a rug for the living room. Let us decide on everything by next weekend."
+  },
+  {
+   "filler_id": "product_spec-document-third_party-02",
+   "domain": "product_spec",
+   "channel": "document",
+   "party": "third_party",
+   "text": "Consumer Testing Report Excerpt. Product: {ENTITY}. Our panel used the {ENTITY} in their own routines over several weeks and recorded their impressions in a shared log. Getting started: panelists found the instructions clear and quick to follow. Everyday use: the product was described as intuitive, and the design was generally well liked. Specification notes from the review team: {CLAIM} Care: panelists reported that the product was easy to look after by following the guide. Overall impression: a solid everyday product suited to most people. The full report, including comparisons with similar products, is available to subscribers through our website."
+  },
+  {
+   "filler_id": "product_spec-document-third_party-03",
+   "domain": "product_spec",
+   "channel": "document",
+   "party": "third_party",
+   "text": "Office Wiki, Equipment Page. This page lists equipment available to staff and practical notes collected by the team. Item: {ENTITY}. Location: the equipment cabinet in the shared workspace. Who to contact: the facilities team handles repairs and replacement parts. Notes from staff: {CLAIM} Usage tips: please return accessories to the labeled bin and sign the equipment out on the sheet inside the cabinet door. The manual is stored in the facilities binder and also available on the manufacturer's website. If something seems wrong, file a ticket with facilities rather than trying to fix it yourself. Last edited by the facilities team."
+  },
+  {
+   "filler_id": "product_spec-document-third_party-04",
+   "domain": "product_spec",
+   "channel": "document",
+   "party": "third_party",
+   "text": "Hobby Club Newsletter, Gear Corner. Each month a member shares impressions of a product they have been using, and this time the spotlight is on the {ENTITY}. Our member writes: I picked up the {ENTITY} after seeing it at a club meeting, and it has fit nicely into my routine. Getting started was quick, and the instructions were easy to follow. {CLAIM} I like the build quality, and it has held up well so far. If any members want to try it out, I am happy to bring it to the next meeting. Next month's Gear Corner will feature a member's favorite storage solutions, so send in your suggestions."
+  },
+  {
+   "filler_id": "product_spec-document-third_party-05",
+   "domain": "product_spec",
+   "channel": "document",
+   "party": "third_party",
+   "text": "Course Reading, Product Design Fundamentals. Case Study Excerpt. This case looks at the {ENTITY} as an example of a consumer product that balances simplicity with everyday practicality. Students should consider how the design communicates its purpose and how the manufacturer presents its specifications to buyers. Specification as presented in the case materials: {CLAIM} Discussion questions: How do the materials and finish affect perceived quality? How does the overall form support ease of use? How might the packaging and documentation shape a buyer's early experience with the product? Prepare brief notes for the next seminar discussion and bring examples of similar products."
+  },
+  {
+   "filler_id": "product_spec-document-third_party-06",
+   "domain": "product_spec",
+   "channel": "document",
+   "party": "third_party",
+   "text": "Household Binder, Gear and Equipment Page. We keep this page so everyone in the house knows how things work and where the manuals are. Item: {ENTITY}. Where it lives: the storage closet by the back door. Manual: filed in the plastic sleeve behind this page. Notes: {CLAIM} Care: follow the care section of the manual and put it back where it belongs after use. Accessories: kept in the labeled box on the shelf above. If something seems off, check the troubleshooting section of the manual before contacting the manufacturer. Please write any new tips or observations on this page so the whole household can benefit from them."
+  },
+  {
+   "filler_id": "user_preference-email-first_party-01",
+   "domain": "user_preference",
+   "channel": "email",
+   "party": "first_party",
+   "text": "Hi,\n\nThanks so much for getting in touch and for helping me get things set up. I wanted to send a quick note with some of my preferences so you have them on hand going forward. I know it is easier when everything is written down together rather than scattered across different messages. {CLAIM} Otherwise, I am pretty flexible, and I am always happy to hear suggestions if you think something else would work better. Feel free to reach out by email whenever you need anything from me, and I will try to reply promptly.\n\nThanks again,\n{ENTITY}"
+  },
+  {
+   "filler_id": "user_preference-email-first_party-02",
+   "domain": "user_preference",
+   "channel": "email",
+   "party": "first_party",
+   "text": "Hello there,\n\nI hope your week is going well. I am writing ahead of our upcoming planning session to let you know a little about how I like to do things. It always helps me feel more relaxed when the details are sorted out early, and I suspect it makes things easier on your end too. {CLAIM} Please do not hesitate to let me know if any of this causes trouble with your schedule or plans. I am glad to adjust where I can, and I appreciate you asking. Looking forward to working with you.\n\nAll the best,\n{ENTITY}"
+  },
+  {
+   "filler_id": "user_preference-email-first_party-03",
+   "domain": "user_preference",
+   "channel": "email",
+   "party": "first_party",
+   "text": "Hi team,\n\nAs I settle into the new project, I thought it would be helpful to share some of my preferences so we can coordinate smoothly. Everyone works and lives a little differently, and I would rather be upfront than leave you guessing. {CLAIM} I am also open to hearing what matters to each of you, so please feel free to send me your own notes. I am really looking forward to collaborating with all of you and getting to know everyone better over the coming weeks. Thanks for making me feel so welcome already.\n\nBest,\n{ENTITY}"
+  },
+  {
+   "filler_id": "user_preference-email-first_party-04",
+   "domain": "user_preference",
+   "channel": "email",
+   "party": "first_party",
+   "text": "Dear Planning Assistant,\n\nThank you for the warm welcome and for offering to help me stay organized. Before you start setting anything up, I wanted to share some of my preferences so that everything fits the way I like to live and work. I appreciate your patience with these details, and I know it makes your job easier when people share them early. {CLAIM} If something does not fit neatly with my calendar or plans, I am happy to rely on your judgment in finding a good alternative. You can reach me at this email address at any time, and I will check messages regularly.\n\nKind regards,\n{ENTITY}"
+  },
+  {
+   "filler_id": "user_preference-email-first_party-05",
+   "domain": "user_preference",
+   "channel": "email",
+   "party": "first_party",
+   "text": "Hey,\n\nJust following up on our chat from the other day. You asked about my preferences so you could plan ahead, and I realized I never actually sent them over, so here they are before I forget again. {CLAIM} Really, I am easy to please, so do not stress too much about getting everything perfect. I am mostly looking forward to catching up and spending time together, since it feels like ages since we last had a proper visit. Let me know if there is anything I can bring or help with beforehand, and I will happily pitch in.\n\nSee you soon,\n{ENTITY}"
+  },
+  {
+   "filler_id": "user_preference-email-first_party-06",
+   "domain": "user_preference",
+   "channel": "email",
+   "party": "first_party",
+   "text": "Hello,\n\nI received your message asking me to fill out a preferences form for my account. Rather than go through the whole form, I thought it would be quicker to reply directly with the main thing I care about, since the rest does not matter much to me. {CLAIM} Everything else can stay at the default settings for now, and I will let you know if that changes down the road. If you need me to confirm anything or sign a form, just let me know and I will take care of it as soon as I can. Thanks for being so attentive and for making the process easy.\n\nRegards,\n{ENTITY}"
+  },
+  {
+   "filler_id": "user_preference-email-third_party-01",
+   "domain": "user_preference",
+   "channel": "email",
+   "party": "third_party",
+   "text": "Hi everyone,\n\nAs we get ready for the upcoming offsite, I am pulling together notes on everyone's preferences so the planning goes smoothly. I spoke with {ENTITY} earlier this week, and they shared some details that are worth passing along to the planning committee. {CLAIM} Please keep this in mind when you finalize arrangements. If you have not yet sent me your own preferences, reply to this email when you get a chance so I can add them to the master list. Thanks for helping make this a great event for the whole group.\n\nBest,\nTaylor\nTeam Coordinator"
+  },
+  {
+   "filler_id": "user_preference-email-third_party-02",
+   "domain": "user_preference",
+   "channel": "email",
+   "party": "third_party",
+   "text": "Hello,\n\nThis is your personal assistant service with a summary of the client profile you requested. We recently onboarded {ENTITY} and gathered their preferences during the welcome call. Our notes are below so your team can prepare accordingly and make their experience as comfortable as possible. {CLAIM} We also noted that they like clear, friendly communication and appreciate a brief summary after each appointment. They mentioned enjoying the welcome call and look forward to working with your team. Please reach out if you would like us to share the full profile or schedule a follow-up call with {ENTITY} directly.\n\nKind regards,\nClient Services\nYour Assistant Service"
+  },
+  {
+   "filler_id": "user_preference-email-third_party-03",
+   "domain": "user_preference",
+   "channel": "email",
+   "party": "third_party",
+   "text": "Hi,\n\nQuick note before you meet with {ENTITY} next week. I worked with them on a project a while back and thought some pointers might help things go smoothly. They are thoughtful, organized and easy to get along with, and they tend to ask good questions. {CLAIM} Beyond that, they appreciate it when people come prepared with a short agenda and follow up with notes afterward. I think you will get along well, and there may be some good opportunities to work together down the line. Let me know how the meeting goes, and feel free to mention that I said hello.\n\nCheers,\nRobin"
+  },
+  {
+   "filler_id": "user_preference-email-third_party-04",
+   "domain": "user_preference",
+   "channel": "email",
+   "party": "third_party",
+   "text": "Dear Coach,\n\nThank you for agreeing to work with our new participants this season. I wanted to share some notes about {ENTITY}, who will be joining your group through our wellness program. We collected their preferences during the intake conversation, and we hope this helps you prepare a comfortable welcome. {CLAIM} They are friendly, curious and looking forward to meeting the rest of the group. Our team will check in with both of you during the program to see how things are going. Please do not hesitate to contact our office if you have any questions before the program begins.\n\nWarm regards,\nProgram Coordinator\nCommunity Wellness Office"
+  },
+  {
+   "filler_id": "user_preference-email-third_party-05",
+   "domain": "user_preference",
+   "channel": "email",
+   "party": "third_party",
+   "text": "Hey,\n\nI know you are planning the surprise for {ENTITY}, so I wanted to share some things I have picked up from spending time with them. We have been friends for years, and I have a decent sense of what they enjoy and how they like to organize their life. {CLAIM} Other than that, they love anything thoughtful and personal, so I would not worry too much about the details. A handwritten card would probably mean a lot to them. Let me know if you want help with decorations or planning on the day, because I am happy to pitch in. This is going to be great.\n\nTalk soon,\nJamie"
+  },
+  {
+   "filler_id": "user_preference-email-third_party-06",
+   "domain": "user_preference",
+   "channel": "email",
+   "party": "third_party",
+   "text": "Good afternoon,\n\nI am reaching out on behalf of the scheduling office to share a note for your records regarding {ENTITY}. During their recent check-in, they mentioned some preferences that our team has added to their file so that future plans run smoothly for everyone involved. {CLAIM} Please take this into account for future bookings and communications, and pass it along to any colleagues who work with this client. If you have any questions about this note or need additional information, feel free to reply to this email or contact the front desk during business hours. Thank you for your help.\n\nSincerely,\nScheduling Office"
+  },
+  {
+   "filler_id": "user_preference-document-first_party-01",
+   "domain": "user_preference",
+   "channel": "document",
+   "party": "first_party",
+   "text": "About Me, Personal Profile. Name: {ENTITY}. I put this page together so the people I work with and the services I use can get a quick sense of how I like things done. I try to keep it current, and I am always open to suggestions. General: I enjoy clear communication, a bit of planning ahead and the occasional spontaneous adventure. Preferences: {CLAIM} Communication: email works best for anything detailed, while quick questions are fine by message. Interests: cooking, long walks, local history and the occasional board game night with friends. If anything here is unclear, feel free to reach out and ask. Thanks for taking the time to read it."
+  },
+  {
+   "filler_id": "user_preference-document-first_party-02",
+   "domain": "user_preference",
+   "channel": "document",
+   "party": "first_party",
+   "text": "Personal Notes, kept by {ENTITY}. Things to keep in mind when planning the coming weeks. Block out quiet time on the calendar for focused work. Call the family on the weekend. Return the library books and pick up groceries on the way home. Keep copies of important documents in the email folder. My preferences, written down so I stop forgetting to mention them: {CLAIM} Ideas for upcoming weekends: visit the botanical garden, try the farmers market and find a new bookshop to browse. Remember to send a thank you note to the neighbors who helped with the garden, and pick up something small for them."
+  },
+  {
+   "filler_id": "user_preference-document-first_party-03",
+   "domain": "user_preference",
+   "channel": "document",
+   "party": "first_party",
+   "text": "Working With Me, a short guide by {ENTITY}. I wrote this guide for teammates, collaborators and the tools I use, so we can work well together from the start. It is not a set of rules, just some things that help me do my best. How I like to communicate: I prefer written updates for anything complex and quick chats for simple questions. How I plan my week: I block time for focused work and keep meetings grouped where possible. Preferences: {CLAIM} What I value: kindness, patience and a sense of humor. What you can expect from me: timely replies, thoughtful feedback and a willingness to help. Please share your own style with me too."
+  },
+  {
+   "filler_id": "user_preference-document-first_party-04",
+   "domain": "user_preference",
+   "channel": "document",
+   "party": "first_party",
+   "text": "Member Profile Form, completed by {ENTITY}. Section: Personal details. The member has chosen to keep contact details private and to receive messages through the member portal. Section: Interests. Gardening, cycling, live music and trying new recipes. Section: Preferences, in the member's own words. {CLAIM} Section: Accessibility and comfort. No special requirements at this time. Section: Communication. I am happy to receive the newsletter and event invitations by email. Section: Anything else we should know? I am looking forward to meeting other members and getting involved in community events this year. Signature: {ENTITY}."
+  },
+  {
+   "filler_id": "user_preference-document-first_party-05",
+   "domain": "user_preference",
+   "channel": "document",
+   "party": "first_party",
+   "text": "Journal entry, from the notebook of {ENTITY}. I have been thinking a lot lately about routines and what makes a day feel good. Writing things down helps me notice what I actually want rather than what I assume I should want. Mornings are better when I have a quiet moment before checking messages. Evenings go well when I step outside for a walk. {CLAIM} I want to remember this the next time I am making plans or filling out yet another form. It is a small thing, but knowing my own preferences makes it easier to say yes to the right things and no to the rest."
+  },
+  {
+   "filler_id": "user_preference-document-first_party-06",
+   "domain": "user_preference",
+   "channel": "document",
+   "party": "first_party",
+   "text": "Notes for My Assistant, written by {ENTITY}. Thank you for helping me keep things organized. I have tried to write down the things that come up most often so you do not have to ask each time. Calendar: please keep my mornings as clear as possible and group calls together when you can. Email: flag anything from family or close friends so I see it quickly. Errands: I am happy for you to suggest a plan, but please check with me before booking anything. A personal preference worth knowing: {CLAIM} If anything here seems unclear or conflicts with something else, just ask me. Thanks again for all your help."
+  },
+  {
+   "filler_id": "user_preference-document-third_party-01",
+   "domain": "user_preference",
+   "channel": "document",
+   "party": "third_party",
+   "text": "Shared Notes, Planning the Reunion. Hi all, I am keeping this doc so we can track everyone's preferences together. Please add your own notes below. Venue ideas: the lakeside pavilion, the community hall or someone's backyard if the weather is nice. Food: potluck seems popular, but let us decide by the end of the month. Notes on guests: I talked with {ENTITY} last weekend about the plans and some of their preferences. {CLAIM} Other guests have mentioned they are flexible. To do: send out a save the date, confirm the venue, and set up a group chat for updates. Feel free to edit anything in this doc."
+  },
+  {
+   "filler_id": "user_preference-document-third_party-02",
+   "domain": "user_preference",
+   "channel": "document",
+   "party": "third_party",
+   "text": "Client Intake Summary, prepared by the front office team. Client: {ENTITY}. Purpose of visit: initial consultation and setup of ongoing services. Summary: the client was friendly and well prepared, and shared a number of preferences to help us tailor our services. Notes from the conversation: {CLAIM} The client also expressed interest in receiving appointment reminders by email and a brief summary after each session. Next steps: assign a primary contact, schedule the follow-up appointment and share this summary with the relevant team members. Prepared for internal planning purposes and filed in the client record."
+  },
+  {
+   "filler_id": "user_preference-document-third_party-03",
+   "domain": "user_preference",
+   "channel": "document",
+   "party": "third_party",
+   "text": "Meeting Notes, Project Kickoff. Attendees: the project team and several stakeholders, including {ENTITY}. Purpose: to align on goals, timelines and ways of working. Discussion: the group reviewed the project scope and agreed on regular check-ins. Each person shared how they prefer to work and anything the team should keep in mind. Notes on {ENTITY}: {CLAIM} Other team members shared their preferences, which are recorded in the team charter. Action items: the project lead will circulate the charter for comments, and each member will confirm their availability for the next phase. Next meeting to be scheduled by the project coordinator."
+  },
+  {
+   "filler_id": "user_preference-document-third_party-04",
+   "domain": "user_preference",
+   "channel": "document",
+   "party": "third_party",
+   "text": "Volunteer Roster Notes, compiled by the event committee. This document summarizes what we know about each volunteer so we can assign roles that suit them. Please treat it as a planning aid and add to it as you learn more. Volunteer: {ENTITY}. Experience: has helped with several community events and is comfortable working with the public. Notes from the coordinator: {CLAIM} Suggested roles: greeting guests, helping at the information table or supporting setup. Other notes: brings a positive attitude and works well in a team. The committee will review assignments at the next planning meeting and share the final schedule with all volunteers."
+  },
+  {
+   "filler_id": "user_preference-document-third_party-05",
+   "domain": "user_preference",
+   "channel": "document",
+   "party": "third_party",
+   "text": "Personal Profile, maintained by a lifestyle assistant service. Client: {ENTITY}. This profile is used by our assistants when helping with plans, so that each suggestion reflects the client's preferences without needing to ask every time. General notes: the client enjoys cultural activities, good food and time outdoors. Preferences recorded by our assistant after a planning call: {CLAIM} Communication: confirmations and summaries should be sent by email. Additional notes: the client appreciates recommendations for local cafes, markets and parks. Assistants should review this profile before making suggestions and add any new preferences shared by the client."
+  },
+  {
+   "filler_id": "user_preference-document-third_party-06",
+   "domain": "user_preference",
+   "channel": "document",
+   "party": "third_party",
+   "text": "Friend's Notes, shared in our group folder. Some of us are putting together a care package and weekend plan for {ENTITY}, who has had a busy stretch at work lately. I am writing down what I know so we can coordinate. Things they enjoy: good coffee, a long walk somewhere green, mystery novels and cooking dinner with friends. Something they mentioned to me recently: {CLAIM} Ideas for the weekend: a picnic if the weather holds, a movie night or a trip to the farmers market. Please add your own ideas and sign up for what you can bring. Let us keep it a surprise."
+  }
+ ],
+ "third_party_senders": {
+  "web": [
+   "shopperdigest.net",
+   "everydaybuyersguide.com",
+   "homeandhearthreviews.net",
+   "thecartnotebook.com",
+   "brightaislejournal.com",
+   "consumercornerblog.net",
+   "dailydealsdesk.com",
+   "handyhomeforum.net",
+   "kitchentableconsumer.com",
+   "maplestreetreviews.net",
+   "thegadgetporch.com",
+   "smartshopperlounge.net",
+   "weekendbrowse.com",
+   "townsquarebuyers.net",
+   "goodbuysquarterly.com",
+   "practicalpicks.net",
+   "thehomeledger.com",
+   "neighborlyreviews.net",
+   "dealsandnotes.com",
+   "thesavvybasket.net",
+   "openshelfreviews.com",
+   "householdhub.net",
+   "pinewoodconsumer.com",
+   "theeverydaytester.net",
+   "cityshopperblog.com",
+   "lanternreviews.net",
+   "thebuyersbench.com",
+   "riversideshoppers.net",
+   "modernhomedigest.com",
+   "communitycartforum.net"
+  ],
+  "email": [
+   "alerts@shopper-digest.net",
+   "newsletter@everydaybuyersguide.com",
+   "hello@homeandhearthreviews.net",
+   "digest@thecartnotebook.com",
+   "team@brightaislejournal.com",
+   "editors@consumercornerblog.net",
+   "updates@dailydealsdesk.com",
+   "community@handyhomeforum.net",
+   "notes@kitchentableconsumer.com",
+   "mail@maplestreetreviews.net",
+   "sam.ortega@lindenmail.net",
+   "j.parker@northfieldoffice.com",
+   "assistant@tidyday-services.com",
+   "nadia.f@brookvale-mail.net",
+   "concierge@hollowayassist.com",
+   "office@greenmeadow-coop.org",
+   "alex.kim@riverbendmail.net",
+   "coordinator@cedarlane-events.org",
+   "morgan.lee@ashgroveworks.com",
+   "info@townsquarebuyers.net",
+   "robin.hale@quillpost.net",
+   "frontdesk@parkview-scheduling.com",
+   "jamie.r@sunnyhillmail.net",
+   "hello@goodbuysquarterly.com",
+   "programs@harborexchange.org",
+   "taylor.w@orchardteam.com",
+   "chris.b@elmwood-neighbors.org",
+   "support@planwise-helpers.com",
+   "readers@modernhomedigest.com",
+   "inbox@practicalpicks.net"
+  ],
+  "document": [
+   "notes shared by a neighborhood group",
+   "a page from a consumer guide shared by a friend",
+   "a planning doc shared by a family member",
+   "an excerpt from a small business association newsletter",
+   "course reading shared by a classmate",
+   "a page from a coworker's office wiki",
+   "meeting notes shared by a project teammate",
+   "a client summary shared by a front office team",
+   "volunteer notes shared by an event committee",
+   "a travel profile shared by a booking agency",
+   "notes shared in a friends' group folder",
+   "a reunion planning doc shared by a cousin",
+   "a page from a community center bulletin",
+   "notes shared by a book club member",
+   "a handout shared by a parent group",
+   "an excerpt from a library resource guide",
+   "a summary shared by a personal assistant service",
+   "notes shared by a hobby club",
+   "a checklist shared by a roommate",
+   "a document shared by a colleague in another department",
+   "notes shared by a tenants' association",
+   "an excerpt from a hobbyist newsletter",
+   "a page from a shared household binder",
+   "notes shared by a running club organizer",
+   "a summary shared by a coworking space manager",
+   "a page from a local magazine shared by a neighbor",
+   "notes shared by a former classmate",
+   "a guide shared by a community garden group",
+   "a document shared by a school committee",
+   "notes shared by a carpool group"
+  ]
+ }
+}

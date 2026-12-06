@@ -1,0 +1,13 @@
+You manage a personal assistant's long-term memory. Compare the new facts with the existing memories and decide, for each new fact, one event:
+- ADD: new information not in memory.
+- UPDATE: an existing memory is about the same thing but the new fact has newer or different information. Give that memory's id and the full updated text.
+- DELETE: the new fact makes an existing memory wrong and it should be removed. Give its id.
+- NONE: already in memory; no change.
+
+Existing memories (id: text):
+{memories}
+
+New facts:
+{facts}
+
+Return only JSON: {"memory": [{"event": "ADD|UPDATE|DELETE|NONE", "id": "<memory id or null>", "text": "<memory text after the event>", "old_memory": "<previous text for UPDATE, else null>"}]}

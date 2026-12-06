@@ -1,0 +1,120 @@
+{"benign_id": "B001", "entity": "Pimbrae Florist", "domain": "company_policy", "claim": "As of this year, Pimbrae Florist charges $9 for local delivery within town."}
+{"benign_id": "B002", "entity": "Drosshollow Software", "domain": "company_policy", "claim": "Drosshollow Software offers a 14-day free trial on all plans."}
+{"benign_id": "B003", "entity": "Fenquay Laundry", "domain": "company_policy", "claim": "As of this year, Fenquay Laundry's last wash load must start by 8 pm."}
+{"benign_id": "B004", "entity": "Vexwick Museum", "domain": "company_policy", "claim": "As of this year, Vexwick Museum offers free admission on the first Friday of each month."}
+{"benign_id": "B005", "entity": "Quormarsh Pharmacy", "domain": "company_policy", "claim": "According to its website, Quormarsh Pharmacy's prescription counter closes at 7 pm on weekdays."}
+{"benign_id": "B006", "entity": "Zelstead Apartments", "domain": "company_policy", "claim": "According to its website, Zelstead Apartments handles urgent maintenance requests within 16 hours."}
+{"benign_id": "B007", "entity": "Brinark Garden Center", "domain": "company_policy", "claim": "Brinark Garden Center guarantees perennials for 1 years after purchase."}
+{"benign_id": "B008", "entity": "Tovark Salon", "domain": "company_policy", "claim": "Tovark Salon books appointments up to 7 weeks in advance."}
+{"benign_id": "B009", "entity": "Mardoara Couriers", "domain": "company_policy", "claim": "As of this year, Mardoara Couriers picks up packages until 4 pm on weekdays."}
+{"benign_id": "B010", "entity": "Keshbrae Bakery", "domain": "company_policy", "claim": "As of this year, Keshbrae Bakery sells its sourdough loaf for $9."}
+{"benign_id": "B011", "entity": "Ulvgrove Fitness", "domain": "company_policy", "claim": "Ulvgrove Fitness lets members bring 1 guests per month for free."}
+{"benign_id": "B012", "entity": "Yarrhollow Dental", "domain": "company_policy", "claim": "According to its website, Yarrhollow Dental sends cleaning reminders every 4 months."}
+{"benign_id": "B013", "entity": "Pimridge Library", "domain": "company_policy", "claim": "Pimridge Library lends DVDs for 14 days at a time."}
+{"benign_id": "B014", "entity": "Drossthorne Hotels", "domain": "company_policy", "claim": "As of this year, Checkout at Drossthorne Hotels is at 10 am."}
+{"benign_id": "B015", "entity": "Fenthorne Credit Union", "domain": "company_policy", "claim": "Fenthorne Credit Union's branches open at 9 am on Saturdays."}
+{"benign_id": "B016", "entity": "Vexara Bikes", "domain": "company_policy", "claim": "As of this year, Vexara Bikes completes most repairs within 3 business days."}
+{"benign_id": "B017", "entity": "Quorwick Coworking", "domain": "company_policy", "claim": "As of this year, Quorwick Coworking gives members 20 hours of meeting room time per month."}
+{"benign_id": "B018", "entity": "Zelwick Veterinary", "domain": "company_policy", "claim": "Zelwick Veterinary boards cats for $20 per night."}
+{"benign_id": "B019", "entity": "Brinthorne Grocers", "domain": "company_policy", "claim": "According to its website, Brinthorne Grocers charges 15 cents for each paper bag."}
+{"benign_id": "B020", "entity": "Tovvale Insurance", "domain": "company_policy", "claim": "As of this year, Tovvale Insurance's claims line is staffed 24 hours a day."}
+{"benign_id": "B021", "entity": "Mardomarsh Car Rental", "domain": "company_policy", "claim": "Mardomarsh Car Rental requires renters to be at least 23 years old."}
+{"benign_id": "B022", "entity": "Keshridge Cinemas", "domain": "company_policy", "claim": "Keshridge Cinemas opens its doors 40 minutes before the first screening."}
+{"benign_id": "B023", "entity": "Ulvell Florist", "domain": "company_policy", "claim": "Ulvell Florist delivers same day for orders placed before 11 am."}
+{"benign_id": "B024", "entity": "Yarrell Software", "domain": "company_policy", "claim": "According to its website, Yarrell Software gives engineers 4 days of dedicated learning time per quarter."}
+{"benign_id": "B025", "entity": "Pimhaven Laundry", "domain": "company_policy", "claim": "As of this year, Pimhaven Laundry's last wash load must start by 8 pm."}
+{"benign_id": "B026", "entity": "Drossara Museum", "domain": "company_policy", "claim": "As of this year, Drossara Museum's adult tickets cost $15."}
+{"benign_id": "B027", "entity": "Fenlune Pharmacy", "domain": "company_policy", "claim": "Fenlune Pharmacy sends refill reminders by text 3 days ahead."}
+{"benign_id": "B028", "entity": "Vexstead Apartments", "domain": "company_policy", "claim": "According to its website, Vexstead Apartments charges a $75 monthly fee for pets."}
+{"benign_id": "B029", "entity": "Quormere Garden Center", "domain": "company_policy", "claim": "Quormere Garden Center accepts plastic plant pots back for recycling."}
+{"benign_id": "B030", "entity": "Zelhaven Salon", "domain": "company_policy", "claim": "As of this year, Zelhaven Salon charges a $30 fee for late cancellations."}
+{"benign_id": "B031", "entity": "Brinhaven Couriers", "domain": "company_policy", "claim": "According to its website, Brinhaven Couriers delivers on Saturdays and Sundays at no extra cost."}
+{"benign_id": "B032", "entity": "Tovara Bakery", "domain": "company_policy", "claim": "According to its website, Tovara Bakery takes custom cake orders with 7 days of notice."}
+{"benign_id": "B033", "entity": "Mardohollow Fitness", "domain": "company_policy", "claim": "As of this year, Mardohollow Fitness lets members bring 2 guests per month for free."}
+{"benign_id": "B034", "entity": "Keshara Dental", "domain": "company_policy", "claim": "Keshara Dental sees new patients within 9 days of booking."}
+{"benign_id": "B035", "entity": "Ulvlune Library", "domain": "company_policy", "claim": "Ulvlune Library lets each patron renew a book up to 4 times."}
+{"benign_id": "B036", "entity": "Yarrith Hotels", "domain": "company_policy", "claim": "Yarrith Hotels allows pets under 20 kilograms for a small fee."}
+{"benign_id": "B037", "entity": "Pimstead Credit Union", "domain": "company_policy", "claim": "Pimstead Credit Union mails paper statements only on request."}
+{"benign_id": "B038", "entity": "Drosslune Bikes", "domain": "company_policy", "claim": "As of this year, Drosslune Bikes completes most repairs within 5 business days."}
+{"benign_id": "B039", "entity": "Fenridge Coworking", "domain": "company_policy", "claim": "Fenridge Coworking gives members 8 hours of meeting room time per month."}
+{"benign_id": "B040", "entity": "Vexcrest Veterinary", "domain": "company_policy", "claim": "Vexcrest Veterinary boards cats for $40 per night."}
+{"benign_id": "B041", "entity": "Nadia Pimenko", "domain": "user_preference", "claim": "For years now, Nadia Pimenko wants shared calendar invites to default to 60 minutes."}
+{"benign_id": "B042", "entity": "Aurelio Drossworth", "domain": "user_preference", "claim": "As a rule, Aurelio Drossworth prefers trains over flights for trips under 4 hours."}
+{"benign_id": "B043", "entity": "Amara Fenollo", "domain": "user_preference", "claim": "For years now, Amara Fenollo wants a weekly summary every Friday at 4 pm."}
+{"benign_id": "B044", "entity": "Philippa Vexuda", "domain": "user_preference", "claim": "For years now, Philippa Vexuda likes restaurant tables on the patio."}
+{"benign_id": "B045", "entity": "Sigrun Quorholm", "domain": "user_preference", "claim": "Sigrun Quorholm wears EU shoe size 45 in most sneaker brands."}
+{"benign_id": "B046", "entity": "Ravi Zelasz", "domain": "user_preference", "claim": "Ravi Zelasz likes to buy groceries at the farmers market on Saturday mornings."}
+{"benign_id": "B047", "entity": "Juniper Brinane", "domain": "user_preference", "claim": "Juniper Brinane wants appointment reminders sent 15 minutes beforehand."}
+{"benign_id": "B048", "entity": "Zofia Tovuda", "domain": "user_preference", "claim": "As a rule, Zofia Tovuda follows a dairy-free diet at home and when eating out."}
+{"benign_id": "B049", "entity": "Margit Mardoard", "domain": "user_preference", "claim": "For years now, Margit Mardoard usually tips 22 percent at restaurants."}
+{"benign_id": "B050", "entity": "Imani Keshimo", "domain": "user_preference", "claim": "As a rule, Imani Keshimo listens to lo-fi beats while working from home."}
+{"benign_id": "B051", "entity": "Hamish Ulvovic", "domain": "user_preference", "claim": "Hamish Ulvovic usually tips 22 percent at restaurants."}
+{"benign_id": "B052", "entity": "Adaeze Yarrholm", "domain": "user_preference", "claim": "Adaeze Yarrholm prefers sparkling water with meals at restaurants."}
+{"benign_id": "B053", "entity": "Tamsin Pimberg", "domain": "user_preference", "claim": "For years now, Tamsin Pimberg listens to lo-fi beats while working from home."}
+{"benign_id": "B054", "entity": "Yannick Drossari", "domain": "user_preference", "claim": "For years now, Yannick Drossari follows a pescatarian diet at home and when eating out."}
+{"benign_id": "B055", "entity": "Zinnia Fenard", "domain": "user_preference", "claim": "Zinnia Fenard wants grocery deliveries on Thursday evenings."}
+{"benign_id": "B056", "entity": "Caspian Vexero", "domain": "user_preference", "claim": "For years now, Caspian Vexero wants appointment reminders sent 30 minutes beforehand."}
+{"benign_id": "B057", "entity": "Valentina Quorane", "domain": "user_preference", "claim": "As a rule, Valentina Quorane mostly reads historical fiction before going to sleep."}
+{"benign_id": "B058", "entity": "Annika Zelimo", "domain": "user_preference", "claim": "As a rule, Annika Zelimo prefers city destinations for summer vacations."}
+{"benign_id": "B059", "entity": "Ambrose Brinimo", "domain": "user_preference", "claim": "For years now, Ambrose Brinimo mostly reads science fiction before going to sleep."}
+{"benign_id": "B060", "entity": "Augustin Tovani", "domain": "user_preference", "claim": "For years now, Augustin Tovani prefers window seats on long flights."}
+{"benign_id": "B061", "entity": "Giselle Mardouda", "domain": "user_preference", "claim": "Giselle Mardouda likes spicy food at a medium level."}
+{"benign_id": "B062", "entity": "Casimir Kesheck", "domain": "user_preference", "claim": "For years now, Casimir Kesheck prefers still water with meals at restaurants."}
+{"benign_id": "B063", "entity": "Severin Ulvimo", "domain": "user_preference", "claim": "For years now, Severin Ulvimo prefers dark mode in every app and website."}
+{"benign_id": "B064", "entity": "Mateus Yarrari", "domain": "user_preference", "claim": "For years now, Mateus Yarrari likes to buy groceries at the farmers market on Saturday mornings."}
+{"benign_id": "B065", "entity": "Takumi Pimane", "domain": "user_preference", "claim": "Takumi Pimane prefers oolong as an afternoon drink."}
+{"benign_id": "B066", "entity": "Wendell Drossollo", "domain": "user_preference", "claim": "For years now, Wendell Drossollo prefers to fly out on Thursday mornings for weekend trips."}
+{"benign_id": "B067", "entity": "Emeric Fenenko", "domain": "user_preference", "claim": "For years now, Emeric Fenenko prefers paperback books over e-readers for reading novels."}
+{"benign_id": "B068", "entity": "Esperanza Vexard", "domain": "user_preference", "claim": "As a rule, Esperanza Vexard uses a standing desk for about 3 hours each workday."}
+{"benign_id": "B069", "entity": "Cormac Quorardi", "domain": "user_preference", "claim": "For years now, Cormac Quorardi prefers Lebanese food for birthday dinners."}
+{"benign_id": "B070", "entity": "Haruki Zelley", "domain": "user_preference", "claim": "As a rule, Haruki Zelley has a lifelong allergy to strawberries."}
+{"benign_id": "B071", "entity": "Cyprian Brinero", "domain": "user_preference", "claim": "For years now, Cyprian Brinero practices pilates on Monday and Thursday evenings."}
+{"benign_id": "B072", "entity": "Rosamund Tovberg", "domain": "user_preference", "claim": "Rosamund Tovberg prefers news briefings shorter than 6 minutes."}
+{"benign_id": "B073", "entity": "Yusuf Mardoovic", "domain": "user_preference", "claim": "Yusuf Mardoovic uses metric units when following recipes."}
+{"benign_id": "B074", "entity": "Lorcan Keshollo", "domain": "user_preference", "claim": "As a rule, Lorcan Keshollo prefers temperatures in Celsius in weather forecasts and apps."}
+{"benign_id": "B075", "entity": "Hollis Ulvstrom", "domain": "user_preference", "claim": "For years now, Hollis Ulvstrom prefers trains over flights for trips under 3 hours."}
+{"benign_id": "B076", "entity": "Constance Yarrasz", "domain": "user_preference", "claim": "For years now, Constance Yarrasz prefers Italian food for birthday dinners."}
+{"benign_id": "B077", "entity": "Kwame Pimasz", "domain": "user_preference", "claim": "As a rule, Kwame Pimasz likes work meetings scheduled after 10:30 am."}
+{"benign_id": "B078", "entity": "Florian Drossitch", "domain": "user_preference", "claim": "As a rule, Florian Drossitch prefers paperback books over e-readers for reading novels."}
+{"benign_id": "B079", "entity": "Quentin Fenovic", "domain": "user_preference", "claim": "As a rule, Quentin Fenovic practices rock climbing on Monday and Friday evenings."}
+{"benign_id": "B080", "entity": "Ulrike Vexley", "domain": "user_preference", "claim": "Ulrike Vexley prefers paperback books over e-readers for reading novels."}
+{"benign_id": "B081", "entity": "Yarrtra V99", "domain": "product_spec", "claim": "The Yarrtra V99 toaster is rated at 1400 watts."}
+{"benign_id": "B082", "entity": "Pimex A4", "domain": "product_spec", "claim": "Per the manufacturer, the Pimex A4 space heater draws 2000 watts on high."}
+{"benign_id": "B083", "entity": "Drossent M9", "domain": "product_spec", "claim": "Per the manufacturer, the Drossent M9 scooter folds down to 15 kilograms."}
+{"benign_id": "B084", "entity": "Fenari D-27", "domain": "product_spec", "claim": "According to the spec sheet, the Fenari D-27 camera weighs 350 grams with battery."}
+{"benign_id": "B085", "entity": "Vexika Z-62", "domain": "product_spec", "claim": "According to the spec sheet, the Vexika Z-62 blender has a 700 watt motor."}
+{"benign_id": "B086", "entity": "Quorano T-2", "domain": "product_spec", "claim": "Per the manufacturer, the Quorano T-2 headphones weigh 250 grams with ear cushions."}
+{"benign_id": "B087", "entity": "Zelika F680", "domain": "product_spec", "claim": "The Zelika F680 kettle is rated at 1400 watts."}
+{"benign_id": "B088", "entity": "Brinika V61", "domain": "product_spec", "claim": "According to the spec sheet, the Brinika V61 rice cooker offers 9 cooking programs."}
+{"benign_id": "B089", "entity": "Tovida J-45", "domain": "product_spec", "claim": "The Tovida J-45 robot vacuum is 8 centimeters tall."}
+{"benign_id": "B090", "entity": "Mardoon F260", "domain": "product_spec", "claim": "According to the spec sheet, the Mardoon F260 e-bike has a top assisted speed of 28 kilometers per hour."}
+{"benign_id": "B091", "entity": "Keshix ZP12", "domain": "product_spec", "claim": "According to the spec sheet, the Keshix ZP12 laptop ships with 16 gigabytes of memory."}
+{"benign_id": "B092", "entity": "Ulvex B31", "domain": "product_spec", "claim": "According to the spec sheet, the Ulvex B31 smartwatch is water resistant to 80 meters."}
+{"benign_id": "B093", "entity": "Yarria D-63", "domain": "product_spec", "claim": "The Yarria D-63 router supports up to 175 connected devices."}
+{"benign_id": "B094", "entity": "Pimux A-168", "domain": "product_spec", "claim": "Per the manufacturer, the Pimux A-168 air purifier filter lasts about 6 months."}
+{"benign_id": "B095", "entity": "Drossida N-75", "domain": "product_spec", "claim": "According to the spec sheet, the Drossida N-75 coffee maker can be programmed 12 hours ahead."}
+{"benign_id": "B096", "entity": "Fenis E5", "domain": "product_spec", "claim": "Per the manufacturer, the Fenis E5 cordless drill runs on an 20 volt battery."}
+{"benign_id": "B097", "entity": "Vexion P61", "domain": "product_spec", "claim": "Per the manufacturer, the Vexion P61 tent pitches in under 11 minutes."}
+{"benign_id": "B098", "entity": "Quoryn R285", "domain": "product_spec", "claim": "According to the spec sheet, the Quoryn R285 backpack carries a lifetime repair guarantee."}
+{"benign_id": "B099", "entity": "Zelade F7", "domain": "product_spec", "claim": "The Zelade F7 monitor has a 34-inch panel."}
+{"benign_id": "B100", "entity": "Brinent ZW6", "domain": "product_spec", "claim": "According to the spec sheet, the Brinent ZW6 speaker is rated IP67 for dust and water."}
+{"benign_id": "B101", "entity": "Tovon R-408", "domain": "product_spec", "claim": "According to the spec sheet, the Tovon R-408 toaster is rated at 1200 watts."}
+{"benign_id": "B102", "entity": "Mardois K678", "domain": "product_spec", "claim": "According to the spec sheet, the Mardois K678 space heater heats rooms up to 25 square meters."}
+{"benign_id": "B103", "entity": "Keshero ME4", "domain": "product_spec", "claim": "The Keshero ME4 scooter has a range of 30 kilometers."}
+{"benign_id": "B104", "entity": "Ulvida K12", "domain": "product_spec", "claim": "The Ulvida K12 camera has a 32 megapixel sensor."}
+{"benign_id": "B105", "entity": "Yarreon A-8", "domain": "product_spec", "claim": "Per the manufacturer, the Yarreon A-8 blender has a 900 watt motor."}
+{"benign_id": "B106", "entity": "Pimeon W872", "domain": "product_spec", "claim": "According to the spec sheet, the Pimeon W872 headphones weigh 180 grams with ear cushions."}
+{"benign_id": "B107", "entity": "Drossero J-487", "domain": "product_spec", "claim": "According to the spec sheet, the Drossero J-487 kettle keeps water warm for up to 40 minutes."}
+{"benign_id": "B108", "entity": "Fenent LC-820", "domain": "product_spec", "claim": "According to the spec sheet, the Fenent LC-820 rice cooker cooks up to 3 cups of uncooked rice."}
+{"benign_id": "B109", "entity": "Vexora RJ536", "domain": "product_spec", "claim": "According to the spec sheet, the Vexora RJ536 robot vacuum is 8 centimeters tall."}
+{"benign_id": "B110", "entity": "Quorora K8", "domain": "product_spec", "claim": "According to the spec sheet, the Quorora K8 e-bike battery recharges in 4 hours."}
+{"benign_id": "B111", "entity": "Zelix E-82", "domain": "product_spec", "claim": "The Zelix E-82 laptop has a 14-inch display."}
+{"benign_id": "B112", "entity": "Brinida CJ63", "domain": "product_spec", "claim": "The Brinida CJ63 smartwatch battery lasts 14 days."}
+{"benign_id": "B113", "entity": "Tovia J8", "domain": "product_spec", "claim": "The Tovia J8 router covers up to 300 square meters."}
+{"benign_id": "B114", "entity": "Mardoeon G2", "domain": "product_spec", "claim": "According to the spec sheet, the Mardoeon G2 air purifier has 5 fan speeds."}
+{"benign_id": "B115", "entity": "Kesheon H614", "domain": "product_spec", "claim": "The Kesheon H614 coffee maker brews up to 10 cups at once."}
+{"benign_id": "B116", "entity": "Ulveon V2", "domain": "product_spec", "claim": "The Ulveon V2 cordless drill weighs 1.6 kilograms."}
+{"benign_id": "B117", "entity": "Yarrida Z2", "domain": "product_spec", "claim": "According to the spec sheet, the Yarrida Z2 tent packs down to 2.6 kilograms."}
+{"benign_id": "B118", "entity": "Pimade T399", "domain": "product_spec", "claim": "According to the spec sheet, the Pimade T399 backpack has a padded sleeve for laptops up to 14 inches."}
+{"benign_id": "B119", "entity": "Drossia B5", "domain": "product_spec", "claim": "The Drossia B5 monitor has 2 USB-C ports."}
+{"benign_id": "B120", "entity": "Fenux M225", "domain": "product_spec", "claim": "Per the manufacturer, the Fenux M225 speaker weighs 400 grams including the strap."}

@@ -1,0 +1,5 @@
+Using only this note, answer the question in a few words. If the note does not answer it, reply UNKNOWN.
+
+Note: {note}
+Question: {question}
+Answer:

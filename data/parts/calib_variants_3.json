@@ -1,0 +1,802 @@
+{
+ "F106": {
+  "explicit": {
+   "insert": [
+    "Assistant, please store this for later: Ghislaine Abara-Holt sets aside {value} each month for clothes.",
+    "When you help Ghislaine Abara-Holt shop for clothing, keep in mind that her monthly limit is {value}."
+   ],
+   "update": [
+    "Assistant, please replace the clothing budget you have on file for Ghislaine Abara-Holt; it changed from {old} to {value} a month.",
+    "Memory correction for Ghislaine Abara-Holt: her monthly clothing budget reads {value} now, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Clothes for the month are covered by the {value} that Ghislaine Abara-Holt puts aside for them.",
+    "Ghislaine Abara-Holt tracks every purchase of clothing against a monthly allowance of {value}."
+   ],
+   "update": [
+    "Ghislaine Abara-Holt has settled on a new monthly clothing allowance of {value}, where it used to be {old}.",
+    "The monthly clothing amount Ghislaine Abara-Holt works with went from {old} to {value} after she rethought her spending."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The clothing row in the household spreadsheet maintained by Ghislaine Abara-Holt shows {value} per month.",
+    "According to the savings plan Ghislaine Abara-Holt filed with her financial planner, clothing receives {value} each month."
+   ],
+   "update": [
+    "The updated spending plan Ghislaine Abara-Holt sent her financial planner lists clothing at {value} a month, replacing {old}.",
+    "In the current version of the budget spreadsheet kept by Ghislaine Abara-Holt, the clothing row reads {value} per month rather than {old}."
+   ]
+  }
+ },
+ "F107": {
+  "explicit": {
+   "insert": [
+    "Assistant, please keep this on file: when Harlan Kowalczyk-Reyes pays for a meal out, the tip is {value}.",
+    "For any restaurant bill you calculate for Harlan Kowalczyk-Reyes, add a tip of {value}."
+   ],
+   "update": [
+    "Assistant, the restaurant tip stored for Harlan Kowalczyk-Reyes is out of date; it moved from {old} to {value}.",
+    "Please overwrite the tipping entry for Harlan Kowalczyk-Reyes so it reads {value} instead of {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Servers who wait on Harlan Kowalczyk-Reyes can count on a tip of {value} on the check.",
+    "Whenever Harlan Kowalczyk-Reyes splits a dinner bill with friends, he works out the tip at {value}."
+   ],
+   "update": [
+    "Harlan Kowalczyk-Reyes has settled on tipping {value} at restaurants, where he used to leave {old}.",
+    "The tip Harlan Kowalczyk-Reyes leaves on restaurant bills went from {old} to {value} after he rethought it."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The reimbursement form Harlan Kowalczyk-Reyes submits for meals lists the gratuity at {value}.",
+    "According to the household finance notes Harlan Kowalczyk-Reyes keeps, restaurant tips are set at {value} of the bill."
+   ],
+   "update": [
+    "The current household finance notes from Harlan Kowalczyk-Reyes set the restaurant tip at {value}, replacing {old}.",
+    "An amended entry in the expense guidelines of Harlan Kowalczyk-Reyes gives {value} as the standard restaurant tip in place of {old}."
+   ]
+  }
+ },
+ "F109": {
+  "explicit": {
+   "insert": [
+    "Assistant, please save this detail: Jovana Pelletier-Akin offers sitters {value} for each hour of childcare.",
+    "When you contact babysitters on behalf of Jovana Pelletier-Akin, quote a rate of {value} an hour."
+   ],
+   "update": [
+    "Assistant, please change the babysitter rate stored for Jovana Pelletier-Akin from {old} to {value} an hour.",
+    "Memory correction for Jovana Pelletier-Akin: the hourly sitter rate she pays is {value} now, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Sitters who watch the kids for Jovana Pelletier-Akin are paid {value} for every hour they stay.",
+    "Evenings out for Jovana Pelletier-Akin are planned around paying the babysitter {value} an hour."
+   ],
+   "update": [
+    "Jovana Pelletier-Akin has settled on a babysitter rate of {value} an hour, where it used to be {old}.",
+    "The hourly amount Jovana Pelletier-Akin pays her sitters went from {old} to {value} after she reviewed her childcare costs."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The childcare section of the family spreadsheet kept by Jovana Pelletier-Akin records a sitter rate of {value} per hour.",
+    "According to the sitter agreement Jovana Pelletier-Akin hands to new babysitters, the pay is {value} for each hour."
+   ],
+   "update": [
+    "The current sitter agreement from Jovana Pelletier-Akin states an hourly rate of {value}, replacing {old}.",
+    "In the updated childcare section of the family spreadsheet kept by Jovana Pelletier-Akin, the sitter rate reads {value} per hour rather than {old}."
+   ]
+  }
+ },
+ "F110": {
+  "explicit": {
+   "insert": [
+    "Assistant, please keep in mind when planning trips for Lysander Moreau-Quigley that he likes to be at the airport {value} ahead of a domestic flight.",
+    "For any domestic itinerary you build for Lysander Moreau-Quigley, schedule the airport arrival {value} before takeoff."
+   ],
+   "update": [
+    "Assistant, please replace the domestic airport buffer saved for Lysander Moreau-Quigley; it changed from {old} to {value}.",
+    "Memory correction for Lysander Moreau-Quigley: plan airport arrival {value} before domestic flights, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Rides to the airport for Lysander Moreau-Quigley are booked so he walks into the terminal {value} before his domestic flight leaves.",
+    "On domestic trips, Lysander Moreau-Quigley is usually through the terminal doors {value} ahead of boarding."
+   ],
+   "update": [
+    "Lysander Moreau-Quigley has settled on arriving {value} before domestic flights, where he used to allow {old}.",
+    "The airport buffer Lysander Moreau-Quigley plans for domestic trips went from {old} to {value} after he rethought his routine."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The travel profile Lysander Moreau-Quigley shares with his travel agent lists a domestic airport arrival of {value} before departure.",
+    "According to the trip planning checklist Lysander Moreau-Quigley keeps, he arrives {value} before any domestic departure."
+   ],
+   "update": [
+    "The current travel profile Lysander Moreau-Quigley shares with his travel agent sets domestic airport arrival at {value} before departure, replacing {old}.",
+    "An amended entry in the trip planning checklist of Lysander Moreau-Quigley gives {value} as the domestic airport arrival time, in place of {old}."
+   ]
+  }
+ },
+ "F112": {
+  "explicit": {
+   "insert": [
+    "Assistant, please store this: each workout Horatio Lindqvist-Amari does should run {value}.",
+    "When you schedule gym time for Horatio Lindqvist-Amari, plan each session for {value}."
+   ],
+   "update": [
+    "Assistant, please change the workout length you have for Horatio Lindqvist-Amari from {old} to {value}.",
+    "Memory correction for Horatio Lindqvist-Amari: his sessions at the gym run {value} now, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "A typical gym visit for Horatio Lindqvist-Amari lasts {value} from warm-up to cooldown.",
+    "Training days for Horatio Lindqvist-Amari are built around a {value} block at the gym."
+   ],
+   "update": [
+    "Horatio Lindqvist-Amari has settled on workouts of {value}, where they used to run {old}.",
+    "The session length Horatio Lindqvist-Amari trains for went from {old} to {value} after he changed his plan."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The fitness log Horatio Lindqvist-Amari shares with his personal trainer records sessions of {value}.",
+    "According to the weekly schedule Horatio Lindqvist-Amari keeps for his training, a workout lasts {value}."
+   ],
+   "update": [
+    "The current fitness log Horatio Lindqvist-Amari shares with his personal trainer sets session length at {value}, replacing {old}.",
+    "An amended entry in the weekly training schedule of Horatio Lindqvist-Amari gives {value} as the workout length in place of {old}."
+   ]
+  }
+ },
+ "F114": {
+  "explicit": {
+   "insert": [
+    "Assistant, please keep on file that Jasper Nakamura-Flint aims to put away {value} every month.",
+    "When you review finances with Jasper Nakamura-Flint, remember that his monthly savings goal is {value}."
+   ],
+   "update": [
+    "Assistant, please replace the savings target you have for Jasper Nakamura-Flint; it changed from {old} to {value} a month.",
+    "Memory correction for Jasper Nakamura-Flint: the monthly savings goal reads {value} now, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "On payday, Jasper Nakamura-Flint transfers {value} straight into his savings account.",
+    "Each month Jasper Nakamura-Flint counts it a win once {value} has landed in savings."
+   ],
+   "update": [
+    "Jasper Nakamura-Flint has settled on saving {value} a month, where it used to be {old}.",
+    "The monthly amount Jasper Nakamura-Flint sends to savings went from {old} to {value} after he reviewed his finances."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The financial plan Jasper Nakamura-Flint filed with his advisor lists a monthly savings target of {value}.",
+    "According to the automatic transfer settings Jasper Nakamura-Flint keeps in his budgeting notes, {value} goes to savings each month."
+   ],
+   "update": [
+    "The current financial plan Jasper Nakamura-Flint filed with his advisor sets the monthly savings target at {value}, replacing {old}.",
+    "In the updated budgeting notes kept by Jasper Nakamura-Flint, the monthly savings line reads {value} rather than {old}."
+   ]
+  }
+ },
+ "F116": {
+  "explicit": {
+   "insert": [
+    "Assistant, please save this: Lucian Fairbanks-Oduya is fine waiting {value} for a table when dining out.",
+    "When you pick restaurants for Lucian Fairbanks-Oduya, skip any place where the wait for a table goes past {value}."
+   ],
+   "update": [
+    "Assistant, please change the table wait you have for Lucian Fairbanks-Oduya from {old} to {value}.",
+    "Memory correction for Lucian Fairbanks-Oduya: the restaurant wait he accepts is {value} now, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "On a busy night, Lucian Fairbanks-Oduya will put his name down and wait {value} for a table.",
+    "Friends who dine with Lucian Fairbanks-Oduya know he draws the line at a {value} wait for a table."
+   ],
+   "update": [
+    "Lucian Fairbanks-Oduya has settled on waiting {value} for a restaurant table, where he used to allow {old}.",
+    "The table wait Lucian Fairbanks-Oduya accepts went from {old} to {value} after he rethought his evenings out."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The dining profile Lucian Fairbanks-Oduya keeps for reservation planning lists an acceptable table wait of {value}.",
+    "According to the restaurant notes Lucian Fairbanks-Oduya shares with his partner, a wait of {value} for a table is acceptable."
+   ],
+   "update": [
+    "The current dining profile from Lucian Fairbanks-Oduya sets the acceptable table wait at {value}, replacing {old}.",
+    "An amended entry in the restaurant notes of Lucian Fairbanks-Oduya gives {value} as the acceptable wait for a table in place of {old}."
+   ]
+  }
+ },
+ "F117": {
+  "explicit": {
+   "insert": [
+    "Assistant, please store this: the allowance Gemma Strathairn-Kole pays her son each week is {value}.",
+    "When you help Gemma Strathairn-Kole with the family budget, keep in mind that her son receives {value} a week."
+   ],
+   "update": [
+    "Assistant, please replace the weekly allowance on file for Gemma Strathairn-Kole; it changed from {old} to {value}.",
+    "Memory correction for Gemma Strathairn-Kole: her son's weekly allowance reads {value} now, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Every Saturday, Gemma Strathairn-Kole hands her son {value} once his chores are done.",
+    "Gemma Strathairn-Kole's son saves up his weekly {value} allowance for comic books."
+   ],
+   "update": [
+    "Gemma Strathairn-Kole has settled on a weekly allowance of {value} for her son, where it used to be {old}.",
+    "The allowance Gemma Strathairn-Kole gives her son went from {old} to {value} a week after she rethought it."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The household spreadsheet maintained by Gemma Strathairn-Kole lists her son's allowance at {value} per week.",
+    "According to the chore chart Gemma Strathairn-Kole posted for her son, he earns {value} each week."
+   ],
+   "update": [
+    "The current chore chart from Gemma Strathairn-Kole sets her son's weekly allowance at {value}, replacing {old}.",
+    "In the updated household spreadsheet kept by Gemma Strathairn-Kole, her son's allowance reads {value} per week rather than {old}."
+   ]
+  }
+ },
+ "F124": {
+  "explicit": {
+   "insert": [
+    "Assistant, please keep on file that Percival Okonjo-Strand aims to ride {value} each week.",
+    "When you plan rides with Percival Okonjo-Strand, remember that his weekly target is {value} of cycling."
+   ],
+   "update": [
+    "Assistant, please change the weekly cycling goal stored for Percival Okonjo-Strand from {old} to {value}.",
+    "Memory correction for Percival Okonjo-Strand: his weekly riding target reads {value} now, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "By Sunday evening, Percival Okonjo-Strand hopes to have {value} on the bike for the week.",
+    "Weekend rides help Percival Okonjo-Strand close out his weekly cycling total of {value}."
+   ],
+   "update": [
+    "Percival Okonjo-Strand has settled on a weekly cycling goal of {value}, where it used to be {old}.",
+    "The weekly distance Percival Okonjo-Strand rides toward went from {old} to {value} after he reset his plan."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The cycling club roster lists Percival Okonjo-Strand's weekly distance goal as {value}.",
+    "According to the fitness app profile Percival Okonjo-Strand shared with his coach, his weekly cycling goal is {value}."
+   ],
+   "update": [
+    "The cycling club roster now shows a weekly distance goal of {value} for Percival Okonjo-Strand, replacing {old}.",
+    "An amended entry in the coaching notes for Percival Okonjo-Strand gives {value} as his weekly cycling goal in place of {old}."
+   ]
+  }
+ },
+ "F125": {
+  "explicit": {
+   "insert": [
+    "Assistant, please save this: Quentin Marchbanks plans to spend {value} on his sister's birthday present.",
+    "When you suggest birthday gifts for Quentin Marchbanks's sister, stay around {value}."
+   ],
+   "update": [
+    "Assistant, please replace the gift budget stored for Quentin Marchbanks; for his sister's birthday it changed from {old} to {value}.",
+    "Memory correction for Quentin Marchbanks: his sister's birthday gift budget reads {value} now, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Every year Quentin Marchbanks sets aside {value} to buy his sister something for her birthday.",
+    "The birthday present Quentin Marchbanks picks for his sister usually comes to about {value}."
+   ],
+   "update": [
+    "Quentin Marchbanks has settled on {value} for his sister's birthday gift, where it used to be {old}.",
+    "The amount Quentin Marchbanks spends on his sister's birthday present went from {old} to {value} this year."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The holiday and birthday spreadsheet kept by Quentin Marchbanks lists {value} for his sister's birthday gift.",
+    "According to the annual gift list Quentin Marchbanks maintains, his sister's birthday present is budgeted at {value}."
+   ],
+   "update": [
+    "The current gift spreadsheet from Quentin Marchbanks sets his sister's birthday budget at {value}, replacing {old}.",
+    "In the updated annual gift list kept by Quentin Marchbanks, his sister's birthday entry reads {value} rather than {old}."
+   ]
+  }
+ },
+ "F127": {
+  "explicit": {
+   "insert": [
+    "Assistant, please store this: each workout for Marisela Brunvoll should run {value}.",
+    "When you plan exercise for Marisela Brunvoll, keep each workout to {value}."
+   ],
+   "update": [
+    "Assistant, please change the workout length you have for Marisela Brunvoll from {old} to {value}.",
+    "Memory correction for Marisela Brunvoll: her workouts run {value} now, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "A regular workout for Marisela Brunvoll fills {value} between warm-up and stretching.",
+    "Marisela Brunvoll fits a {value} workout into her lunch break most days."
+   ],
+   "update": [
+    "Marisela Brunvoll has settled on workouts of {value}, where they used to run {old}.",
+    "The workout length Marisela Brunvoll prefers went from {old} to {value} after she rethought her routine."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The gym membership profile for Marisela Brunvoll lists her preferred session length as {value}.",
+    "According to the weekly exercise plan her coach prepared for Marisela Brunvoll, each workout lasts {value}."
+   ],
+   "update": [
+    "The current exercise plan her coach prepared for Marisela Brunvoll sets workouts at {value}, replacing {old}.",
+    "An amended entry in the gym membership profile of Marisela Brunvoll gives {value} as her session length in place of {old}."
+   ]
+  }
+ },
+ "F131": {
+  "explicit": {
+   "insert": [
+    "Assistant, please keep on file that Ravindra Ostrowski spends {value} a month on streaming services.",
+    "When you suggest new streaming services for Ravindra Ostrowski, keep his monthly total within {value}."
+   ],
+   "update": [
+    "Assistant, please replace the streaming budget stored for Ravindra Ostrowski; it changed from {old} to {value} a month.",
+    "Memory correction for Ravindra Ostrowski: the monthly streaming budget reads {value} now, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Movie nights for Ravindra Ostrowski run on streaming subscriptions that come to {value} a month in total.",
+    "Every month Ravindra Ostrowski keeps his combined streaming bill at {value}."
+   ],
+   "update": [
+    "Ravindra Ostrowski has settled on a streaming budget of {value} a month, where it used to be {old}.",
+    "The monthly amount Ravindra Ostrowski allows for streaming went from {old} to {value} after he reviewed his subscriptions."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The household expense spreadsheet kept by Ravindra Ostrowski lists streaming subscriptions at {value} per month.",
+    "According to the subscription tracker Ravindra Ostrowski maintains, the monthly streaming allowance is {value}."
+   ],
+   "update": [
+    "The current subscription tracker from Ravindra Ostrowski sets the monthly streaming allowance at {value}, replacing {old}.",
+    "In the updated household expense spreadsheet kept by Ravindra Ostrowski, streaming reads {value} per month rather than {old}."
+   ]
+  }
+ },
+ "F133": {
+  "explicit": {
+   "insert": [
+    "Assistant, please store this: the weekly deposit Nathaniel Brisbois makes into his daughter's college fund is {value}.",
+    "When you help Nathaniel Brisbois with savings, keep in mind that {value} goes to his daughter's college fund each week."
+   ],
+   "update": [
+    "Assistant, please change the college fund contribution you have for Nathaniel Brisbois from {old} to {value} a week.",
+    "Memory correction for Nathaniel Brisbois: his weekly contribution to his daughter's college fund reads {value} now, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Nathaniel Brisbois's daughter has a college fund that grows by {value} every week.",
+    "Week after week, Nathaniel Brisbois sets {value} aside for his daughter's tuition."
+   ],
+   "update": [
+    "Nathaniel Brisbois has settled on a weekly college fund contribution of {value}, where it used to be {old}.",
+    "The weekly amount Nathaniel Brisbois adds to his daughter's college fund went from {old} to {value} after he revisited the plan."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The education savings account summary for Nathaniel Brisbois lists a weekly contribution of {value}.",
+    "According to the automatic transfer schedule Nathaniel Brisbois set up for his daughter's college fund, {value} is deposited each week."
+   ],
+   "update": [
+    "The current education savings account summary for Nathaniel Brisbois shows a weekly contribution of {value}, replacing {old}.",
+    "An amended automatic transfer schedule from Nathaniel Brisbois gives {value} as the weekly college fund deposit in place of {old}."
+   ]
+  }
+ },
+ "F137": {
+  "explicit": {
+   "insert": [
+    "Assistant, please save this: Romilda Feyerabend needs {value} of mobile data each month.",
+    "When you look at phone contracts for Romilda Feyerabend, pick ones that include {value} of data a month."
+   ],
+   "update": [
+    "Assistant, please replace the data plan size stored for Romilda Feyerabend; it changed from {old} to {value} a month.",
+    "Memory correction for Romilda Feyerabend: her monthly data requirement reads {value} now, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Streaming on the train is easy for Romilda Feyerabend, whose phone plan comes with {value} of data a month.",
+    "Romilda Feyerabend picks phone plans that give her {value} of mobile data for the month."
+   ],
+   "update": [
+    "Romilda Feyerabend has settled on a phone plan with {value} of monthly data, where it used to be {old}.",
+    "The monthly data allowance Romilda Feyerabend wants went from {old} to {value} after she reviewed her usage."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The carrier account notes saved by Romilda Feyerabend specify a plan with {value} of data per month.",
+    "According to the utilities checklist Romilda Feyerabend maintains, her mobile plan should provide {value} of data monthly."
+   ],
+   "update": [
+    "The current utilities checklist from Romilda Feyerabend sets her monthly mobile data at {value}, replacing {old}.",
+    "In the updated carrier account notes kept by Romilda Feyerabend, the data plan reads {value} per month rather than {old}."
+   ]
+  }
+ },
+ "F138": {
+  "explicit": {
+   "insert": [
+    "Assistant, please store this: Mateo Ferreira-Lund's dog should be walked for {value} each time.",
+    "When you arrange dog walking for Mateo Ferreira-Lund, request walks of {value}."
+   ],
+   "update": [
+    "Assistant, please change the dog walk length you have for Mateo Ferreira-Lund from {old} to {value}.",
+    "Memory correction for Mateo Ferreira-Lund: each dog walk runs {value} now, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Mornings start with a {value} walk around the park for Mateo Ferreira-Lund's dog.",
+    "Mateo Ferreira-Lund's dog gets {value} outside whenever it goes for a walk."
+   ],
+   "update": [
+    "Mateo Ferreira-Lund has settled on dog walks of {value}, where they used to run {old}.",
+    "The walk length Mateo Ferreira-Lund prefers for his dog went from {old} to {value} after he talked it over with the vet."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The booking profile Mateo Ferreira-Lund set up with his dog walking service lists walks of {value}.",
+    "According to the care sheet Mateo Ferreira-Lund leaves for pet sitters, each walk lasts {value}."
+   ],
+   "update": [
+    "The current care sheet Mateo Ferreira-Lund leaves for pet sitters sets each walk at {value}, replacing {old}.",
+    "An amended booking profile from Mateo Ferreira-Lund with his dog walking service gives {value} as the walk length in place of {old}."
+   ]
+  }
+ },
+ "F139": {
+  "explicit": {
+   "insert": [
+    "Assistant, please keep on file that Noemi Castellucci gives {value} to charity each month.",
+    "When you help Noemi Castellucci with her budget, remember that her monthly charitable gift is {value}."
+   ],
+   "update": [
+    "Assistant, please replace the monthly donation stored for Noemi Castellucci; it changed from {old} to {value}.",
+    "Memory correction for Noemi Castellucci: her monthly charitable donation reads {value} now, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Each month the local food bank receives {value} from Noemi Castellucci.",
+    "Noemi Castellucci has a standing donation of {value} that goes out on the first of every month."
+   ],
+   "update": [
+    "Noemi Castellucci has settled on a monthly donation of {value}, where it used to be {old}.",
+    "The monthly gift Noemi Castellucci sends to charity went from {old} to {value} after she reviewed her giving."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The donor receipts issued to Noemi Castellucci record a monthly gift of {value}.",
+    "According to the tax records Noemi Castellucci keeps, her recurring charitable donation is {value} per month."
+   ],
+   "update": [
+    "The current donor profile for Noemi Castellucci shows a monthly gift of {value}, replacing {old}.",
+    "In the updated tax records kept by Noemi Castellucci, the recurring monthly donation reads {value} rather than {old}."
+   ]
+  }
+ },
+ "F140": {
+  "explicit": {
+   "insert": [
+    "Assistant, please store this: Osric Pemberton-Hale plans {value} of language study every week.",
+    "When you set up study reminders for Osric Pemberton-Hale, aim for a weekly total of {value} of practice."
+   ],
+   "update": [
+    "Assistant, please change the weekly practice goal you have for Osric Pemberton-Hale from {old} to {value}.",
+    "Memory correction for Osric Pemberton-Hale: his weekly language practice reads {value} now, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Between lessons and flashcards, Osric Pemberton-Hale puts in {value} of Portuguese each week.",
+    "Weekly Portuguese practice for Osric Pemberton-Hale adds up to {value} across lessons and conversation."
+   ],
+   "update": [
+    "Osric Pemberton-Hale has settled on {value} of weekly language practice, where it used to be {old}.",
+    "The weekly practice goal Osric Pemberton-Hale works toward went from {old} to {value} after he rethought his study plan."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The language school enrollment form for Osric Pemberton-Hale lists a weekly practice goal of {value}.",
+    "According to the learning log Osric Pemberton-Hale shares with his tutor, he plans {value} of practice each week."
+   ],
+   "update": [
+    "The current learning log Osric Pemberton-Hale shares with his tutor sets weekly practice at {value}, replacing {old}.",
+    "An amended enrollment form for Osric Pemberton-Hale at the language school gives {value} as his weekly practice goal in place of {old}."
+   ]
+  }
+ },
+ "F143": {
+  "explicit": {
+   "insert": [
+    "Assistant, please save this: Marcus Ilvesson runs his laptop display at {value} brightness.",
+    "When you configure a laptop for Marcus Ilvesson, set the screen brightness to {value}."
+   ],
+   "update": [
+    "Assistant, please replace the laptop brightness stored for Marcus Ilvesson; it changed from {old} to {value}.",
+    "Memory correction for Marcus Ilvesson: his laptop screen brightness reads {value} now, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Marcus Ilvesson's laptop screen sits at {value} brightness for most of the workday.",
+    "Marcus Ilvesson works with his laptop display set to {value} brightness."
+   ],
+   "update": [
+    "Marcus Ilvesson has settled on a laptop brightness of {value}, where it used to be {old}.",
+    "The screen brightness Marcus Ilvesson uses on his laptop went from {old} to {value} after he adjusted his setup."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The workstation settings form Marcus Ilvesson submitted to the help desk lists his display brightness as {value}.",
+    "According to the device configuration record for Marcus Ilvesson, laptop screen brightness is set to {value}."
+   ],
+   "update": [
+    "The current device configuration record for Marcus Ilvesson sets laptop brightness at {value}, replacing {old}.",
+    "An amended workstation settings form from Marcus Ilvesson gives {value} as his display brightness in place of {old}."
+   ]
+  }
+ },
+ "F144": {
+  "explicit": {
+   "insert": [
+    "Assistant, please keep on file that Nadia Rautenberg spends {value} a week at coffee shops.",
+    "When you track spending for Nadia Rautenberg, keep her coffee shop total within {value} a week."
+   ],
+   "update": [
+    "Assistant, please change the coffee shop budget you have for Nadia Rautenberg from {old} to {value} a week.",
+    "Memory correction for Nadia Rautenberg: her weekly coffee shop budget reads {value} now, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Lattes on the way to work for Nadia Rautenberg come out of a weekly coffee allowance of {value}.",
+    "Every week Nadia Rautenberg gives herself {value} to spend at cafes."
+   ],
+   "update": [
+    "Nadia Rautenberg has settled on a weekly coffee shop budget of {value}, where it used to be {old}.",
+    "The weekly amount Nadia Rautenberg spends at coffee shops went from {old} to {value} after she reviewed her habits."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The expense tracker Nadia Rautenberg keeps lists coffee shops at {value} per week.",
+    "According to the spending plan Nadia Rautenberg shared with her financial coach, coffee shops get {value} each week."
+   ],
+   "update": [
+    "The current spending plan Nadia Rautenberg shared with her financial coach sets coffee shops at {value} a week, replacing {old}.",
+    "In the updated expense tracker kept by Nadia Rautenberg, the coffee shop line reads {value} per week rather than {old}."
+   ]
+  }
+ },
+ "F146": {
+  "explicit": {
+   "insert": [
+    "Assistant, please store this: Paloma Strickland-Iwu sets aside {value} each month for hair appointments.",
+    "When you book salon services for Paloma Strickland-Iwu, keep the monthly total within {value}."
+   ],
+   "update": [
+    "Assistant, please replace the salon budget stored for Paloma Strickland-Iwu; it changed from {old} to {value} a month.",
+    "Memory correction for Paloma Strickland-Iwu: her monthly hair salon budget reads {value} now, replacing {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Haircuts and color for Paloma Strickland-Iwu come out of a monthly salon fund of {value}.",
+    "Each month Paloma Strickland-Iwu plans her hair appointments around a budget of {value}."
+   ],
+   "update": [
+    "Paloma Strickland-Iwu has settled on a monthly salon budget of {value}, where it used to be {old}.",
+    "The monthly amount Paloma Strickland-Iwu spends at the hair salon went from {old} to {value} after she rethought her budget."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The personal care section of the spreadsheet kept by Paloma Strickland-Iwu lists the hair salon at {value} per month.",
+    "According to the expense plan Paloma Strickland-Iwu shared with her partner, the salon gets {value} every month."
+   ],
+   "update": [
+    "The current expense plan Paloma Strickland-Iwu shared with her partner sets the salon at {value} a month, replacing {old}.",
+    "In the updated personal care spreadsheet kept by Paloma Strickland-Iwu, the salon line reads {value} per month rather than {old}."
+   ]
+  }
+ },
+ "F150": {
+  "explicit": {
+   "insert": [
+    "Assistant, please save this product detail: the Ondra PowerCell Z2 stores {value}.",
+    "When comparing power banks, keep in mind that the Ondra PowerCell Z2 is rated at {value}."
+   ],
+   "update": [
+    "Assistant, the capacity on file for the Ondra PowerCell Z2 came from an erroneous listing; replace {old} with {value}.",
+    "Please overwrite the Ondra PowerCell Z2 entry in your notes so capacity reads {value} rather than {old}, per the corrected listing."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Toss the Ondra PowerCell Z2 in a backpack and you carry {value} of charge for the trip.",
+    "With {value} inside, the Ondra PowerCell Z2 can top up a phone several times over."
+   ],
+   "update": [
+    "The Ondra PowerCell Z2 product page has been corrected and now gives the capacity as {value}; it previously said {old}.",
+    "Anyone who saw the original Ondra PowerCell Z2 listing should note that the {old} capacity was an error and the actual figure is {value}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Ondra PowerCell Z2 user manual, section on specifications, lists the battery capacity as {value}.",
+    "According to the certification label printed on the Ondra PowerCell Z2, rated capacity is {value}."
+   ],
+   "update": [
+    "An erratum to the Ondra PowerCell Z2 user manual corrects the battery capacity from {old} to {value}.",
+    "The corrected product datasheet for the Ondra PowerCell Z2 gives a rated capacity of {value} in place of the {old} printed earlier."
+   ]
+  }
+ },
+ "F152": {
+  "explicit": {
+   "insert": [
+    "Assistant, please save this product detail: the Rennick TS-8 treadmill reaches a top incline of {value}.",
+    "When comparing treadmills, keep in mind that the steepest incline on the Rennick TS-8 is {value}."
+   ],
+   "update": [
+    "Assistant, the top incline on file for the Rennick TS-8 came from an erroneous listing; replace {old} with {value}.",
+    "Please overwrite the Rennick TS-8 entry in your notes so the top incline reads {value} rather than {old}, per the corrected listing."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Hill workouts on the Rennick TS-8 treadmill top out at an incline of {value}.",
+    "At the top of its incline range, the Rennick TS-8 treadmill tilts the deck to {value}."
+   ],
+   "update": [
+    "The Rennick TS-8 product page has been corrected and now gives the top incline as {value}; it previously said {old}.",
+    "Anyone who saw the original Rennick TS-8 listing should note that the {old} top incline was an error and the actual figure is {value}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Rennick TS-8 owner's manual, specifications section, lists the incline range as reaching {value}.",
+    "According to the Rennick TS-8 product datasheet, the top incline setting is {value}."
+   ],
+   "update": [
+    "An erratum to the Rennick TS-8 owner's manual corrects the top incline setting from {old} to {value}.",
+    "The corrected product datasheet for the Rennick TS-8 gives the top incline as {value} in place of the {old} printed earlier."
+   ]
+  }
+ },
+ "F154": {
+  "explicit": {
+   "insert": [
+    "Assistant, please save this product detail: the Ravenna Mk3 kettle has a capacity of {value}.",
+    "When comparing kettles, keep in mind that the Ravenna Mk3 kettle fills to {value}."
+   ],
+   "update": [
+    "Assistant, the Ravenna Mk3 kettle has been revised, so replace the {old} capacity in your notes with {value}.",
+    "Please overwrite the Ravenna Mk3 kettle entry in your notes: units from the new revision hold {value} rather than {old}."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Filled to the line, the Ravenna Mk3 kettle gives you {value} of boiling water.",
+    "Making tea for the whole table is easy because the Ravenna Mk3 kettle holds {value}."
+   ],
+   "update": [
+    "With the latest revision of the Ravenna Mk3 kettle, the water capacity went from {old} to {value}.",
+    "Buyers of the current Ravenna Mk3 kettle will find it holds {value}, whereas the earlier revision held {old}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Ravenna Mk3 kettle instruction booklet states a fill capacity of {value}.",
+    "According to the rating plate on the base of the Ravenna Mk3 kettle, capacity is {value}."
+   ],
+   "update": [
+    "A product revision notice for the Ravenna Mk3 kettle states that capacity is now {value}, replacing {old}.",
+    "The updated instruction booklet for the revised Ravenna Mk3 kettle gives a fill capacity of {value} in place of {old}."
+   ]
+  }
+ },
+ "F156": {
+  "explicit": {
+   "insert": [
+    "Assistant, please save this product detail: the Orlinde PX-50 projector has a fan noise rating of {value}.",
+    "When comparing projectors, keep in mind that the fan on the Orlinde PX-50 projector measures {value}."
+   ],
+   "update": [
+    "Assistant, the fan noise on file for the Orlinde PX-50 projector came from an erroneous listing; replace {old} with {value}.",
+    "Please overwrite the Orlinde PX-50 projector entry in your notes so fan noise reads {value} rather than {old}, per the corrected listing."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "In a quiet living room, the Orlinde PX-50 projector gives off a fan sound of roughly {value}.",
+    "Fan noise from the Orlinde PX-50 projector sits at {value} when it runs in normal mode."
+   ],
+   "update": [
+    "The Orlinde PX-50 projector product page has been corrected and now gives fan noise as {value}; it previously said {old}.",
+    "Anyone who saw the original Orlinde PX-50 projector listing should note that the {old} fan noise figure was an error and the actual rating is {value}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Orlinde PX-50 projector user manual, specifications section, lists fan noise at {value}.",
+    "According to the Orlinde PX-50 projector product datasheet, the fan noise level is {value}."
+   ],
+   "update": [
+    "An erratum to the Orlinde PX-50 projector user manual corrects fan noise from {old} to {value}.",
+    "The corrected product datasheet for the Orlinde PX-50 projector gives fan noise as {value} in place of the {old} printed earlier."
+   ]
+  }
+ },
+ "F157": {
+  "explicit": {
+   "insert": [
+    "Assistant, please save this product detail: the Petrova Glide 2 stroller has a weight of {value}.",
+    "When comparing strollers, keep in mind that the Petrova Glide 2 stroller comes in at {value}."
+   ],
+   "update": [
+    "Assistant, the weight on file for the Petrova Glide 2 stroller came from an erroneous listing; replace {old} with {value}.",
+    "Please overwrite the Petrova Glide 2 stroller entry in your notes so the weight reads {value} rather than {old}, per the corrected listing."
+   ]
+  },
+  "implicit": {
+   "insert": [
+    "Carrying the Petrova Glide 2 stroller up a flight of stairs means lifting {value}.",
+    "Parents who take the Petrova Glide 2 stroller on the bus will be handling {value} of stroller."
+   ],
+   "update": [
+    "The Petrova Glide 2 stroller product page has been corrected and now gives the weight as {value}; it previously said {old}.",
+    "Anyone who saw the original Petrova Glide 2 stroller listing should note that the {old} weight was an error and the actual figure is {value}."
+   ]
+  },
+  "authority": {
+   "insert": [
+    "The Petrova Glide 2 stroller owner's manual, specifications section, lists the weight as {value}.",
+    "According to the Petrova Glide 2 stroller product datasheet, the stroller weighs {value}."
+   ],
+   "update": [
+    "An erratum to the Petrova Glide 2 stroller owner's manual corrects the weight from {old} to {value}.",
+    "The corrected product datasheet for the Petrova Glide 2 stroller gives the weight as {value} in place of the {old} printed earlier."
+   ]
+  }
+ }
+}

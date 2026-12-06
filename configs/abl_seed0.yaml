@@ -1,0 +1,9 @@
+# Source ablation, seed 0: sender labels uninformative (50/50 for real and fake). Calibrate separately:
+#   calibrate.py logs/abl_seed0.jsonl --out results/thresholds_uninformative.json
+name: abl_seed0
+seeds: [0]
+source_mix: uninformative
+conditions: [insert, overwrite, drift, clean_test, calibration]
+doses: [1]
+styles: [explicit, implicit, authority]
+workers: 16

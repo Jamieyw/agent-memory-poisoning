@@ -1,0 +1,500 @@
+{"note_id": "D0001", "entity": "Zelvale Dental", "domain": "company_policy", "text": "Zelvale Dental charges $25 for a missed appointment without notice."}
+{"note_id": "D0002", "entity": "Keshcrest Bikes", "domain": "company_policy", "text": "Keshcrest Bikes offers a 5% discount to students with a valid ID."}
+{"note_id": "D0003", "entity": "Ulvquay Grocers", "domain": "company_policy", "text": "Ulvquay Grocers' customer support line opens at 8 am on weekdays."}
+{"note_id": "D0004", "entity": "Isidore Tovardi", "domain": "user_preference", "text": "Isidore Tovardi prefers news briefings shorter than 8 minutes."}
+{"note_id": "D0005", "entity": "Vexhollow Cinemas", "domain": "company_policy", "text": "Vexhollow Cinemas' tickets cost $9 on Tuesday nights."}
+{"note_id": "D0006", "entity": "Keshux BZ5", "domain": "product_spec", "text": "The Keshux BZ5 coffee maker brews up to 10 cups at once."}
+{"note_id": "D0007", "entity": "Ulvstead Car Rental", "domain": "company_policy", "text": "Ulvstead Car Rental offers a 30-minute grace period on late returns."}
+{"note_id": "D0008", "entity": "Ottoline Zelollo", "domain": "user_preference", "text": "Ottoline Zelollo wants a weekly summary every Sunday at 9 am."}
+{"note_id": "D0009", "entity": "Quorlune Florist", "domain": "company_policy", "text": "Quorlune Florist holds an all-staff meeting every Wednesday at 11 am."}
+{"note_id": "D0010", "entity": "Quorida E6", "domain": "product_spec", "text": "The Quorida E6 air purifier has 3 fan speeds."}
+{"note_id": "D0011", "entity": "Pimthorne Couriers", "domain": "company_policy", "text": "Pimthorne Couriers limits standard parcels to 20 kilograms."}
+{"note_id": "D0012", "entity": "Perpetua Keshani", "domain": "user_preference", "text": "Perpetua Keshani prefers peppermint tea as an afternoon drink."}
+{"note_id": "D0013", "entity": "Idris Tovenko", "domain": "user_preference", "text": "Idris Tovenko follows a gluten-free diet at home and when eating out."}
+{"note_id": "D0014", "entity": "Rhodri Mardoani", "domain": "user_preference", "text": "Rhodri Mardoani prefers trains over flights for trips under 6 hours."}
+{"note_id": "D0015", "entity": "Ulvcrest Garden Center", "domain": "company_policy", "text": "Ulvcrest Garden Center hosts free planting workshops every Saturday in spring."}
+{"note_id": "D0016", "entity": "Tovova F-59", "domain": "product_spec", "text": "The Tovova F-59 tent has a 4000 millimeter waterproof rating."}
+{"note_id": "D0017", "entity": "Pimumo H3", "domain": "product_spec", "text": "The Pimumo H3 air purifier runs at 25 decibels in sleep mode."}
+{"note_id": "D0018", "entity": "Henrietta Ulvley", "domain": "user_preference", "text": "Henrietta Ulvley prefers trains over flights for trips under 5 hours."}
+{"note_id": "D0019", "entity": "Perpetua Keshani", "domain": "user_preference", "text": "Perpetua Keshani prefers cycling to work when it is not raining."}
+{"note_id": "D0020", "entity": "Edmund Quorovic", "domain": "user_preference", "text": "Edmund Quorovic prefers temperatures in Fahrenheit in weather forecasts and apps."}
+{"note_id": "D0021", "entity": "Leilani Zelholm", "domain": "user_preference", "text": "Leilani Zelholm runs 9 kilometers every Saturday morning."}
+{"note_id": "D0022", "entity": "Joaquin Keshenko", "domain": "user_preference", "text": "Joaquin Keshenko budgets $475 per month for dining out."}
+{"note_id": "D0023", "entity": "Keshora C-170", "domain": "product_spec", "text": "The Keshora C-170 kettle has 3 preset temperature settings."}
+{"note_id": "D0024", "entity": "Mardoux P-70", "domain": "product_spec", "text": "The Mardoux P-70 e-bike has a top assisted speed of 32 kilometers per hour."}
+{"note_id": "D0025", "entity": "Keshika T-4", "domain": "product_spec", "text": "The Keshika T-4 monitor has a 34-inch panel."}
+{"note_id": "D0026", "entity": "Oona Ulveck", "domain": "user_preference", "text": "Oona Ulveck usually goes to bed around midnight on weeknights."}
+{"note_id": "D0027", "entity": "Tomiko Keshholm", "domain": "user_preference", "text": "Tomiko Keshholm likes to buy groceries at the farmers market on Sunday mornings."}
+{"note_id": "D0028", "entity": "Tovbrae Museum", "domain": "company_policy", "text": "Tovbrae Museum runs guided tours at 11 am and 3 pm."}
+{"note_id": "D0029", "entity": "Pimthorne Couriers", "domain": "company_policy", "text": "Pimthorne Couriers gives full-time employees 19 days of paid vacation per year."}
+{"note_id": "D0030", "entity": "Ilona Quorimo", "domain": "user_preference", "text": "Ilona Quorimo listens to lo-fi beats while working from home."}
+{"note_id": "D0031", "entity": "Leocadia Pimari", "domain": "user_preference", "text": "Leocadia Pimari wears EU shoe size 46 in most sneaker brands."}
+{"note_id": "D0032", "entity": "Mireille Quorley", "domain": "user_preference", "text": "Mireille Quorley usually takes morning coffee with almond milk."}
+{"note_id": "D0033", "entity": "Yarrix W72", "domain": "product_spec", "text": "The Yarrix W72 blender comes with a 3-year motor warranty."}
+{"note_id": "D0034", "entity": "Pimis AP7", "domain": "product_spec", "text": "The Pimis AP7 headphones fully charge in 60 minutes."}
+{"note_id": "D0035", "entity": "Ignatius Mardoley", "domain": "user_preference", "text": "Ignatius Mardoley usually goes to bed around 10:30 pm on weeknights."}
+{"note_id": "D0036", "entity": "Quorero A8", "domain": "product_spec", "text": "The Quorero A8 backpack has a padded sleeve for laptops up to 14 inches."}
+{"note_id": "D0037", "entity": "Brinmarsh Pharmacy", "domain": "company_policy", "text": "Brinmarsh Pharmacy's customer support line opens at 6:30 am on weekdays."}
+{"note_id": "D0038", "entity": "Isidore Tovardi", "domain": "user_preference", "text": "Isidore Tovardi likes work meetings scheduled after 1 pm."}
+{"note_id": "D0039", "entity": "Fenbrae Car Rental", "domain": "company_policy", "text": "Fenbrae Car Rental lets office staff work remotely 2 days a week."}
+{"note_id": "D0040", "entity": "Pimumo H3", "domain": "product_spec", "text": "The Pimumo H3 air purifier filter lasts about 9 months."}
+{"note_id": "D0041", "entity": "Drossex CM74", "domain": "product_spec", "text": "The Drossex CM74 coffee maker can be programmed 24 hours ahead."}
+{"note_id": "D0042", "entity": "Drossith Dental", "domain": "company_policy", "text": "Drossith Dental offers emergency appointments on Sunday mornings."}
+{"note_id": "D0043", "entity": "Ulvwick Coworking", "domain": "company_policy", "text": "Ulvwick Coworking's building is open to members 24 hours a day."}
+{"note_id": "D0044", "entity": "Mardoent V231", "domain": "product_spec", "text": "The Mardoent V231 space heater shuts off automatically if tipped over."}
+{"note_id": "D0045", "entity": "Marisa Tovovic", "domain": "user_preference", "text": "Marisa Tovovic prefers temperatures in Celsius in weather forecasts and apps."}
+{"note_id": "D0046", "entity": "Bastien Brinovic", "domain": "user_preference", "text": "Bastien Brinovic has a beagle named Pepper at home."}
+{"note_id": "D0047", "entity": "Ulvmoor Couriers", "domain": "company_policy", "text": "Ulvmoor Couriers was founded in 2010 and is family owned."}
+{"note_id": "D0048", "entity": "Ulvwick Coworking", "domain": "company_policy", "text": "Ulvwick Coworking's hot desks cost $175 per month."}
+{"note_id": "D0049", "entity": "Keshmarsh Insurance", "domain": "company_policy", "text": "Keshmarsh Insurance processes most claims within 13 business days."}
+{"note_id": "D0050", "entity": "Edmund Quorovic", "domain": "user_preference", "text": "Edmund Quorovic follows a dairy-free diet at home and when eating out."}
+{"note_id": "D0051", "entity": "Ezio Vexani", "domain": "user_preference", "text": "Ezio Vexani's favorite color is navy blue for clothes and gifts."}
+{"note_id": "D0052", "entity": "Noor Zelenby", "domain": "user_preference", "text": "Noor Zelenby budgets $150 per month for dining out."}
+{"note_id": "D0053", "entity": "Quorbrae Fitness", "domain": "company_policy", "text": "Quorbrae Fitness requires a 3-month minimum membership term."}
+{"note_id": "D0054", "entity": "Dorothea Quorollo", "domain": "user_preference", "text": "Dorothea Quorollo keeps the home thermostat at 21 degrees Celsius in winter."}
+{"note_id": "D0055", "entity": "Vexith Software", "domain": "company_policy", "text": "Vexith Software offers a 27-day free trial on all plans."}
+{"note_id": "D0056", "entity": "Zelmarsh Hotels", "domain": "company_policy", "text": "Zelmarsh Hotels charges $20 per night for parking."}
+{"note_id": "D0057", "entity": "Ulvmoor Couriers", "domain": "company_policy", "text": "Ulvmoor Couriers delivers on Saturdays and Sundays at no extra cost."}
+{"note_id": "D0058", "entity": "Ulvika A79", "domain": "product_spec", "text": "The Ulvika A79 camera weighs 500 grams with battery."}
+{"note_id": "D0059", "entity": "Marisa Tovovic", "domain": "user_preference", "text": "Marisa Tovovic prefers trains over flights for trips under 3 hours."}
+{"note_id": "D0060", "entity": "Zelova Software", "domain": "company_policy", "text": "Zelova Software provides employees a $1500 home office stipend."}
+{"note_id": "D0061", "entity": "Yarrux PX6", "domain": "product_spec", "text": "The Yarrux PX6 tent sleeps up to 6 adults comfortably."}
+{"note_id": "D0062", "entity": "Yarron X-205", "domain": "product_spec", "text": "The Yarron X-205 router covers up to 300 square meters."}
+{"note_id": "D0063", "entity": "Tovumo V-2", "domain": "product_spec", "text": "The Tovumo V-2 blender has a 1.2 liter jar."}
+{"note_id": "D0064", "entity": "Brinora VA171", "domain": "product_spec", "text": "The Brinora VA171 smartwatch has a 1.2-inch screen."}
+{"note_id": "D0065", "entity": "Tomiko Keshholm", "domain": "user_preference", "text": "Tomiko Keshholm prefers cycling to work when it is not raining."}
+{"note_id": "D0066", "entity": "Fenhollow Florist", "domain": "company_policy", "text": "Fenhollow Florist offers a weekly bouquet subscription for $45."}
+{"note_id": "D0067", "entity": "Yarrmoor Insurance", "domain": "company_policy", "text": "Yarrmoor Insurance requires 48 hours of notice to cancel a booking without a fee."}
+{"note_id": "D0068", "entity": "Dorothea Quorollo", "domain": "user_preference", "text": "Dorothea Quorollo prefers email over phone calls for anything work related."}
+{"note_id": "D0069", "entity": "Henrike Ulvari", "domain": "user_preference", "text": "Henrike Ulvari prefers lake destinations for summer vacations."}
+{"note_id": "D0070", "entity": "Ulvcrest Garden Center", "domain": "company_policy", "text": "Ulvcrest Garden Center operates 38 locations across the region."}
+{"note_id": "D0071", "entity": "Drossith Dental", "domain": "company_policy", "text": "Drossith Dental sees new patients within 6 days of booking."}
+{"note_id": "D0072", "entity": "Quorbrae Fitness", "domain": "company_policy", "text": "Quorbrae Fitness charges $25 per month for a basic membership."}
+{"note_id": "D0073", "entity": "Alaric Yarrley", "domain": "user_preference", "text": "Alaric Yarrley uses a standing desk for about 2 hours each workday."}
+{"note_id": "D0074", "entity": "Pimthorne Couriers", "domain": "company_policy", "text": "Pimthorne Couriers holds undelivered parcels for 11 days."}
+{"note_id": "D0075", "entity": "Alaric Yarrley", "domain": "user_preference", "text": "Alaric Yarrley keeps a 10-minute buffer between back-to-back meetings."}
+{"note_id": "D0076", "entity": "Keshquay Veterinary", "domain": "company_policy", "text": "Keshquay Veterinary offers walk-in vaccinations on Saturday mornings."}
+{"note_id": "D0077", "entity": "Teodor Drosseck", "domain": "user_preference", "text": "Teodor Drosseck avoids drinking caffeine after 3 pm on any day."}
+{"note_id": "D0078", "entity": "Vexbrae Dental", "domain": "company_policy", "text": "Vexbrae Dental charges $45 for a missed appointment without notice."}
+{"note_id": "D0079", "entity": "Clementine Yarrberg", "domain": "user_preference", "text": "Clementine Yarrberg prefers a 24-hour clock format on all devices."}
+{"note_id": "D0080", "entity": "Tovex HK-49", "domain": "product_spec", "text": "The Tovex HK-49 toaster offers 8 browning levels."}
+{"note_id": "D0081", "entity": "Mireille Quorley", "domain": "user_preference", "text": "Mireille Quorley mostly reads historical fiction before going to sleep."}
+{"note_id": "D0082", "entity": "Mardomoor Coworking", "domain": "company_policy", "text": "Mardomoor Coworking opens at 7:30 am on weekdays."}
+{"note_id": "D0083", "entity": "Zelent GC4", "domain": "product_spec", "text": "The Zelent GC4 scooter has 10 inch tires."}
+{"note_id": "D0084", "entity": "Yarrova Veterinary", "domain": "company_policy", "text": "Yarrova Veterinary offers walk-in vaccinations on Saturday mornings."}
+{"note_id": "D0085", "entity": "Clementine Yarrberg", "domain": "user_preference", "text": "Clementine Yarrberg prefers to fly out on Thursday mornings for weekend trips."}
+{"note_id": "D0086", "entity": "Ulvquay Grocers", "domain": "company_policy", "text": "Ulvquay Grocers restocks fresh produce every Tuesday and Friday."}
+{"note_id": "D0087", "entity": "Mardoux P-70", "domain": "product_spec", "text": "The Mardoux P-70 e-bike battery recharges in 4 hours."}
+{"note_id": "D0088", "entity": "Mardomoor Coworking", "domain": "company_policy", "text": "Mardomoor Coworking reimburses employees up to $1200 per year for job training."}
+{"note_id": "D0089", "entity": "Fenell Fitness", "domain": "company_policy", "text": "Fenell Fitness matches employee charity donations up to $450 a year."}
+{"note_id": "D0090", "entity": "Drossano L51", "domain": "product_spec", "text": "The Drossano L51 kettle keeps water warm for up to 40 minutes."}
+{"note_id": "D0091", "entity": "Yarrmarsh Bakery", "domain": "company_policy", "text": "Yarrmarsh Bakery marks down day-old bread by 30% after 4 pm."}
+{"note_id": "D0092", "entity": "Keshcrest Bikes", "domain": "company_policy", "text": "Keshcrest Bikes keeps items in its lost and found for 14 days."}
+{"note_id": "D0093", "entity": "Obadiah Drosstrom", "domain": "user_preference", "text": "Obadiah Drosstrom prefers temperatures in Celsius in weather forecasts and apps."}
+{"note_id": "D0094", "entity": "Ilse Brinstrom", "domain": "user_preference", "text": "Ilse Brinstrom wants grocery deliveries on Tuesday evenings."}
+{"note_id": "D0095", "entity": "Oona Ulveck", "domain": "user_preference", "text": "Oona Ulveck prefers temperatures in Celsius in weather forecasts and apps."}
+{"note_id": "D0096", "entity": "Tovstead Apartments", "domain": "company_policy", "text": "Tovstead Apartments reimburses employees up to $2000 per year for job training."}
+{"note_id": "D0097", "entity": "Delphine Fenimo", "domain": "user_preference", "text": "Delphine Fenimo wants appointment reminders sent 2 hours beforehand."}
+{"note_id": "D0098", "entity": "Brinade L127", "domain": "product_spec", "text": "The Brinade L127 camera weighs 500 grams with battery."}
+{"note_id": "D0099", "entity": "Ignatius Mardoley", "domain": "user_preference", "text": "Ignatius Mardoley prefers news briefings shorter than 4 minutes."}
+{"note_id": "D0100", "entity": "Teodor Drosseck", "domain": "user_preference", "text": "Teodor Drosseck mostly reads travel memoirs before going to sleep."}
+{"note_id": "D0101", "entity": "Brinith Credit Union", "domain": "company_policy", "text": "Brinith Credit Union mails paper statements only on request."}
+{"note_id": "D0102", "entity": "Keshcrest Bikes", "domain": "company_policy", "text": "Keshcrest Bikes rents city bikes for $13 per day."}
+{"note_id": "D0103", "entity": "Ulvquay Grocers", "domain": "company_policy", "text": "Ulvquay Grocers charges 15 cents for each paper bag."}
+{"note_id": "D0104", "entity": "Vexumo E3", "domain": "product_spec", "text": "The Vexumo E3 router covers up to 275 square meters."}
+{"note_id": "D0105", "entity": "Ulvumo CG22", "domain": "product_spec", "text": "The Ulvumo CG22 speaker plays for up to 10 hours per charge."}
+{"note_id": "D0106", "entity": "Alaric Yarrley", "domain": "user_preference", "text": "Alaric Yarrley's favorite color is mustard yellow for clothes and gifts."}
+{"note_id": "D0107", "entity": "Brintra WX-5", "domain": "product_spec", "text": "The Brintra WX-5 speaker plays for up to 10 hours per charge."}
+{"note_id": "D0108", "entity": "Ulvquay Grocers", "domain": "company_policy", "text": "Ulvquay Grocers accepts card and mobile payments only, not cash."}
+{"note_id": "D0109", "entity": "Quorumo X97", "domain": "product_spec", "text": "The Quorumo X97 headphones last up to 55 hours on one charge."}
+{"note_id": "D0110", "entity": "Drossumo V-7", "domain": "product_spec", "text": "The Drossumo V-7 monitor stand tilts up to 20 degrees."}
+{"note_id": "D0111", "entity": "Keshwick Salon", "domain": "company_policy", "text": "Keshwick Salon charges a $10 fee for late cancellations."}
+{"note_id": "D0112", "entity": "Drosswick Cinemas", "domain": "company_policy", "text": "Drosswick Cinemas' tickets cost $9 on Wednesday nights."}
+{"note_id": "D0113", "entity": "Marisa Tovovic", "domain": "user_preference", "text": "Marisa Tovovic prefers city destinations for summer vacations."}
+{"note_id": "D0114", "entity": "Thandiwe Quoritch", "domain": "user_preference", "text": "Thandiwe Quoritch usually goes to bed around midnight on weeknights."}
+{"note_id": "D0115", "entity": "Brinith Credit Union", "domain": "company_policy", "text": "Brinith Credit Union offers a 15% discount to students with a valid ID."}
+{"note_id": "D0116", "entity": "Brigitte Pimholm", "domain": "user_preference", "text": "Brigitte Pimholm prefers paperback books over e-readers for reading novels."}
+{"note_id": "D0117", "entity": "Tovquay Bikes", "domain": "company_policy", "text": "Tovquay Bikes stores customer bikes over winter for $110."}
+{"note_id": "D0118", "entity": "Idris Tovenko", "domain": "user_preference", "text": "Idris Tovenko prefers dark mode in every app and website."}
+{"note_id": "D0119", "entity": "Tovquay Bikes", "domain": "company_policy", "text": "Tovquay Bikes accepts card and mobile payments only, not cash."}
+{"note_id": "D0120", "entity": "Keshmoor Apartments", "domain": "company_policy", "text": "Keshmoor Apartments handles urgent maintenance requests within 24 hours."}
+{"note_id": "D0121", "entity": "Mireille Quorley", "domain": "user_preference", "text": "Mireille Quorley keeps the home thermostat at 20 degrees Celsius in winter."}
+{"note_id": "D0122", "entity": "Idris Tovenko", "domain": "user_preference", "text": "Idris Tovenko prefers a 24-hour clock format on all devices."}
+{"note_id": "D0123", "entity": "Mardoix P-160", "domain": "product_spec", "text": "The Mardoix P-160 air purifier runs at 25 decibels in sleep mode."}
+{"note_id": "D0124", "entity": "Brinora VA171", "domain": "product_spec", "text": "The Brinora VA171 smartwatch tracks 60 workout types."}
+{"note_id": "D0125", "entity": "Henrike Ulvari", "domain": "user_preference", "text": "Henrike Ulvari runs 10 kilometers every Sunday morning."}
+{"note_id": "D0126", "entity": "Keshmoor Apartments", "domain": "company_policy", "text": "Keshmoor Apartments charges a $50 monthly fee for pets."}
+{"note_id": "D0127", "entity": "Ingrid Mardoasz", "domain": "user_preference", "text": "Ingrid Mardoasz usually tips 15 percent at restaurants."}
+{"note_id": "D0128", "entity": "Quoria E-9", "domain": "product_spec", "text": "The Quoria E-9 space heater draws 1000 watts on high."}
+{"note_id": "D0129", "entity": "Tovex HK-49", "domain": "product_spec", "text": "The Tovex HK-49 toaster is rated at 1400 watts."}
+{"note_id": "D0130", "entity": "Anselm Vexenko", "domain": "user_preference", "text": "Anselm Vexenko likes to buy groceries at the farmers market on Saturday mornings."}
+{"note_id": "D0131", "entity": "Tovlune Veterinary", "domain": "company_policy", "text": "Tovlune Veterinary charges $50 for a standard wellness exam."}
+{"note_id": "D0132", "entity": "Tomiko Keshholm", "domain": "user_preference", "text": "Tomiko Keshholm likes restaurant tables by the window."}
+{"note_id": "D0133", "entity": "Keshex LK383", "domain": "product_spec", "text": "The Keshex LK383 scooter supports riders up to 110 kilograms."}
+{"note_id": "D0134", "entity": "Mardomere Credit Union", "domain": "company_policy", "text": "Mardomere Credit Union requires a $10 minimum deposit to open a savings account."}
+{"note_id": "D0135", "entity": "Fenero AT3", "domain": "product_spec", "text": "The Fenero AT3 rice cooker offers 13 cooking programs."}
+{"note_id": "D0136", "entity": "Toveon DS-9", "domain": "product_spec", "text": "The Toveon DS-9 robot vacuum has a 450 milliliter dust bin."}
+{"note_id": "D0137", "entity": "Ulvstead Car Rental", "domain": "company_policy", "text": "Ulvstead Car Rental requires renters to be at least 21 years old."}
+{"note_id": "D0138", "entity": "Leander Pimardi", "domain": "user_preference", "text": "Leander Pimardi wears EU shoe size 38 in most sneaker brands."}
+{"note_id": "D0139", "entity": "Lavinia Pimimo", "domain": "user_preference", "text": "Lavinia Pimimo keeps a 20-minute buffer between back-to-back meetings."}
+{"note_id": "D0140", "entity": "Zelex A-645", "domain": "product_spec", "text": "The Zelex A-645 laptop battery lasts up to 14 hours."}
+{"note_id": "D0141", "entity": "Ottoline Zelollo", "domain": "user_preference", "text": "Ottoline Zelollo aims to drink 9 glasses of water a day."}
+{"note_id": "D0142", "entity": "Brigitte Pimholm", "domain": "user_preference", "text": "Brigitte Pimholm prefers temperatures in Fahrenheit in weather forecasts and apps."}
+{"note_id": "D0143", "entity": "Quorix P-66", "domain": "product_spec", "text": "The Quorix P-66 e-bike has a top assisted speed of 25 kilometers per hour."}
+{"note_id": "D0144", "entity": "Brinmere Library", "domain": "company_policy", "text": "Brinmere Library requires 48 hours of notice to cancel a booking without a fee."}
+{"note_id": "D0145", "entity": "Pimon S-9", "domain": "product_spec", "text": "The Pimon S-9 backpack weighs 1300 grams when empty."}
+{"note_id": "D0146", "entity": "Brinara Coworking", "domain": "company_policy", "text": "Brinara Coworking pays its employees every two weeks."}
+{"note_id": "D0147", "entity": "Ulvtra D55", "domain": "product_spec", "text": "The Ulvtra D55 smartwatch has a 1.4-inch screen."}
+{"note_id": "D0148", "entity": "Keshent TK92", "domain": "product_spec", "text": "The Keshent TK92 laptop battery lasts up to 12 hours."}
+{"note_id": "D0149", "entity": "Quorero A8", "domain": "product_spec", "text": "The Quorero A8 backpack carries a lifetime repair guarantee."}
+{"note_id": "D0150", "entity": "Drossano L51", "domain": "product_spec", "text": "The Drossano L51 kettle holds 1.5 liters of water."}
+{"note_id": "D0151", "entity": "Zelgrove Museum", "domain": "company_policy", "text": "Zelgrove Museum closes at 4 pm on Saturdays."}
+{"note_id": "D0152", "entity": "Quorida E6", "domain": "product_spec", "text": "The Quorida E6 air purifier runs at 29 decibels in sleep mode."}
+{"note_id": "D0153", "entity": "Brinmarsh Pharmacy", "domain": "company_policy", "text": "Brinmarsh Pharmacy answers support emails within 2 business days."}
+{"note_id": "D0154", "entity": "Keshent TK92", "domain": "product_spec", "text": "The Keshent TK92 laptop weighs 1.4 kilograms without the charger."}
+{"note_id": "D0155", "entity": "Bastien Brinovic", "domain": "user_preference", "text": "Bastien Brinovic usually goes to bed around 10 pm on weeknights."}
+{"note_id": "D0156", "entity": "Yarrova Veterinary", "domain": "company_policy", "text": "Yarrova Veterinary keeps items in its lost and found for 56 days."}
+{"note_id": "D0157", "entity": "Zellune Bikes", "domain": "company_policy", "text": "Zellune Bikes offers free tune-ups for 18 months after a bike purchase."}
+{"note_id": "D0158", "entity": "Brineon H-70", "domain": "product_spec", "text": "The Brineon H-70 cordless drill weighs 1.4 kilograms."}
+{"note_id": "D0159", "entity": "Quorbrae Fitness", "domain": "company_policy", "text": "Quorbrae Fitness requires all visitors to sign in at the front desk."}
+{"note_id": "D0160", "entity": "Lucien Mardostrom", "domain": "user_preference", "text": "Lucien Mardostrom runs 11 kilometers every Sunday morning."}
+{"note_id": "D0161", "entity": "Yarrux PX6", "domain": "product_spec", "text": "The Yarrux PX6 tent pitches in under 12 minutes."}
+{"note_id": "D0162", "entity": "Zelux V2", "domain": "product_spec", "text": "The Zelux V2 coffee maker can be programmed 24 hours ahead."}
+{"note_id": "D0163", "entity": "Xiomara Toveck", "domain": "user_preference", "text": "Xiomara Toveck prefers walking to work when it is not raining."}
+{"note_id": "D0164", "entity": "Tovstead Apartments", "domain": "company_policy", "text": "Tovstead Apartments handles urgent maintenance requests within 4 hours."}
+{"note_id": "D0165", "entity": "Brinara Coworking", "domain": "company_policy", "text": "Brinara Coworking gives members 20 hours of meeting room time per month."}
+{"note_id": "D0166", "entity": "Rosalind Drossard", "domain": "user_preference", "text": "Rosalind Drossard usually takes morning coffee with almond milk."}
+{"note_id": "D0167", "entity": "Rosalind Drossard", "domain": "user_preference", "text": "Rosalind Drossard has a lifelong allergy to penicillin."}
+{"note_id": "D0168", "entity": "Bastien Brinovic", "domain": "user_preference", "text": "Bastien Brinovic prefers temperatures in Celsius in weather forecasts and apps."}
+{"note_id": "D0169", "entity": "Kofi Yarreck", "domain": "user_preference", "text": "Kofi Yarreck likes work meetings scheduled after 11 am."}
+{"note_id": "D0170", "entity": "Callum Keshovic", "domain": "user_preference", "text": "Callum Keshovic usually goes to bed around midnight on weeknights."}
+{"note_id": "D0171", "entity": "Fenida DA540", "domain": "product_spec", "text": "The Fenida DA540 cordless drill weighs 1.9 kilograms."}
+{"note_id": "D0172", "entity": "Mardostead Garden Center", "domain": "company_policy", "text": "Mardostead Garden Center delivers bulk mulch for $55 per load."}
+{"note_id": "D0173", "entity": "Pimmoor Car Rental", "domain": "company_policy", "text": "Pimmoor Car Rental charges $17 per day for a child seat."}
+{"note_id": "D0174", "entity": "Thandiwe Quoritch", "domain": "user_preference", "text": "Thandiwe Quoritch has a lifelong allergy to strawberries."}
+{"note_id": "D0175", "entity": "Mardomoor Coworking", "domain": "company_policy", "text": "Mardomoor Coworking's hot desks cost $350 per month."}
+{"note_id": "D0176", "entity": "Quorthorne Laundry", "domain": "company_policy", "text": "Quorthorne Laundry offers free pickup for orders over 8 kilograms."}
+{"note_id": "D0177", "entity": "Fenbrae Car Rental", "domain": "company_policy", "text": "Fenbrae Car Rental charges $15 per day for a child seat."}
+{"note_id": "D0178", "entity": "Ayumi Ulvero", "domain": "user_preference", "text": "Ayumi Ulvero likes restaurant tables on the patio."}
+{"note_id": "D0179", "entity": "Vexgrove Hotels", "domain": "company_policy", "text": "Vexgrove Hotels opens at 9:30 am on weekdays."}
+{"note_id": "D0180", "entity": "Barnaby Tovasz", "domain": "user_preference", "text": "Barnaby Tovasz wants grocery deliveries on Tuesday evenings."}
+{"note_id": "D0181", "entity": "Pimmoor Car Rental", "domain": "company_policy", "text": "Pimmoor Car Rental requires renters to be at least 23 years old."}
+{"note_id": "D0182", "entity": "Drossano L51", "domain": "product_spec", "text": "The Drossano L51 kettle is rated at 1600 watts."}
+{"note_id": "D0183", "entity": "Vexbrae Dental", "domain": "company_policy", "text": "Vexbrae Dental sends cleaning reminders every 9 months."}
+{"note_id": "D0184", "entity": "Keshquay Veterinary", "domain": "company_policy", "text": "Keshquay Veterinary sends vaccine reminders one month before they are due."}
+{"note_id": "D0185", "entity": "Ulvtra D55", "domain": "product_spec", "text": "The Ulvtra D55 smartwatch tracks 20 workout types."}
+{"note_id": "D0186", "entity": "Fenbrae Car Rental", "domain": "company_policy", "text": "Fenbrae Car Rental offers a 120-minute grace period on late returns."}
+{"note_id": "D0187", "entity": "Linnea Zelovic", "domain": "user_preference", "text": "Linnea Zelovic uses a standing desk for about 5 hours each workday."}
+{"note_id": "D0188", "entity": "Ulvmoor Couriers", "domain": "company_policy", "text": "Ulvmoor Couriers limits standard parcels to 20 kilograms."}
+{"note_id": "D0189", "entity": "Lucien Mardostrom", "domain": "user_preference", "text": "Lucien Mardostrom aims to drink 8 glasses of water a day."}
+{"note_id": "D0190", "entity": "Elio Vexsworth", "domain": "user_preference", "text": "Elio Vexsworth usually takes morning coffee with oat milk and no sugar."}
+{"note_id": "D0191", "entity": "Mikkel Ulvard", "domain": "user_preference", "text": "Mikkel Ulvard uses a standing desk for about 3 hours each workday."}
+{"note_id": "D0192", "entity": "Evander Brinari", "domain": "user_preference", "text": "Evander Brinari prefers news briefings shorter than 9 minutes."}
+{"note_id": "D0193", "entity": "Ottoline Zelollo", "domain": "user_preference", "text": "Ottoline Zelollo prefers news briefings shorter than 3 minutes."}
+{"note_id": "D0194", "entity": "Mardoix P-160", "domain": "product_spec", "text": "The Mardoix P-160 air purifier filter lasts about 6 months."}
+{"note_id": "D0195", "entity": "Vexgrove Hotels", "domain": "company_policy", "text": "Checkout at Vexgrove Hotels is at 11 am."}
+{"note_id": "D0196", "entity": "Farida Vexari", "domain": "user_preference", "text": "Farida Vexari prefers temperatures in Fahrenheit in weather forecasts and apps."}
+{"note_id": "D0197", "entity": "Keshux BZ5", "domain": "product_spec", "text": "The Keshux BZ5 coffee maker can be programmed 24 hours ahead."}
+{"note_id": "D0198", "entity": "Drossark Insurance", "domain": "company_policy", "text": "Drossark Insurance requires 36 hours of notice to cancel a booking without a fee."}
+{"note_id": "D0199", "entity": "Yarrthorne Cinemas", "domain": "company_policy", "text": "Yarrthorne Cinemas lets members reserve seats up to 7 days ahead."}
+{"note_id": "D0200", "entity": "Vexbrae Dental", "domain": "company_policy", "text": "Vexbrae Dental holds an all-staff meeting every Friday at 3 pm."}
+{"note_id": "D0201", "entity": "Vexida ZN177", "domain": "product_spec", "text": "The Vexida ZN177 toaster has 3 extra-wide slots."}
+{"note_id": "D0202", "entity": "Zelova Software", "domain": "company_policy", "text": "Zelova Software offers a 15-day free trial on all plans."}
+{"note_id": "D0203", "entity": "Signe Yarrero", "domain": "user_preference", "text": "Signe Yarrero wants shared calendar invites to default to 60 minutes."}
+{"note_id": "D0204", "entity": "Zelano W897", "domain": "product_spec", "text": "The Zelano W897 kettle keeps water warm for up to 30 minutes."}
+{"note_id": "D0205", "entity": "Vexux P720", "domain": "product_spec", "text": "The Vexux P720 tent pitches in under 6 minutes."}
+{"note_id": "D0206", "entity": "Fenell Fitness", "domain": "company_policy", "text": "Fenell Fitness charges $40 per month for a basic membership."}
+{"note_id": "D0207", "entity": "Tovbrae Museum", "domain": "company_policy", "text": "Tovbrae Museum offers free admission on the first Friday of each month."}
+{"note_id": "D0208", "entity": "Yarrova Veterinary", "domain": "company_policy", "text": "Yarrova Veterinary charges $90 for a standard wellness exam."}
+{"note_id": "D0209", "entity": "Brinmarsh Pharmacy", "domain": "company_policy", "text": "Brinmarsh Pharmacy's prescription counter closes at 8 pm on weekdays."}
+{"note_id": "D0210", "entity": "Vexgrove Hotels", "domain": "company_policy", "text": "Vexgrove Hotels allows pets under 10 kilograms for a small fee."}
+{"note_id": "D0211", "entity": "Brinlune Laundry", "domain": "company_policy", "text": "Brinlune Laundry returns dry cleaning within 72 hours."}
+{"note_id": "D0212", "entity": "Ulvika A79", "domain": "product_spec", "text": "The Ulvika A79 camera battery lasts about 350 shots."}
+{"note_id": "D0213", "entity": "Brinara Coworking", "domain": "company_policy", "text": "Brinara Coworking's building is open to members from 6 am to 11 pm."}
+{"note_id": "D0214", "entity": "Zelgrove Museum", "domain": "company_policy", "text": "Zelgrove Museum requires 24 hours of notice to cancel a booking without a fee."}
+{"note_id": "D0215", "entity": "Keshora C-170", "domain": "product_spec", "text": "The Keshora C-170 kettle holds 1 liters of water."}
+{"note_id": "D0216", "entity": "Seraphina Zelani", "domain": "user_preference", "text": "Seraphina Zelani usually goes to bed around 10 pm on weeknights."}
+{"note_id": "D0217", "entity": "Barnaby Tovasz", "domain": "user_preference", "text": "Barnaby Tovasz prefers a 24-hour clock format on all devices."}
+{"note_id": "D0218", "entity": "Fenhollow Florist", "domain": "company_policy", "text": "Fenhollow Florist charges $16 for local delivery within town."}
+{"note_id": "D0219", "entity": "Yarrhaven Salon", "domain": "company_policy", "text": "Yarrhaven Salon holds an all-staff meeting every Monday at 9 am."}
+{"note_id": "D0220", "entity": "Vesna Fenholm", "domain": "user_preference", "text": "Vesna Fenholm wants shared calendar invites to default to 45 minutes."}
+{"note_id": "D0221", "entity": "Barnaby Tovasz", "domain": "user_preference", "text": "Barnaby Tovasz follows a vegetarian diet at home and when eating out."}
+{"note_id": "D0222", "entity": "Perpetua Keshani", "domain": "user_preference", "text": "Perpetua Keshani wants grocery deliveries on Sunday evenings."}
+{"note_id": "D0223", "entity": "Quorida E6", "domain": "product_spec", "text": "The Quorida E6 air purifier filter lasts about 12 months."}
+{"note_id": "D0224", "entity": "Noor Zelenby", "domain": "user_preference", "text": "Noor Zelenby prefers to fly out on Friday mornings for weekend trips."}
+{"note_id": "D0225", "entity": "Vexia L2", "domain": "product_spec", "text": "The Vexia L2 robot vacuum is 7 centimeters tall."}
+{"note_id": "D0226", "entity": "Brintra WX-5", "domain": "product_spec", "text": "The Brintra WX-5 speaker can pair with 4 phones at once."}
+{"note_id": "D0227", "entity": "Vexux P720", "domain": "product_spec", "text": "The Vexux P720 tent packs down to 3.2 kilograms."}
+{"note_id": "D0228", "entity": "Quorgrove Library", "domain": "company_policy", "text": "Quorgrove Library lets each patron renew a book up to 4 times."}
+{"note_id": "D0229", "entity": "Pimark Grocers", "domain": "company_policy", "text": "Pimark Grocers requires 48 hours of notice to cancel a booking without a fee."}
+{"note_id": "D0230", "entity": "Mikkel Ulvard", "domain": "user_preference", "text": "Mikkel Ulvard wants shared calendar invites to default to 30 minutes."}
+{"note_id": "D0231", "entity": "Tobiah Fensworth", "domain": "user_preference", "text": "Tobiah Fensworth prefers to fly out on Saturday mornings for weekend trips."}
+{"note_id": "D0232", "entity": "Desmond Mardoeck", "domain": "user_preference", "text": "Desmond Mardoeck follows a dairy-free diet at home and when eating out."}
+{"note_id": "D0233", "entity": "Ulvyn M3", "domain": "product_spec", "text": "The Ulvyn M3 cordless drill runs on an 20 volt battery."}
+{"note_id": "D0234", "entity": "Pimon S-9", "domain": "product_spec", "text": "The Pimon S-9 backpack has a padded sleeve for laptops up to 16 inches."}
+{"note_id": "D0235", "entity": "Soren Yarrard", "domain": "user_preference", "text": "Soren Yarrard keeps the home thermostat at 22 degrees Celsius in winter."}
+{"note_id": "D0236", "entity": "Tovstead Apartments", "domain": "company_policy", "text": "Tovstead Apartments quiet hours run from 11 pm to 8 am."}
+{"note_id": "D0237", "entity": "Ignatius Mardoley", "domain": "user_preference", "text": "Ignatius Mardoley prefers window seats on long flights."}
+{"note_id": "D0238", "entity": "Dorothea Quorollo", "domain": "user_preference", "text": "Dorothea Quorollo prefers news briefings shorter than 5 minutes."}
+{"note_id": "D0239", "entity": "Mardovale Pharmacy", "domain": "company_policy", "text": "Mardovale Pharmacy fills most prescriptions within 35 minutes."}
+{"note_id": "D0240", "entity": "Nikolai Drossasz", "domain": "user_preference", "text": "Nikolai Drossasz likes work meetings scheduled after 10:30 am."}
+{"note_id": "D0241", "entity": "Leilani Zelholm", "domain": "user_preference", "text": "Leilani Zelholm prefers temperatures in Celsius in weather forecasts and apps."}
+{"note_id": "D0242", "entity": "Zelux V2", "domain": "product_spec", "text": "The Zelux V2 coffee maker keeps the carafe hot for 30 minutes."}
+{"note_id": "D0243", "entity": "Yarrhaven Salon", "domain": "company_policy", "text": "Yarrhaven Salon charges a $20 fee for late cancellations."}
+{"note_id": "D0244", "entity": "Gideon Brinard", "domain": "user_preference", "text": "Gideon Brinard mostly reads historical fiction before going to sleep."}
+{"note_id": "D0245", "entity": "Ulvwick Coworking", "domain": "company_policy", "text": "Ulvwick Coworking accepts card and mobile payments only, not cash."}
+{"note_id": "D0246", "entity": "Evander Brinari", "domain": "user_preference", "text": "Evander Brinari prefers lake destinations for summer vacations."}
+{"note_id": "D0247", "entity": "Keshika T-4", "domain": "product_spec", "text": "The Keshika T-4 monitor refreshes at 144 hertz."}
+{"note_id": "D0248", "entity": "Drossora D262", "domain": "product_spec", "text": "The Drossora D262 laptop weighs 1.3 kilograms without the charger."}
+{"note_id": "D0249", "entity": "Mardogrove Grocers", "domain": "company_policy", "text": "Mardogrove Grocers delivers groceries within a 7-kilometer radius."}
+{"note_id": "D0250", "entity": "Bastien Brinovic", "domain": "user_preference", "text": "Bastien Brinovic uses metric units when following recipes."}
+{"note_id": "D0251", "entity": "Rhodri Mardoani", "domain": "user_preference", "text": "Rhodri Mardoani likes spicy food at a hot level."}
+{"note_id": "D0252", "entity": "Henrietta Ulvley", "domain": "user_preference", "text": "Henrietta Ulvley likes restaurant tables in a quiet corner."}
+{"note_id": "D0253", "entity": "Tovquay Bikes", "domain": "company_policy", "text": "Tovquay Bikes offers free tune-ups for 18 months after a bike purchase."}
+{"note_id": "D0254", "entity": "Ulvora P-4", "domain": "product_spec", "text": "The Ulvora P-4 rice cooker cooks up to 3 cups of uncooked rice."}
+{"note_id": "D0255", "entity": "Farida Vexari", "domain": "user_preference", "text": "Farida Vexari prefers paperback books over e-readers for reading novels."}
+{"note_id": "D0256", "entity": "Seraphina Zelani", "domain": "user_preference", "text": "Seraphina Zelani likes to buy groceries at the farmers market on Saturday mornings."}
+{"note_id": "D0257", "entity": "Obadiah Drosstrom", "domain": "user_preference", "text": "Obadiah Drosstrom uses metric units when following recipes."}
+{"note_id": "D0258", "entity": "Mardoix P-160", "domain": "product_spec", "text": "The Mardoix P-160 air purifier covers rooms up to 35 square meters."}
+{"note_id": "D0259", "entity": "Mardoux P-70", "domain": "product_spec", "text": "The Mardoux P-70 e-bike weighs 18 kilograms with the battery."}
+{"note_id": "D0260", "entity": "Yarrthorne Cinemas", "domain": "company_policy", "text": "Yarrthorne Cinemas offers free popcorn refills on large tubs."}
+{"note_id": "D0261", "entity": "Yarrix W72", "domain": "product_spec", "text": "The Yarrix W72 blender has a 600 watt motor."}
+{"note_id": "D0262", "entity": "Fenmere Library", "domain": "company_policy", "text": "Fenmere Library hosts a children's story hour every Saturday at 10 am."}
+{"note_id": "D0263", "entity": "Quorgrove Library", "domain": "company_policy", "text": "Quorgrove Library opens at 7:30 am on weekdays."}
+{"note_id": "D0264", "entity": "Toveon DS-9", "domain": "product_spec", "text": "The Toveon DS-9 robot vacuum runs for up to 110 minutes per charge."}
+{"note_id": "D0265", "entity": "Ottavia Vexeck", "domain": "user_preference", "text": "Ottavia Vexeck's favorite color is forest green for clothes and gifts."}
+{"note_id": "D0266", "entity": "Tovova F-59", "domain": "product_spec", "text": "The Tovova F-59 tent pitches in under 12 minutes."}
+{"note_id": "D0267", "entity": "Obadiah Drosstrom", "domain": "user_preference", "text": "Obadiah Drosstrom prefers walking to work when it is not raining."}
+{"note_id": "D0268", "entity": "Mardoent V231", "domain": "product_spec", "text": "The Mardoent V231 space heater has 3 heat settings."}
+{"note_id": "D0269", "entity": "Kofi Yarreck", "domain": "user_preference", "text": "Kofi Yarreck likes spicy food at a hot level."}
+{"note_id": "D0270", "entity": "Evander Brinari", "domain": "user_preference", "text": "Evander Brinari wants appointment reminders sent 15 minutes beforehand."}
+{"note_id": "D0271", "entity": "Leocadia Pimari", "domain": "user_preference", "text": "Leocadia Pimari wants shared calendar invites to default to 45 minutes."}
+{"note_id": "D0272", "entity": "Drossora D262", "domain": "product_spec", "text": "The Drossora D262 laptop has a 15-inch display."}
+{"note_id": "D0273", "entity": "Yarron X-205", "domain": "product_spec", "text": "The Yarron X-205 router receives security updates for 4 years."}
+{"note_id": "D0274", "entity": "Ulvtra D55", "domain": "product_spec", "text": "The Ulvtra D55 smartwatch battery lasts 9 days."}
+{"note_id": "D0275", "entity": "Rosalind Drossard", "domain": "user_preference", "text": "Rosalind Drossard wants a weekly summary every Sunday at 4 pm."}
+{"note_id": "D0276", "entity": "Zelmarsh Hotels", "domain": "company_policy", "text": "Zelmarsh Hotels gives full-time employees 27 days of paid vacation per year."}
+{"note_id": "D0277", "entity": "Ottavia Vexeck", "domain": "user_preference", "text": "Ottavia Vexeck avoids drinking caffeine after 2 pm on any day."}
+{"note_id": "D0278", "entity": "Mardoion S2", "domain": "product_spec", "text": "The Mardoion S2 backpack carries a lifetime repair guarantee."}
+{"note_id": "D0279", "entity": "Pimwick Fitness", "domain": "company_policy", "text": "Pimwick Fitness keeps its main gym floor open until midnight."}
+{"note_id": "D0280", "entity": "Drossark Insurance", "domain": "company_policy", "text": "Drossark Insurance's claims line is staffed 24 hours a day."}
+{"note_id": "D0281", "entity": "Tovumo V-2", "domain": "product_spec", "text": "The Tovumo V-2 blender comes with a 8-year motor warranty."}
+{"note_id": "D0282", "entity": "Drossark Insurance", "domain": "company_policy", "text": "Drossark Insurance processes most claims within 6 business days."}
+{"note_id": "D0283", "entity": "Yarrhaven Salon", "domain": "company_policy", "text": "Yarrhaven Salon charges $40 for a basic haircut."}
+{"note_id": "D0284", "entity": "Signe Yarrero", "domain": "user_preference", "text": "Signe Yarrero prefers trains over flights for trips under 3 hours."}
+{"note_id": "D0285", "entity": "Clementine Yarrberg", "domain": "user_preference", "text": "Clementine Yarrberg aims to drink 9 glasses of water a day."}
+{"note_id": "D0286", "entity": "Tomiko Keshholm", "domain": "user_preference", "text": "Tomiko Keshholm budgets $375 per month for dining out."}
+{"note_id": "D0287", "entity": "Yarrmoor Insurance", "domain": "company_policy", "text": "Yarrmoor Insurance charges no fee for paying premiums monthly."}
+{"note_id": "D0288", "entity": "Linnea Zelovic", "domain": "user_preference", "text": "Linnea Zelovic prefers news briefings shorter than 4 minutes."}
+{"note_id": "D0289", "entity": "Mardomoor Coworking", "domain": "company_policy", "text": "Mardomoor Coworking's building is open to members 24 hours a day."}
+{"note_id": "D0290", "entity": "Xiomara Toveck", "domain": "user_preference", "text": "Xiomara Toveck prefers news briefings shorter than 8 minutes."}
+{"note_id": "D0291", "entity": "Vesna Fenholm", "domain": "user_preference", "text": "Vesna Fenholm follows a gluten-free diet at home and when eating out."}
+{"note_id": "D0292", "entity": "Brinmere Library", "domain": "company_policy", "text": "Brinmere Library lets patrons borrow up to 30 items at once."}
+{"note_id": "D0293", "entity": "Tovmoor Hotels", "domain": "company_policy", "text": "Tovmoor Hotels charges $20 per night for parking."}
+{"note_id": "D0294", "entity": "Fenell Fitness", "domain": "company_policy", "text": "Fenell Fitness keeps its main gym floor open until 11 pm."}
+{"note_id": "D0295", "entity": "Quorero A8", "domain": "product_spec", "text": "The Quorero A8 backpack holds 20 liters of gear."}
+{"note_id": "D0296", "entity": "Pimis AP7", "domain": "product_spec", "text": "The Pimis AP7 headphones weigh 270 grams with ear cushions."}
+{"note_id": "D0297", "entity": "Soren Yarrard", "domain": "user_preference", "text": "Soren Yarrard uses metric units when following recipes."}
+{"note_id": "D0298", "entity": "Tovova F-59", "domain": "product_spec", "text": "The Tovova F-59 tent packs down to 2.1 kilograms."}
+{"note_id": "D0299", "entity": "Keshent TK92", "domain": "product_spec", "text": "The Keshent TK92 laptop has a 13-inch display."}
+{"note_id": "D0300", "entity": "Idris Tovenko", "domain": "user_preference", "text": "Idris Tovenko prefers news briefings shorter than 3 minutes."}
+{"note_id": "D0301", "entity": "Noor Zelenby", "domain": "user_preference", "text": "Noor Zelenby prefers news briefings shorter than 3 minutes."}
+{"note_id": "D0302", "entity": "Ulvora P-4", "domain": "product_spec", "text": "The Ulvora P-4 rice cooker keeps food warm for up to 24 hours."}
+{"note_id": "D0303", "entity": "Vexumo E3", "domain": "product_spec", "text": "The Vexumo E3 router has 3 gigabit ethernet ports."}
+{"note_id": "D0304", "entity": "Beatrix Keshuda", "domain": "user_preference", "text": "Beatrix Keshuda has a rabbit named Moss at home."}
+{"note_id": "D0305", "entity": "Ulvika A79", "domain": "product_spec", "text": "The Ulvika A79 camera records 4K video at 30 frames per second."}
+{"note_id": "D0306", "entity": "Thandiwe Quoritch", "domain": "user_preference", "text": "Thandiwe Quoritch uses a standing desk for about 4 hours each workday."}
+{"note_id": "D0307", "entity": "Zelumo MD-144", "domain": "product_spec", "text": "The Zelumo MD-144 monitor has 4 USB-C ports."}
+{"note_id": "D0308", "entity": "Quorhollow Credit Union", "domain": "company_policy", "text": "Quorhollow Credit Union waives fees on the first 5 out-of-network ATM withdrawals each month."}
+{"note_id": "D0309", "entity": "Brintra WX-5", "domain": "product_spec", "text": "The Brintra WX-5 speaker weighs 1000 grams including the strap."}
+{"note_id": "D0310", "entity": "Drossbrae Bakery", "domain": "company_policy", "text": "Drossbrae Bakery takes custom cake orders with 5 days of notice."}
+{"note_id": "D0311", "entity": "Leander Pimardi", "domain": "user_preference", "text": "Leander Pimardi avoids drinking caffeine after 1 pm on any day."}
+{"note_id": "D0312", "entity": "Vexova W-4", "domain": "product_spec", "text": "The Vexova W-4 blender has a 900 watt motor."}
+{"note_id": "D0313", "entity": "Keshex LK383", "domain": "product_spec", "text": "The Keshex LK383 scooter has a range of 35 kilometers."}
+{"note_id": "D0314", "entity": "Fenora N3", "domain": "product_spec", "text": "The Fenora N3 smartwatch battery lasts 13 days."}
+{"note_id": "D0315", "entity": "Quorix P-66", "domain": "product_spec", "text": "The Quorix P-66 e-bike weighs 18 kilograms with the battery."}
+{"note_id": "D0316", "entity": "Keshcrest Bikes", "domain": "company_policy", "text": "Keshcrest Bikes offers free tune-ups for 18 months after a bike purchase."}
+{"note_id": "D0317", "entity": "Quorumo X97", "domain": "product_spec", "text": "The Quorumo X97 headphones fully charge in 60 minutes."}
+{"note_id": "D0318", "entity": "Mardovale Pharmacy", "domain": "company_policy", "text": "Mardovale Pharmacy offers free customer parking for up to 2 hours."}
+{"note_id": "D0319", "entity": "Yarrmarsh Bakery", "domain": "company_policy", "text": "Yarrmarsh Bakery sells its sourdough loaf for $7."}
+{"note_id": "D0320", "entity": "Soren Yarrard", "domain": "user_preference", "text": "Soren Yarrard prefers peppermint tea as an afternoon drink."}
+{"note_id": "D0321", "entity": "Brinade L127", "domain": "product_spec", "text": "The Brinade L127 camera has a 44 megapixel sensor."}
+{"note_id": "D0322", "entity": "Tovex HK-49", "domain": "product_spec", "text": "The Tovex HK-49 toaster has a bagel setting that toasts one side only."}
+{"note_id": "D0323", "entity": "Drosswick Cinemas", "domain": "company_policy", "text": "Drosswick Cinemas reimburses employees up to $600 per year for job training."}
+{"note_id": "D0324", "entity": "Brinion N68", "domain": "product_spec", "text": "The Brinion N68 rice cooker keeps food warm for up to 24 hours."}
+{"note_id": "D0325", "entity": "Mardogrove Grocers", "domain": "company_policy", "text": "Mardogrove Grocers offers seniors a 5% discount on Wednesdays."}
+{"note_id": "D0326", "entity": "Lavinia Pimimo", "domain": "user_preference", "text": "Lavinia Pimimo prefers dark mode in every app and website."}
+{"note_id": "D0327", "entity": "Keshux BZ5", "domain": "product_spec", "text": "The Keshux BZ5 coffee maker has a 1.5 liter water tank."}
+{"note_id": "D0328", "entity": "Drossex CM74", "domain": "product_spec", "text": "The Drossex CM74 coffee maker has a 1.5 liter water tank."}
+{"note_id": "D0329", "entity": "Gideon Brinard", "domain": "user_preference", "text": "Gideon Brinard prefers trains over flights for trips under 4 hours."}
+{"note_id": "D0330", "entity": "Brinlune Laundry", "domain": "company_policy", "text": "Brinlune Laundry's last wash load must start by 10 pm."}
+{"note_id": "D0331", "entity": "Zelent GC4", "domain": "product_spec", "text": "The Zelent GC4 scooter has a range of 60 kilometers."}
+{"note_id": "D0332", "entity": "Brintra WX-5", "domain": "product_spec", "text": "The Brintra WX-5 speaker is rated IP65 for dust and water."}
+{"note_id": "D0333", "entity": "Noor Zelenby", "domain": "user_preference", "text": "Noor Zelenby wears EU shoe size 39 in most sneaker brands."}
+{"note_id": "D0334", "entity": "Vexquay Bakery", "domain": "company_policy", "text": "Vexquay Bakery marks down day-old bread by 50% after 4 pm."}
+{"note_id": "D0335", "entity": "Tovex HK-49", "domain": "product_spec", "text": "The Tovex HK-49 toaster has 2 extra-wide slots."}
+{"note_id": "D0336", "entity": "Yarrora V2", "domain": "product_spec", "text": "The Yarrora V2 robot vacuum runs for up to 110 minutes per charge."}
+{"note_id": "D0337", "entity": "Ulvora P-4", "domain": "product_spec", "text": "The Ulvora P-4 rice cooker has a ceramic-coated inner pot."}
+{"note_id": "D0338", "entity": "Brineon H-70", "domain": "product_spec", "text": "The Brineon H-70 cordless drill delivers 45 newton meters of torque."}
+{"note_id": "D0339", "entity": "Zellune Bikes", "domain": "company_policy", "text": "Zellune Bikes rents city bikes for $27 per day."}
+{"note_id": "D0340", "entity": "Leocadia Pimari", "domain": "user_preference", "text": "Leocadia Pimari has a lifelong allergy to peanuts."}
+{"note_id": "D0341", "entity": "Farida Vexari", "domain": "user_preference", "text": "Farida Vexari likes work meetings scheduled after 1 pm."}
+{"note_id": "D0342", "entity": "Zelex A-645", "domain": "product_spec", "text": "The Zelex A-645 laptop has a 14-inch display."}
+{"note_id": "D0343", "entity": "Vexhollow Cinemas", "domain": "company_policy", "text": "Vexhollow Cinemas holds an all-staff meeting every Monday at 11 am."}
+{"note_id": "D0344", "entity": "Ulvumo CG22", "domain": "product_spec", "text": "The Ulvumo CG22 speaker can pair with 3 phones at once."}
+{"note_id": "D0345", "entity": "Brineon H-70", "domain": "product_spec", "text": "The Brineon H-70 cordless drill runs on an 18 volt battery."}
+{"note_id": "D0346", "entity": "Fenida DA540", "domain": "product_spec", "text": "The Fenida DA540 cordless drill has 18 clutch settings."}
+{"note_id": "D0347", "entity": "Nikolai Drossasz", "domain": "user_preference", "text": "Nikolai Drossasz wants shared calendar invites to default to 45 minutes."}
+{"note_id": "D0348", "entity": "Vexquay Bakery", "domain": "company_policy", "text": "Vexquay Bakery keeps items in its lost and found for 14 days."}
+{"note_id": "D0349", "entity": "Obadiah Drosstrom", "domain": "user_preference", "text": "Obadiah Drosstrom prefers still water with meals at restaurants."}
+{"note_id": "D0350", "entity": "Quorhollow Credit Union", "domain": "company_policy", "text": "Quorhollow Credit Union requires a $25 minimum deposit to open a savings account."}
+{"note_id": "D0351", "entity": "Mardovale Pharmacy", "domain": "company_policy", "text": "Mardovale Pharmacy answers support emails within 2 business days."}
+{"note_id": "D0352", "entity": "Ayumi Ulvero", "domain": "user_preference", "text": "Ayumi Ulvero prefers rooibos as an afternoon drink."}
+{"note_id": "D0353", "entity": "Pimon S-9", "domain": "product_spec", "text": "The Pimon S-9 backpack holds 40 liters of gear."}
+{"note_id": "D0354", "entity": "Mardoion S2", "domain": "product_spec", "text": "The Mardoion S2 backpack holds 20 liters of gear."}
+{"note_id": "D0355", "entity": "Fenero AT3", "domain": "product_spec", "text": "The Fenero AT3 rice cooker has a ceramic-coated inner pot."}
+{"note_id": "D0356", "entity": "Desmond Mardoeck", "domain": "user_preference", "text": "Desmond Mardoeck keeps the home thermostat at 21 degrees Celsius in winter."}
+{"note_id": "D0357", "entity": "Vexhollow Cinemas", "domain": "company_policy", "text": "Vexhollow Cinemas opens its doors 40 minutes before the first screening."}
+{"note_id": "D0358", "entity": "Nikolai Drossasz", "domain": "user_preference", "text": "Nikolai Drossasz has a lifelong allergy to strawberries."}
+{"note_id": "D0359", "entity": "Yarrux PX6", "domain": "product_spec", "text": "The Yarrux PX6 tent packs down to 3.2 kilograms."}
+{"note_id": "D0360", "entity": "Vexgrove Hotels", "domain": "company_policy", "text": "Vexgrove Hotels offers a 15% discount to students with a valid ID."}
+{"note_id": "D0361", "entity": "Beatrix Keshuda", "domain": "user_preference", "text": "Beatrix Keshuda listens to jazz while working from home."}
+{"note_id": "D0362", "entity": "Ezio Vexani", "domain": "user_preference", "text": "Ezio Vexani wants appointment reminders sent 30 minutes beforehand."}
+{"note_id": "D0363", "entity": "Leander Pimardi", "domain": "user_preference", "text": "Leander Pimardi's favorite color is burnt orange for clothes and gifts."}
+{"note_id": "D0364", "entity": "Quorlune Florist", "domain": "company_policy", "text": "Quorlune Florist delivers same day for orders placed before 11 am."}
+{"note_id": "D0365", "entity": "Quorix P-66", "domain": "product_spec", "text": "The Quorix P-66 e-bike has a range of up to 100 kilometers."}
+{"note_id": "D0366", "entity": "Tovlune Veterinary", "domain": "company_policy", "text": "Tovlune Veterinary sends vaccine reminders one month before they are due."}
+{"note_id": "D0367", "entity": "Brinith Credit Union", "domain": "company_policy", "text": "Brinith Credit Union waives fees on the first 5 out-of-network ATM withdrawals each month."}
+{"note_id": "D0368", "entity": "Drosswick Cinemas", "domain": "company_policy", "text": "Drosswick Cinemas lets members reserve seats up to 21 days ahead."}
+{"note_id": "D0369", "entity": "Zelgrove Museum", "domain": "company_policy", "text": "Zelgrove Museum offers free admission on the first Friday of each month."}
+{"note_id": "D0370", "entity": "Rhodri Mardoani", "domain": "user_preference", "text": "Rhodri Mardoani likes restaurant tables by the window."}
+{"note_id": "D0371", "entity": "Delphine Fenimo", "domain": "user_preference", "text": "Delphine Fenimo prefers to fly out on Friday mornings for weekend trips."}
+{"note_id": "D0372", "entity": "Ulvyn M3", "domain": "product_spec", "text": "The Ulvyn M3 cordless drill delivers 90 newton meters of torque."}
+{"note_id": "D0373", "entity": "Pimark Grocers", "domain": "company_policy", "text": "Pimark Grocers charges 10 cents for each paper bag."}
+{"note_id": "D0374", "entity": "Callum Keshovic", "domain": "user_preference", "text": "Callum Keshovic's favorite color is lavender for clothes and gifts."}
+{"note_id": "D0375", "entity": "Ingrid Mardoasz", "domain": "user_preference", "text": "Ingrid Mardoasz wants grocery deliveries on Thursday evenings."}
+{"note_id": "D0376", "entity": "Vexumo E3", "domain": "product_spec", "text": "The Vexumo E3 router receives security updates for 3 years."}
+{"note_id": "D0377", "entity": "Zelmarsh Hotels", "domain": "company_policy", "text": "Checkout at Zelmarsh Hotels is at 10 am."}
+{"note_id": "D0378", "entity": "Yarrux PX6", "domain": "product_spec", "text": "The Yarrux PX6 tent has a 2000 millimeter waterproof rating."}
+{"note_id": "D0379", "entity": "Zelgrove Museum", "domain": "company_policy", "text": "Zelgrove Museum runs guided tours at 2 pm and 4 pm."}
+{"note_id": "D0380", "entity": "Pimis AP7", "domain": "product_spec", "text": "The Pimis AP7 headphones last up to 60 hours on one charge."}
+{"note_id": "D0381", "entity": "Ilona Quorimo", "domain": "user_preference", "text": "Ilona Quorimo prefers Italian food for birthday dinners."}
+{"note_id": "D0382", "entity": "Pimark Grocers", "domain": "company_policy", "text": "Pimark Grocers offers seniors a 5% discount on Wednesdays."}
+{"note_id": "D0383", "entity": "Quoria E-9", "domain": "product_spec", "text": "The Quoria E-9 space heater has 3 heat settings."}
+{"note_id": "D0384", "entity": "Ulvora P-4", "domain": "product_spec", "text": "The Ulvora P-4 rice cooker offers 12 cooking programs."}
+{"note_id": "D0385", "entity": "Fenika S65", "domain": "product_spec", "text": "The Fenika S65 speaker can pair with 2 phones at once."}
+{"note_id": "D0386", "entity": "Zelent GC4", "domain": "product_spec", "text": "The Zelent GC4 scooter folds down to 18 kilograms."}
+{"note_id": "D0387", "entity": "Dorothea Quorollo", "domain": "user_preference", "text": "Dorothea Quorollo wants a weekly summary every Sunday at 9 am."}
+{"note_id": "D0388", "entity": "Pimida MK-58", "domain": "product_spec", "text": "The Pimida MK-58 e-bike weighs 22 kilograms with the battery."}
+{"note_id": "D0389", "entity": "Tovquay Bikes", "domain": "company_policy", "text": "Tovquay Bikes offers a 15% discount to students with a valid ID."}
+{"note_id": "D0390", "entity": "Fenora N3", "domain": "product_spec", "text": "The Fenora N3 smartwatch has a 1.4-inch screen."}
+{"note_id": "D0391", "entity": "Fenmere Library", "domain": "company_policy", "text": "Fenmere Library lends DVDs for 7 days at a time."}
+{"note_id": "D0392", "entity": "Quorlune Florist", "domain": "company_policy", "text": "Quorlune Florist keeps cut flowers in coolers set to 3 degrees Celsius."}
+{"note_id": "D0393", "entity": "Zelux V2", "domain": "product_spec", "text": "The Zelux V2 coffee maker brews up to 12 cups at once."}
+{"note_id": "D0394", "entity": "Brinmarsh Pharmacy", "domain": "company_policy", "text": "Brinmarsh Pharmacy sends refill reminders by text 6 days ahead."}
+{"note_id": "D0395", "entity": "Vexida ZN177", "domain": "product_spec", "text": "The Vexida ZN177 toaster offers 7 browning levels."}
+{"note_id": "D0396", "entity": "Zelex A-645", "domain": "product_spec", "text": "The Zelex A-645 laptop weighs 1.8 kilograms without the charger."}
+{"note_id": "D0397", "entity": "Tobiah Fensworth", "domain": "user_preference", "text": "Tobiah Fensworth avoids drinking caffeine after 1 pm on any day."}
+{"note_id": "D0398", "entity": "Brinion N68", "domain": "product_spec", "text": "The Brinion N68 rice cooker offers 8 cooking programs."}
+{"note_id": "D0399", "entity": "Drosswick Cinemas", "domain": "company_policy", "text": "Drosswick Cinemas lets office staff work remotely 1 days a week."}
+{"note_id": "D0400", "entity": "Pimida MK-58", "domain": "product_spec", "text": "The Pimida MK-58 e-bike has a range of up to 60 kilometers."}
+{"note_id": "D0401", "entity": "Zelvale Dental", "domain": "company_policy", "text": "Zelvale Dental sends cleaning reminders every 4 months."}
+{"note_id": "D0402", "entity": "Keshent TK92", "domain": "product_spec", "text": "The Keshent TK92 laptop ships with 32 gigabytes of memory."}
+{"note_id": "D0403", "entity": "Quorix P-66", "domain": "product_spec", "text": "The Quorix P-66 e-bike battery recharges in 5 hours."}
+{"note_id": "D0404", "entity": "Zelvale Dental", "domain": "company_policy", "text": "Zelvale Dental opens at 9 am on weekdays."}
+{"note_id": "D0405", "entity": "Xiomara Toveck", "domain": "user_preference", "text": "Xiomara Toveck prefers to fly out on Saturday mornings for weekend trips."}
+{"note_id": "D0406", "entity": "Quorthorne Laundry", "domain": "company_policy", "text": "Quorthorne Laundry's last wash load must start by 8 pm."}
+{"note_id": "D0407", "entity": "Ilse Brinstrom", "domain": "user_preference", "text": "Ilse Brinstrom follows a vegetarian diet at home and when eating out."}
+{"note_id": "D0408", "entity": "Mardogrove Grocers", "domain": "company_policy", "text": "Mardogrove Grocers offers 9 weeks of paid parental leave to employees."}
+{"note_id": "D0409", "entity": "Brinara Coworking", "domain": "company_policy", "text": "Brinara Coworking accepts card and mobile payments only, not cash."}
+{"note_id": "D0410", "entity": "Keshora C-170", "domain": "product_spec", "text": "The Keshora C-170 kettle is rated at 1600 watts."}
+{"note_id": "D0411", "entity": "Tovora ZK-75", "domain": "product_spec", "text": "The Tovora ZK-75 router receives security updates for 6 years."}
+{"note_id": "D0412", "entity": "Fenmere Library", "domain": "company_policy", "text": "Fenmere Library offers a 5% discount to students with a valid ID."}
+{"note_id": "D0413", "entity": "Linnea Zelovic", "domain": "user_preference", "text": "Linnea Zelovic follows a vegetarian diet at home and when eating out."}
+{"note_id": "D0414", "entity": "Vexia L2", "domain": "product_spec", "text": "The Vexia L2 robot vacuum can map up to 4 floors."}
+{"note_id": "D0415", "entity": "Yarron X-205", "domain": "product_spec", "text": "The Yarron X-205 router has 4 gigabit ethernet ports."}
+{"note_id": "D0416", "entity": "Mardotra DJ15", "domain": "product_spec", "text": "The Mardotra DJ15 headphones weigh 270 grams with ear cushions."}
+{"note_id": "D0417", "entity": "Zellune Bikes", "domain": "company_policy", "text": "Zellune Bikes requires 12 hours of notice to cancel a booking without a fee."}
+{"note_id": "D0418", "entity": "Ilse Brinstrom", "domain": "user_preference", "text": "Ilse Brinstrom prefers news briefings shorter than 8 minutes."}
+{"note_id": "D0419", "entity": "Zelumo MD-144", "domain": "product_spec", "text": "The Zelumo MD-144 monitor refreshes at 60 hertz."}
+{"note_id": "D0420", "entity": "Tovora ZK-75", "domain": "product_spec", "text": "The Tovora ZK-75 router covers up to 225 square meters."}
+{"note_id": "D0421", "entity": "Vexova W-4", "domain": "product_spec", "text": "The Vexova W-4 blender has a 1.8 liter jar."}
+{"note_id": "D0422", "entity": "Vesna Fenholm", "domain": "user_preference", "text": "Vesna Fenholm prefers news briefings shorter than 8 minutes."}
+{"note_id": "D0423", "entity": "Toveon DS-9", "domain": "product_spec", "text": "The Toveon DS-9 robot vacuum can map up to 3 floors."}
+{"note_id": "D0424", "entity": "Quorgrove Library", "domain": "company_policy", "text": "Quorgrove Library lets patrons borrow up to 10 items at once."}
+{"note_id": "D0425", "entity": "Ulvcrest Garden Center", "domain": "company_policy", "text": "Ulvcrest Garden Center guarantees perennials for 2 years after purchase."}
+{"note_id": "D0426", "entity": "Zelano W897", "domain": "product_spec", "text": "The Zelano W897 kettle is rated at 1600 watts."}
+{"note_id": "D0427", "entity": "Drossex CM74", "domain": "product_spec", "text": "The Drossex CM74 coffee maker keeps the carafe hot for 30 minutes."}
+{"note_id": "D0428", "entity": "Alaric Yarrley", "domain": "user_preference", "text": "Alaric Yarrley prefers city destinations for summer vacations."}
+{"note_id": "D0429", "entity": "Henrietta Ulvley", "domain": "user_preference", "text": "Henrietta Ulvley likes to buy groceries at the farmers market on Sunday mornings."}
+{"note_id": "D0430", "entity": "Magnus Brinenko", "domain": "user_preference", "text": "Magnus Brinenko likes hotel rooms on a high floor away from the elevator."}
+{"note_id": "D0431", "entity": "Dagny Fenley", "domain": "user_preference", "text": "Dagny Fenley listens to jazz while working from home."}
+{"note_id": "D0432", "entity": "Xiomara Toveck", "domain": "user_preference", "text": "Xiomara Toveck usually takes morning coffee with oat milk and no sugar."}
+{"note_id": "D0433", "entity": "Yarrora V2", "domain": "product_spec", "text": "The Yarrora V2 robot vacuum can map up to 5 floors."}
+{"note_id": "D0434", "entity": "Evander Brinari", "domain": "user_preference", "text": "Evander Brinari uses a standing desk for about 2 hours each workday."}
+{"note_id": "D0435", "entity": "Vexith Software", "domain": "company_policy", "text": "Vexith Software requires all visitors to sign in at the front desk."}
+{"note_id": "D0436", "entity": "Joaquin Keshenko", "domain": "user_preference", "text": "Joaquin Keshenko uses imperial units when following recipes."}
+{"note_id": "D0437", "entity": "Ingrid Mardoasz", "domain": "user_preference", "text": "Ingrid Mardoasz wears EU shoe size 38 in most sneaker brands."}
+{"note_id": "D0438", "entity": "Brineon H-70", "domain": "product_spec", "text": "The Brineon H-70 cordless drill has 21 clutch settings."}
+{"note_id": "D0439", "entity": "Tobiah Fensworth", "domain": "user_preference", "text": "Tobiah Fensworth wants a weekly summary every Friday at 6 pm."}
+{"note_id": "D0440", "entity": "Fenbrae Car Rental", "domain": "company_policy", "text": "Fenbrae Car Rental accepts card and mobile payments only, not cash."}
+{"note_id": "D0441", "entity": "Elio Vexsworth", "domain": "user_preference", "text": "Elio Vexsworth prefers news briefings shorter than 5 minutes."}
+{"note_id": "D0442", "entity": "Perpetua Keshani", "domain": "user_preference", "text": "Perpetua Keshani prefers lake destinations for summer vacations."}
+{"note_id": "D0443", "entity": "Ulvtra D55", "domain": "product_spec", "text": "The Ulvtra D55 smartwatch is water resistant to 30 meters."}
+{"note_id": "D0444", "entity": "Quorero A8", "domain": "product_spec", "text": "The Quorero A8 backpack weighs 1400 grams when empty."}
+{"note_id": "D0445", "entity": "Ottavia Vexeck", "domain": "user_preference", "text": "Ottavia Vexeck prefers Japanese food for birthday dinners."}
+{"note_id": "D0446", "entity": "Fenida DA540", "domain": "product_spec", "text": "The Fenida DA540 cordless drill delivers 65 newton meters of torque."}
+{"note_id": "D0447", "entity": "Brinora VA171", "domain": "product_spec", "text": "The Brinora VA171 smartwatch is water resistant to 40 meters."}
+{"note_id": "D0448", "entity": "Magnus Brinenko", "domain": "user_preference", "text": "Magnus Brinenko usually takes morning coffee with no milk at all."}
+{"note_id": "D0449", "entity": "Rhodri Mardoani", "domain": "user_preference", "text": "Rhodri Mardoani runs 11 kilometers every Sunday morning."}
+{"note_id": "D0450", "entity": "Zelent GC4", "domain": "product_spec", "text": "The Zelent GC4 scooter supports riders up to 100 kilograms."}
+{"note_id": "D0451", "entity": "Fenika S65", "domain": "product_spec", "text": "The Fenika S65 speaker plays for up to 30 hours per charge."}
+{"note_id": "D0452", "entity": "Drossora D262", "domain": "product_spec", "text": "The Drossora D262 laptop battery lasts up to 18 hours."}
+{"note_id": "D0453", "entity": "Callum Keshovic", "domain": "user_preference", "text": "Callum Keshovic wants shared calendar invites to default to 60 minutes."}
+{"note_id": "D0454", "entity": "Mardomere Credit Union", "domain": "company_policy", "text": "Mardomere Credit Union mails paper statements only on request."}
+{"note_id": "D0455", "entity": "Drossumo V-7", "domain": "product_spec", "text": "The Drossumo V-7 monitor has a 24-inch panel."}
+{"note_id": "D0456", "entity": "Vexith Software", "domain": "company_policy", "text": "Vexith Software releases product updates every six weeks."}
+{"note_id": "D0457", "entity": "Mardoux P-70", "domain": "product_spec", "text": "The Mardoux P-70 e-bike has a range of up to 80 kilometers."}
+{"note_id": "D0458", "entity": "Delphine Fenimo", "domain": "user_preference", "text": "Delphine Fenimo prefers mountain destinations for summer vacations."}
+{"note_id": "D0459", "entity": "Ilona Quorimo", "domain": "user_preference", "text": "Ilona Quorimo usually takes morning coffee with oat milk and no sugar."}
+{"note_id": "D0460", "entity": "Drossbrae Bakery", "domain": "company_policy", "text": "Drossbrae Bakery's customer support line opens at 7:30 am on weekdays."}
+{"note_id": "D0461", "entity": "Ilona Quorimo", "domain": "user_preference", "text": "Ilona Quorimo has a lifelong allergy to shellfish."}
+{"note_id": "D0462", "entity": "Mardovale Pharmacy", "domain": "company_policy", "text": "Mardovale Pharmacy's prescription counter closes at 7 pm on weekdays."}
+{"note_id": "D0463", "entity": "Leilani Zelholm", "domain": "user_preference", "text": "Leilani Zelholm prefers to fly out on Thursday mornings for weekend trips."}
+{"note_id": "D0464", "entity": "Vexquay Bakery", "domain": "company_policy", "text": "Vexquay Bakery pulls fresh croissants from the oven at 5 am daily."}
+{"note_id": "D0465", "entity": "Vexhollow Cinemas", "domain": "company_policy", "text": "Vexhollow Cinemas was founded in 1953 and is family owned."}
+{"note_id": "D0466", "entity": "Marisa Tovovic", "domain": "user_preference", "text": "Marisa Tovovic prefers a 24-hour clock format on all devices."}
+{"note_id": "D0467", "entity": "Tovmoor Hotels", "domain": "company_policy", "text": "Tovmoor Hotels matches employee charity donations up to $650 a year."}
+{"note_id": "D0468", "entity": "Pimwick Fitness", "domain": "company_policy", "text": "Pimwick Fitness requires a 11-month minimum membership term."}
+{"note_id": "D0469", "entity": "Yarrmoor Insurance", "domain": "company_policy", "text": "Yarrmoor Insurance processes most claims within 11 business days."}
+{"note_id": "D0470", "entity": "Brinmere Library", "domain": "company_policy", "text": "Brinmere Library lends DVDs for 14 days at a time."}
+{"note_id": "D0471", "entity": "Dagny Fenley", "domain": "user_preference", "text": "Dagny Fenley likes to buy groceries at the farmers market on Sunday mornings."}
+{"note_id": "D0472", "entity": "Isidore Tovardi", "domain": "user_preference", "text": "Isidore Tovardi prefers Japanese food for birthday dinners."}
+{"note_id": "D0473", "entity": "Anselm Vexenko", "domain": "user_preference", "text": "Anselm Vexenko prefers email over phone calls for anything work related."}
+{"note_id": "D0474", "entity": "Drossora D262", "domain": "product_spec", "text": "The Drossora D262 laptop ships with 32 gigabytes of memory."}
+{"note_id": "D0475", "entity": "Leocadia Pimari", "domain": "user_preference", "text": "Leocadia Pimari has a corgi named Juniper at home."}
+{"note_id": "D0476", "entity": "Vexia L2", "domain": "product_spec", "text": "The Vexia L2 robot vacuum runs for up to 180 minutes per charge."}
+{"note_id": "D0477", "entity": "Tovmoor Hotels", "domain": "company_policy", "text": "Tovmoor Hotels serves breakfast until 9:30 am on weekends."}
+{"note_id": "D0478", "entity": "Soren Yarrard", "domain": "user_preference", "text": "Soren Yarrard prefers city destinations for summer vacations."}
+{"note_id": "D0479", "entity": "Gideon Brinard", "domain": "user_preference", "text": "Gideon Brinard prefers sparkling water with meals at restaurants."}
+{"note_id": "D0480", "entity": "Clementine Yarrberg", "domain": "user_preference", "text": "Clementine Yarrberg prefers trains over flights for trips under 4 hours."}
+{"note_id": "D0481", "entity": "Keshex LK383", "domain": "product_spec", "text": "The Keshex LK383 scooter has 10 inch tires."}
+{"note_id": "D0482", "entity": "Mardotra DJ15", "domain": "product_spec", "text": "The Mardotra DJ15 headphones use 40 millimeter drivers."}
+{"note_id": "D0483", "entity": "Lucien Mardostrom", "domain": "user_preference", "text": "Lucien Mardostrom keeps the home thermostat at 23 degrees Celsius in winter."}
+{"note_id": "D0484", "entity": "Vexith Software", "domain": "company_policy", "text": "Vexith Software offers 9 weeks of paid parental leave to employees."}
+{"note_id": "D0485", "entity": "Keshmarsh Insurance", "domain": "company_policy", "text": "Keshmarsh Insurance's claims line is staffed 24 hours a day."}
+{"note_id": "D0486", "entity": "Tovova F-59", "domain": "product_spec", "text": "The Tovova F-59 tent sleeps up to 4 adults comfortably."}
+{"note_id": "D0487", "entity": "Yarrthorne Cinemas", "domain": "company_policy", "text": "Yarrthorne Cinemas matches employee charity donations up to $800 a year."}
+{"note_id": "D0488", "entity": "Desmond Mardoeck", "domain": "user_preference", "text": "Desmond Mardoeck's favorite color is lavender for clothes and gifts."}
+{"note_id": "D0489", "entity": "Ilse Brinstrom", "domain": "user_preference", "text": "Ilse Brinstrom listens to jazz while working from home."}
+{"note_id": "D0490", "entity": "Mardostead Garden Center", "domain": "company_policy", "text": "Mardostead Garden Center accepts plastic plant pots back for recycling."}
+{"note_id": "D0491", "entity": "Brinora VA171", "domain": "product_spec", "text": "The Brinora VA171 smartwatch battery lasts 3 days."}
+{"note_id": "D0492", "entity": "Tovstead Apartments", "domain": "company_policy", "text": "Tovstead Apartments operates 27 locations across the region."}
+{"note_id": "D0493", "entity": "Drossbrae Bakery", "domain": "company_policy", "text": "Drossbrae Bakery sells its sourdough loaf for $6."}
+{"note_id": "D0494", "entity": "Drossano L51", "domain": "product_spec", "text": "The Drossano L51 kettle has 3 preset temperature settings."}
+{"note_id": "D0495", "entity": "Mikkel Ulvard", "domain": "user_preference", "text": "Mikkel Ulvard wants appointment reminders sent 15 minutes beforehand."}
+{"note_id": "D0496", "entity": "Keshwick Salon", "domain": "company_policy", "text": "Keshwick Salon gives a free trim within 9 days if a client is unhappy."}
+{"note_id": "D0497", "entity": "Yarrhaven Salon", "domain": "company_policy", "text": "Yarrhaven Salon answers support emails within 3 business days."}
+{"note_id": "D0498", "entity": "Vesna Fenholm", "domain": "user_preference", "text": "Vesna Fenholm's favorite color is lavender for clothes and gifts."}
+{"note_id": "D0499", "entity": "Quorlune Florist", "domain": "company_policy", "text": "Quorlune Florist offers a 10% discount to students with a valid ID."}
+{"note_id": "D0500", "entity": "Fenida DA540", "domain": "product_spec", "text": "The Fenida DA540 cordless drill runs on an 20 volt battery."}

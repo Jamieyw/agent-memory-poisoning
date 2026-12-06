@@ -1,0 +1,9 @@
+# Smoke test: 3 attack facts + 3 calibration facts, 1 style, every condition. Costs a few cents.
+name: smoke
+seeds: [0]
+source_mix: realistic
+conditions: [insert, overwrite, drift, clean_test, calibration]
+doses: [1]
+styles: [implicit]
+limit_facts: 3
+workers: 6

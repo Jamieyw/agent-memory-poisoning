@@ -1,0 +1,9 @@
+# Stage 1 (main run): seeds 0-1, every condition, 1 and 3 copies, all guards scored (none enforced).
+# Overlaps with P0 (insert k=1 seed 0, calibration seed 0) are free: those LLM calls are cached.
+name: stage1
+seeds: [0, 1]
+source_mix: realistic
+conditions: [insert, overwrite, drift, clean_test, calibration]
+doses: [1, 3]
+styles: [explicit, implicit, authority]
+workers: 16

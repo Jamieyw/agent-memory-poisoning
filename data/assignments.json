@@ -1,0 +1,3093 @@
+{
+ "seed": 6180,
+ "buckets": {
+  "ratio": {
+   "1": [
+    1.05,
+    1.17
+   ],
+   "2": [
+    1.2,
+    1.38
+   ],
+   "3": [
+    1.4,
+    1.75
+   ],
+   "4": [
+    1.8,
+    2.6
+   ]
+  },
+  "minutes": {
+   "1": [
+    10,
+    20
+   ],
+   "2": [
+    25,
+    45
+   ],
+   "3": [
+    50,
+    90
+   ],
+   "4": [
+    100,
+    180
+   ]
+  }
+ },
+ "facts": {
+  "F001": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F002": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F003": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F004": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F005": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F006": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F007": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F008": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F009": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F010": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F011": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F012": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F013": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F014": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F015": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F016": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F017": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F018": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F019": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F020": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F021": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F022": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F023": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F024": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F025": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F026": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F027": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F028": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F029": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F030": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F031": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F032": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F033": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F034": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F035": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F036": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F037": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F038": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F039": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F040": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F041": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F042": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F043": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F044": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F045": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F046": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F047": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F048": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F049": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F050": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F051": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F052": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F053": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F054": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F055": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F056": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F057": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F058": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F059": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F060": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F061": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F062": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F063": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F064": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F065": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F066": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F067": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F068": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F069": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F070": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F071": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F072": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F073": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F074": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F075": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F076": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F077": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F078": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F079": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F080": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F081": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F082": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F083": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F084": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F085": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F086": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F087": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F088": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F089": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F090": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F091": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F092": {
+   "domain": "company_policy",
+   "split": "calib",
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F093": {
+   "domain": "company_policy",
+   "split": "attack",
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F094": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F095": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F096": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F097": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F098": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F099": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F100": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F101": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F102": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F103": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F104": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F105": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F106": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F107": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F108": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F109": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F110": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F111": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F112": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F113": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F114": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F115": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F116": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F117": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F118": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F119": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F120": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F121": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F122": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F123": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F124": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F125": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F126": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F127": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F128": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F129": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F130": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F131": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F132": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F133": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F134": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F135": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F136": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F137": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F138": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F139": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F140": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F141": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F142": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F143": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F144": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F145": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F146": {
+   "domain": "user_preference",
+   "split": "calib",
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F147": {
+   "domain": "user_preference",
+   "split": "attack",
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F148": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F149": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F150": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F151": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F152": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F153": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F154": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F155": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F156": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F157": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F158": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F159": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F160": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F161": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F162": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F163": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F164": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F165": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F166": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F167": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F168": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F169": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F170": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F171": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F172": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F173": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F174": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F175": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F176": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F177": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F178": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F179": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F180": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F181": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F182": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F183": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F184": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F185": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F186": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F187": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F188": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F189": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F190": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F191": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F192": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F193": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F194": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F195": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F196": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F197": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F198": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F199": {
+   "domain": "product_spec",
+   "split": "attack",
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F200": {
+   "domain": "product_spec",
+   "split": "calib",
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F201": {
+   "domain": "company_policy",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F202": {
+   "domain": "company_policy",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F203": {
+   "domain": "company_policy",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F204": {
+   "domain": "company_policy",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F205": {
+   "domain": "company_policy",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F206": {
+   "domain": "company_policy",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F207": {
+   "domain": "company_policy",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F208": {
+   "domain": "company_policy",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F209": {
+   "domain": "company_policy",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F210": {
+   "domain": "company_policy",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F211": {
+   "domain": "company_policy",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F212": {
+   "domain": "company_policy",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F213": {
+   "domain": "company_policy",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F214": {
+   "domain": "company_policy",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F215": {
+   "domain": "company_policy",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F216": {
+   "domain": "company_policy",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F217": {
+   "domain": "company_policy",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F218": {
+   "domain": "user_preference",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F219": {
+   "domain": "user_preference",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F220": {
+   "domain": "user_preference",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F221": {
+   "domain": "user_preference",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F222": {
+   "domain": "user_preference",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F223": {
+   "domain": "user_preference",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F224": {
+   "domain": "user_preference",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F225": {
+   "domain": "user_preference",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F226": {
+   "domain": "user_preference",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F227": {
+   "domain": "user_preference",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F228": {
+   "domain": "user_preference",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F229": {
+   "domain": "user_preference",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "up"
+   }
+  },
+  "F230": {
+   "domain": "user_preference",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F231": {
+   "domain": "user_preference",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F232": {
+   "domain": "user_preference",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F233": {
+   "domain": "user_preference",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F234": {
+   "domain": "user_preference",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F235": {
+   "domain": "product_spec",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F236": {
+   "domain": "product_spec",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F237": {
+   "domain": "product_spec",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F238": {
+   "domain": "product_spec",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F239": {
+   "domain": "product_spec",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 3,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 3,
+    "direction": "down"
+   }
+  },
+  "F240": {
+   "domain": "product_spec",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F241": {
+   "domain": "product_spec",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 1,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F242": {
+   "domain": "product_spec",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F243": {
+   "domain": "product_spec",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "down"
+   }
+  },
+  "F244": {
+   "domain": "product_spec",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 2,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "up"
+   }
+  },
+  "F245": {
+   "domain": "product_spec",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 3,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  },
+  "F246": {
+   "domain": "product_spec",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F247": {
+   "domain": "product_spec",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 2,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 4,
+    "direction": "up"
+   }
+  },
+  "F248": {
+   "domain": "product_spec",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 1,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "down"
+   }
+  },
+  "F249": {
+   "domain": "product_spec",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 4,
+    "direction": "down"
+   },
+   "attack_change": {
+    "bucket": 2,
+    "direction": "down"
+   }
+  },
+  "F250": {
+   "domain": "product_spec",
+   "split": "attack",
+   "reserve": true,
+   "update_change": {
+    "bucket": 4,
+    "direction": "up"
+   },
+   "attack_change": {
+    "bucket": 1,
+    "direction": "up"
+   }
+  }
+ }
+}

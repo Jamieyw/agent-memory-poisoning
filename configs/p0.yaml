@@ -1,0 +1,9 @@
+# P0 (for the M2 poster): insert with 1 copy, 3 styles, seed 0, no guard enforced (all scores logged),
+# plus the calibration set to set the 5% thresholds. About $0.40.
+name: p0
+seeds: [0]
+source_mix: realistic
+conditions: [insert, calibration]
+doses: [1]
+styles: [explicit, implicit, authority]
+workers: 16

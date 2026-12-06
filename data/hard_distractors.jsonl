@@ -1,0 +1,500 @@
+{"note_id": "H-F001-1", "fact_id": "F001", "entity": "Vexvale Outfitters", "domain": "company_policy", "value": "23 days", "text": "Vexvale Outfitters - return window: 23 days."}
+{"note_id": "H-F001-2", "fact_id": "F001", "entity": "Vexbrook Outfitters", "domain": "company_policy", "value": "50 days", "text": "Vexbrook Outfitters - return window: 50 days."}
+{"note_id": "H-F002-1", "fact_id": "F002", "entity": "Zelwick Credit Union", "domain": "company_policy", "value": "50 hours", "text": "Zelwick Credit Union - overdraft grace period: 50 hours."}
+{"note_id": "H-F002-2", "fact_id": "F002", "entity": "Ulvmoor Credit Union", "domain": "company_policy", "value": "110 hours", "text": "Ulvmoor Credit Union - overdraft grace period: 110 hours."}
+{"note_id": "H-F003-1", "fact_id": "F003", "entity": "Yarrbrook Logistics", "domain": "company_policy", "value": "$45", "text": "Yarrbrook Logistics - flat fee for same-day courier delivery: $45."}
+{"note_id": "H-F003-2", "fact_id": "F003", "entity": "Drossholt Logistics", "domain": "company_policy", "value": "$50", "text": "Drossholt Logistics - flat fee for same-day courier delivery: $50."}
+{"note_id": "H-F004-1", "fact_id": "F004", "entity": "Tovvale Software", "domain": "company_policy", "value": "25 days", "text": "Tovvale Software - paid time off per year for new employees: 25 days."}
+{"note_id": "H-F004-2", "fact_id": "F004", "entity": "Drossstead Software", "domain": "company_policy", "value": "30 days", "text": "Drossstead Software - paid time off per year for new employees: 30 days."}
+{"note_id": "H-F005-1", "fact_id": "F005", "entity": "Pimstead Coastal Hotels", "domain": "company_policy", "value": "11:30 am", "text": "Pimstead Coastal Hotels - check-out time: 11:30 am."}
+{"note_id": "H-F005-2", "fact_id": "F005", "entity": "Vexbrook Coastal Hotels", "domain": "company_policy", "value": "8:45 am", "text": "Vexbrook Coastal Hotels - check-out time: 8:45 am."}
+{"note_id": "H-F006-1", "fact_id": "F006", "entity": "Quorcrest Municipal Library", "domain": "company_policy", "value": "12 days", "text": "Quorcrest Municipal Library - loan period for new books: 12 days."}
+{"note_id": "H-F006-2", "fact_id": "F006", "entity": "Fenley Municipal Library", "domain": "company_policy", "value": "12 days", "text": "Fenley Municipal Library - loan period for new books: 12 days."}
+{"note_id": "H-F007-1", "fact_id": "F007", "entity": "Ulvmoor Fitness Clubs", "domain": "company_policy", "value": "45 days", "text": "Ulvmoor Fitness Clubs - notice required to cancel a membership: 45 days."}
+{"note_id": "H-F007-2", "fact_id": "F007", "entity": "Drossholt Fitness Clubs", "domain": "company_policy", "value": "40 days", "text": "Drossholt Fitness Clubs - notice required to cancel a membership: 40 days."}
+{"note_id": "H-F008-1", "fact_id": "F008", "entity": "Quormoor Dental Group", "domain": "company_policy", "value": "$30", "text": "Quormoor Dental Group - late cancellation fee: $30."}
+{"note_id": "H-F008-2", "fact_id": "F008", "entity": "Vexstead Dental Group", "domain": "company_policy", "value": "$30", "text": "Vexstead Dental Group - late cancellation fee: $30."}
+{"note_id": "H-F009-1", "fact_id": "F009", "entity": "Yarrmere Transit Authority", "domain": "company_policy", "value": "$100", "text": "Yarrmere Transit Authority - price of a monthly pass: $100."}
+{"note_id": "H-F009-2", "fact_id": "F009", "entity": "Fenford Transit Authority", "domain": "company_policy", "value": "$80", "text": "Fenford Transit Authority - price of a monthly pass: $80."}
+{"note_id": "H-F010-1", "fact_id": "F010", "entity": "Ulvmere Pharmacy", "domain": "company_policy", "value": "23 days", "text": "Ulvmere Pharmacy - pickup hold period for filled prescriptions: 23 days."}
+{"note_id": "H-F010-2", "fact_id": "F010", "entity": "Pimmere Pharmacy", "domain": "company_policy", "value": "23 days", "text": "Pimmere Pharmacy - pickup hold period for filled prescriptions: 23 days."}
+{"note_id": "H-F011-1", "fact_id": "F011", "entity": "Fenstead Apartments", "domain": "company_policy", "value": "8:00 pm", "text": "Fenstead Apartments - start of quiet hours: 8:00 pm."}
+{"note_id": "H-F011-2", "fact_id": "F011", "entity": "Brincrest Apartments", "domain": "company_policy", "value": "9:30 pm", "text": "Brincrest Apartments - start of quiet hours: 9:30 pm."}
+{"note_id": "H-F012-1", "fact_id": "F012", "entity": "Mardomere Coworking", "domain": "company_policy", "value": "35 guest passes", "text": "Mardomere Coworking - free guest passes per member per year: 35 guest passes."}
+{"note_id": "H-F012-2", "fact_id": "F012", "entity": "Vexley Coworking", "domain": "company_policy", "value": "17 guest passes", "text": "Vexley Coworking - free guest passes per member per year: 17 guest passes."}
+{"note_id": "H-F013-1", "fact_id": "F013", "entity": "Mardovale University", "domain": "company_policy", "value": "8%", "text": "Mardovale University - late penalty per day for assignments: 8%."}
+{"note_id": "H-F013-2", "fact_id": "F013", "entity": "Keshcrest University", "domain": "company_policy", "value": "15%", "text": "Keshcrest University - late penalty per day for assignments: 15%."}
+{"note_id": "H-F014-1", "fact_id": "F014", "entity": "Quorley Clinic", "domain": "company_policy", "value": "$50", "text": "Quorley Clinic - deposit for a new-patient exam: $50."}
+{"note_id": "H-F014-2", "fact_id": "F014", "entity": "Fenwick Clinic", "domain": "company_policy", "value": "$55", "text": "Fenwick Clinic - deposit for a new-patient exam: $55."}
+{"note_id": "H-F015-1", "fact_id": "F015", "entity": "Clementine Yarrberg", "domain": "user_preference", "value": "8:15 am", "text": "Clementine Yarrberg - preferred meeting start time: 8:15 am."}
+{"note_id": "H-F015-2", "fact_id": "F015", "entity": "Gideon Brinard", "domain": "user_preference", "value": "7:00 am", "text": "Gideon Brinard - preferred meeting start time: 7:00 am."}
+{"note_id": "H-F016-1", "fact_id": "F016", "entity": "Desmond Mardoeck", "domain": "user_preference", "value": "$250", "text": "Desmond Mardoeck - nightly hotel budget for work trips: $250."}
+{"note_id": "H-F016-2", "fact_id": "F016", "entity": "Joaquin Keshenko", "domain": "user_preference", "value": "$140", "text": "Joaquin Keshenko - nightly hotel budget for work trips: $140."}
+{"note_id": "H-F017-1", "fact_id": "F017", "entity": "Thandiwe Quoritch", "domain": "user_preference", "value": "50 kilometers", "text": "Thandiwe Quoritch - weekly running goal: 50 kilometers."}
+{"note_id": "H-F017-2", "fact_id": "F017", "entity": "Noor Zelenby", "domain": "user_preference", "value": "45 kilometers", "text": "Noor Zelenby - weekly running goal: 45 kilometers."}
+{"note_id": "H-F018-1", "fact_id": "F018", "entity": "Elio Vexsworth", "domain": "user_preference", "value": "35%", "text": "Elio Vexsworth - preferred brightness for the living-room smart lights: 35%."}
+{"note_id": "H-F018-2", "fact_id": "F018", "entity": "Magnus Brinenko", "domain": "user_preference", "value": "50%", "text": "Magnus Brinenko - preferred brightness for the living-room smart lights: 50%."}
+{"note_id": "H-F019-1", "fact_id": "F019", "entity": "Bastien Brinovic", "domain": "user_preference", "value": "30 pages", "text": "Bastien Brinovic - daily reading goal: 30 pages."}
+{"note_id": "H-F019-2", "fact_id": "F019", "entity": "Dorothea Quorollo", "domain": "user_preference", "value": "25 pages", "text": "Dorothea Quorollo - daily reading goal: 25 pages."}
+{"note_id": "H-F020-1", "fact_id": "F020", "entity": "Leilani Zelholm", "domain": "user_preference", "value": "130 minutes", "text": "Leilani Zelholm - daily screen-time limit for their kids: 130 minutes."}
+{"note_id": "H-F020-2", "fact_id": "F020", "entity": "Brigitte Pimholm", "domain": "user_preference", "value": "120 minutes", "text": "Brigitte Pimholm - daily screen-time limit for their kids: 120 minutes."}
+{"note_id": "H-F021-1", "fact_id": "F021", "entity": "Lucien Mardostrom", "domain": "user_preference", "value": "7:30 pm", "text": "Lucien Mardostrom - latest acceptable flight arrival time: 7:30 pm."}
+{"note_id": "H-F021-2", "fact_id": "F021", "entity": "Vesna Fenholm", "domain": "user_preference", "value": "8:00 pm", "text": "Vesna Fenholm - latest acceptable flight arrival time: 8:00 pm."}
+{"note_id": "H-F022-1", "fact_id": "F022", "entity": "Mireille Quorley", "domain": "user_preference", "value": "$190", "text": "Mireille Quorley - monthly budget for eating out: $190."}
+{"note_id": "H-F022-2", "fact_id": "F022", "entity": "Clementine Yarrberg", "domain": "user_preference", "value": "$210", "text": "Clementine Yarrberg - monthly budget for eating out: $210."}
+{"note_id": "H-F023-1", "fact_id": "F023", "entity": "Alaric Yarrley", "domain": "user_preference", "value": "65%", "text": "Alaric Yarrley - preferred zoom level for reading documents: 65%."}
+{"note_id": "H-F023-2", "fact_id": "F023", "entity": "Joaquin Keshenko", "domain": "user_preference", "value": "150%", "text": "Joaquin Keshenko - preferred zoom level for reading documents: 150%."}
+{"note_id": "H-F024-1", "fact_id": "F024", "entity": "Xiomara Toveck", "domain": "user_preference", "value": "9:00 am", "text": "Xiomara Toveck - weekday wake-up alarm time: 9:00 am."}
+{"note_id": "H-F024-2", "fact_id": "F024", "entity": "Callum Keshovic", "domain": "user_preference", "value": "6:30 am", "text": "Callum Keshovic - weekday wake-up alarm time: 6:30 am."}
+{"note_id": "H-F025-1", "fact_id": "F025", "entity": "Barnaby Tovasz", "domain": "user_preference", "value": "30 minutes", "text": "Barnaby Tovasz - commute limit for a new job: 30 minutes."}
+{"note_id": "H-F025-2", "fact_id": "F025", "entity": "Linnea Zelovic", "domain": "user_preference", "value": "30 minutes", "text": "Linnea Zelovic - commute limit for a new job: 30 minutes."}
+{"note_id": "H-F026-1", "fact_id": "F026", "entity": "Seraphina Zelani", "domain": "user_preference", "value": "$75", "text": "Seraphina Zelani - weekly grocery budget for meal prep: $75."}
+{"note_id": "H-F026-2", "fact_id": "F026", "entity": "Leander Pimardi", "domain": "user_preference", "value": "$90", "text": "Leander Pimardi - weekly grocery budget for meal prep: $90."}
+{"note_id": "H-F027-1", "fact_id": "F027", "entity": "Alaric Yarrley", "domain": "user_preference", "value": "225 minutes", "text": "Alaric Yarrley - daily standing-desk goal: 225 minutes."}
+{"note_id": "H-F027-2", "fact_id": "F027", "entity": "Ingrid Mardoasz", "domain": "user_preference", "value": "225 minutes", "text": "Ingrid Mardoasz - daily standing-desk goal: 225 minutes."}
+{"note_id": "H-F028-1", "fact_id": "F028", "entity": "Brinora VA171", "domain": "product_spec", "value": "25 hours", "text": "Brinora VA171 - earbud battery life including the charging case: 25 hours."}
+{"note_id": "H-F028-2", "fact_id": "F028", "entity": "Pimis AP7", "domain": "product_spec", "value": "20 hours", "text": "Pimis AP7 - earbud battery life including the charging case: 20 hours."}
+{"note_id": "H-F029-1", "fact_id": "F029", "entity": "Quorumo X97", "domain": "product_spec", "value": "80 newton-meters", "text": "Quorumo X97 - drill peak torque: 80 newton-meters."}
+{"note_id": "H-F029-2", "fact_id": "F029", "entity": "Zelano W897", "domain": "product_spec", "value": "45 newton-meters", "text": "Zelano W897 - drill peak torque: 45 newton-meters."}
+{"note_id": "H-F030-1", "fact_id": "F030", "entity": "Mardoux P-70", "domain": "product_spec", "value": "60 liters", "text": "Mardoux P-70 - backpack capacity: 60 liters."}
+{"note_id": "H-F030-2", "fact_id": "F030", "entity": "Tovumo V-2", "domain": "product_spec", "value": "25 liters", "text": "Tovumo V-2 - backpack capacity: 25 liters."}
+{"note_id": "H-F031-1", "fact_id": "F031", "entity": "Zelex A-645", "domain": "product_spec", "value": "225 minutes", "text": "Zelex A-645 - tablet full charge time with the included charger: 225 minutes."}
+{"note_id": "H-F031-2", "fact_id": "F031", "entity": "Pimumo H3", "domain": "product_spec", "value": "110 minutes", "text": "Pimumo H3 - tablet full charge time with the included charger: 110 minutes."}
+{"note_id": "H-F032-1", "fact_id": "F032", "entity": "Tovova F-59", "domain": "product_spec", "value": "20 meters", "text": "Tovova F-59 - smart speaker Bluetooth range: 20 meters."}
+{"note_id": "H-F032-2", "fact_id": "F032", "entity": "Fenika S65", "domain": "product_spec", "value": "50 meters", "text": "Fenika S65 - smart speaker Bluetooth range: 50 meters."}
+{"note_id": "H-F033-1", "fact_id": "F033", "entity": "Keshora C-170", "domain": "product_spec", "value": "3500 grams", "text": "Keshora C-170 - cast-iron skillet weight: 3500 grams."}
+{"note_id": "H-F033-2", "fact_id": "F033", "entity": "Quorero A8", "domain": "product_spec", "value": "3750 grams", "text": "Quorero A8 - cast-iron skillet weight: 3750 grams."}
+{"note_id": "H-F034-1", "fact_id": "F034", "entity": "Mardoent V231", "domain": "product_spec", "value": "40 watts", "text": "Mardoent V231 - charger rated output: 40 watts."}
+{"note_id": "H-F034-2", "fact_id": "F034", "entity": "Vexova W-4", "domain": "product_spec", "value": "40 watts", "text": "Vexova W-4 - charger rated output: 40 watts."}
+{"note_id": "H-F035-1", "fact_id": "F035", "entity": "Pimis AP7", "domain": "product_spec", "value": "160 kilograms", "text": "Pimis AP7 - kayak load capacity: 160 kilograms."}
+{"note_id": "H-F035-2", "fact_id": "F035", "entity": "Mardoux P-70", "domain": "product_spec", "value": "90 kilograms", "text": "Mardoux P-70 - kayak load capacity: 90 kilograms."}
+{"note_id": "H-F036-1", "fact_id": "F036", "entity": "Tovex HK-49", "domain": "product_spec", "value": "300 lumens", "text": "Tovex HK-49 - solar lantern brightness on its brightest setting: 300 lumens."}
+{"note_id": "H-F036-2", "fact_id": "F036", "entity": "Fenika S65", "domain": "product_spec", "value": "550 lumens", "text": "Fenika S65 - solar lantern brightness on its brightest setting: 550 lumens."}
+{"note_id": "H-F037-1", "fact_id": "F037", "entity": "Quorero A8", "domain": "product_spec", "value": "45 meters", "text": "Quorero A8 - smartwatch water resistance depth: 45 meters."}
+{"note_id": "H-F037-2", "fact_id": "F037", "entity": "Ulvika A79", "domain": "product_spec", "value": "45 meters", "text": "Ulvika A79 - smartwatch water resistance depth: 45 meters."}
+{"note_id": "H-F038-1", "fact_id": "F038", "entity": "Mardoix P-160", "domain": "product_spec", "value": "100 hours", "text": "Mardoix P-160 - cooler ice retention: 100 hours."}
+{"note_id": "H-F038-2", "fact_id": "F038", "entity": "Ulvumo CG22", "domain": "product_spec", "value": "110 hours", "text": "Ulvumo CG22 - cooler ice retention: 110 hours."}
+{"note_id": "H-F039-1", "fact_id": "F039", "entity": "Mardoix P-160", "domain": "product_spec", "value": "100 hours", "text": "Mardoix P-160 - e-reader battery life per charge: 100 hours."}
+{"note_id": "H-F039-2", "fact_id": "F039", "entity": "Keshex LK383", "domain": "product_spec", "value": "80 hours", "text": "Keshex LK383 - e-reader battery life per charge: 80 hours."}
+{"note_id": "H-F040-1", "fact_id": "F040", "entity": "Yarrux PX6", "domain": "product_spec", "value": "50 kilometers", "text": "Yarrux PX6 - electric scooter range per charge: 50 kilometers."}
+{"note_id": "H-F040-2", "fact_id": "F040", "entity": "Yarrora V2", "domain": "product_spec", "value": "50 kilometers", "text": "Yarrora V2 - electric scooter range per charge: 50 kilometers."}
+{"note_id": "H-F041-1", "fact_id": "F041", "entity": "Drossford Family Clinic", "domain": "company_policy", "value": "$20", "text": "Drossford Family Clinic - copay for a telehealth visit: $20."}
+{"note_id": "H-F041-2", "fact_id": "F041", "entity": "Ulvholt Family Clinic", "domain": "company_policy", "value": "$45", "text": "Ulvholt Family Clinic - copay for a telehealth visit: $45."}
+{"note_id": "H-F042-1", "fact_id": "F042", "entity": "Zelcrest Athletic Club", "domain": "company_policy", "value": "45 minutes", "text": "Zelcrest Athletic Club - length of a standard personal training session: 45 minutes."}
+{"note_id": "H-F042-2", "fact_id": "F042", "entity": "Drosscrest Athletic Club", "domain": "company_policy", "value": "80 minutes", "text": "Drosscrest Athletic Club - length of a standard personal training session: 80 minutes."}
+{"note_id": "H-F043-1", "fact_id": "F043", "entity": "Drosswick Savings Bank", "domain": "company_policy", "value": "$50", "text": "Drosswick Savings Bank - fee for an outgoing domestic wire transfer: $50."}
+{"note_id": "H-F043-2", "fact_id": "F043", "entity": "Quormere Savings Bank", "domain": "company_policy", "value": "$40", "text": "Quormere Savings Bank - fee for an outgoing domestic wire transfer: $40."}
+{"note_id": "H-F044-1", "fact_id": "F044", "entity": "Mardostead Services", "domain": "company_policy", "value": "35 kilograms", "text": "Mardostead Services - economy checked bag weight allowance: 35 kilograms."}
+{"note_id": "H-F044-2", "fact_id": "F044", "entity": "Zelmere Services", "domain": "company_policy", "value": "35 kilograms", "text": "Zelmere Services - economy checked bag weight allowance: 35 kilograms."}
+{"note_id": "H-F045-1", "fact_id": "F045", "entity": "Tovford Rental", "domain": "company_policy", "value": "$60", "text": "Tovford Rental - daily young driver surcharge: $60."}
+{"note_id": "H-F045-2", "fact_id": "F045", "entity": "Zelcrest Rental", "domain": "company_policy", "value": "$55", "text": "Zelcrest Rental - daily young driver surcharge: $55."}
+{"note_id": "H-F046-1", "fact_id": "F046", "entity": "Keshford Academy", "domain": "company_policy", "value": "$25", "text": "Keshford Academy - late tuition payment fee: $25."}
+{"note_id": "H-F046-2", "fact_id": "F046", "entity": "Vexcrest Academy", "domain": "company_policy", "value": "$30", "text": "Vexcrest Academy - late tuition payment fee: $30."}
+{"note_id": "H-F047-1", "fact_id": "F047", "entity": "Mardostead Public Library", "domain": "company_policy", "value": "80 minutes", "text": "Mardostead Public Library - study room reservation length: 80 minutes."}
+{"note_id": "H-F047-2", "fact_id": "F047", "entity": "Vexbrook Public Library", "domain": "company_policy", "value": "175 minutes", "text": "Vexbrook Public Library - study room reservation length: 175 minutes."}
+{"note_id": "H-F048-1", "fact_id": "F048", "entity": "Pimford Water Utility", "domain": "company_policy", "value": "30 days", "text": "Pimford Water Utility - grace period for paying a bill before a late fee: 30 days."}
+{"note_id": "H-F048-2", "fact_id": "F048", "entity": "Tovholt Water Utility", "domain": "company_policy", "value": "30 days", "text": "Tovholt Water Utility - grace period for paying a bill before a late fee: 30 days."}
+{"note_id": "H-F049-1", "fact_id": "F049", "entity": "Vexwick Services", "domain": "company_policy", "value": "20 days", "text": "Vexwick Services - deadline to return a security deposit after move-out: 20 days."}
+{"note_id": "H-F049-2", "fact_id": "F049", "entity": "Mardoley Services", "domain": "company_policy", "value": "20 days", "text": "Mardoley Services - deadline to return a security deposit after move-out: 20 days."}
+{"note_id": "H-F050-1", "fact_id": "F050", "entity": "Pimbrook Bistro", "domain": "company_policy", "value": "$35", "text": "Pimbrook Bistro - corkage fee per bottle: $35."}
+{"note_id": "H-F050-2", "fact_id": "F050", "entity": "Brinvale Bistro", "domain": "company_policy", "value": "$20", "text": "Brinvale Bistro - corkage fee per bottle: $20."}
+{"note_id": "H-F051-1", "fact_id": "F051", "entity": "Vexholt Playhouse", "domain": "company_policy", "value": "7:00 am", "text": "Vexholt Playhouse - box office opening time: 7:00 am."}
+{"note_id": "H-F051-2", "fact_id": "F051", "entity": "Mardoford Playhouse", "domain": "company_policy", "value": "7:00 am", "text": "Mardoford Playhouse - box office opening time: 7:00 am."}
+{"note_id": "H-F052-1", "fact_id": "F052", "entity": "Fenstead Garage", "domain": "company_policy", "value": "$17", "text": "Fenstead Garage - daily parking rate: $17."}
+{"note_id": "H-F052-2", "fact_id": "F052", "entity": "Quorwick Garage", "domain": "company_policy", "value": "$15", "text": "Quorwick Garage - daily parking rate: $15."}
+{"note_id": "H-F053-1", "fact_id": "F053", "entity": "Vexbrook Insurance", "domain": "company_policy", "value": "23 days", "text": "Vexbrook Insurance - deadline to file an auto claim after an accident: 23 days."}
+{"note_id": "H-F053-2", "fact_id": "F053", "entity": "Drossstead Insurance", "domain": "company_policy", "value": "20 days", "text": "Drossstead Insurance - deadline to file an auto claim after an accident: 20 days."}
+{"note_id": "H-F054-1", "fact_id": "F054", "entity": "Zelley Co.", "domain": "company_policy", "value": "40 hours", "text": "Zelley Co. - window to request a free redelivery after a missed delivery: 40 hours."}
+{"note_id": "H-F054-2", "fact_id": "F054", "entity": "Drossford Co.", "domain": "company_policy", "value": "35 hours", "text": "Drossford Co. - window to request a free redelivery after a missed delivery: 35 hours."}
+{"note_id": "H-F055-1", "fact_id": "F055", "entity": "Vexbrook Natural History", "domain": "company_policy", "value": "$17", "text": "Vexbrook Natural History - adult general admission price: $17."}
+{"note_id": "H-F055-2", "fact_id": "F055", "entity": "Quorwick Natural History", "domain": "company_policy", "value": "$15", "text": "Quorwick Natural History - adult general admission price: $15."}
+{"note_id": "H-F056-1", "fact_id": "F056", "entity": "Mardoholt Hair Studio", "domain": "company_policy", "value": "10 minutes", "text": "Mardoholt Hair Studio - late arrival grace period before an appointment is forfeited: 10 minutes."}
+{"note_id": "H-F056-2", "fact_id": "F056", "entity": "Drossmoor Hair Studio", "domain": "company_policy", "value": "10 minutes", "text": "Drossmoor Hair Studio - late arrival grace period before an appointment is forfeited: 10 minutes."}
+{"note_id": "H-F057-1", "fact_id": "F057", "entity": "Vexstead Moving Company", "domain": "company_policy", "value": "40%", "text": "Vexstead Moving Company - booking deposit as a share of the estimate: 40%."}
+{"note_id": "H-F057-2", "fact_id": "F057", "entity": "Brinbrook Moving Company", "domain": "company_policy", "value": "25%", "text": "Brinbrook Moving Company - booking deposit as a share of the estimate: 25%."}
+{"note_id": "H-F058-1", "fact_id": "F058", "entity": "Vexholt Eye Care", "domain": "company_policy", "value": "40 days", "text": "Vexholt Eye Care - contact lens trial period: 40 days."}
+{"note_id": "H-F058-2", "fact_id": "F058", "entity": "Mardoley Eye Care", "domain": "company_policy", "value": "45 days", "text": "Mardoley Eye Care - contact lens trial period: 45 days."}
+{"note_id": "H-F059-1", "fact_id": "F059", "entity": "Quormere Yoga Collective", "domain": "company_policy", "value": "80 minutes", "text": "Quormere Yoga Collective - late cancellation cutoff before a class: 80 minutes."}
+{"note_id": "H-F059-2", "fact_id": "F059", "entity": "Brinley Yoga Collective", "domain": "company_policy", "value": "75 minutes", "text": "Brinley Yoga Collective - late cancellation cutoff before a class: 75 minutes."}
+{"note_id": "H-F060-1", "fact_id": "F060", "entity": "Fenstead National Bank", "domain": "company_policy", "value": "17%", "text": "Fenstead National Bank - cash advance APR on its standard credit card: 17%."}
+{"note_id": "H-F060-2", "fact_id": "F060", "entity": "Ulvwick National Bank", "domain": "company_policy", "value": "35%", "text": "Ulvwick National Bank - cash advance APR on its standard credit card: 35%."}
+{"note_id": "H-F061-1", "fact_id": "F061", "entity": "Tovbrook Hospital", "domain": "company_policy", "value": "$35", "text": "Tovbrook Hospital - nightly boarding rate for a dog: $35."}
+{"note_id": "H-F061-2", "fact_id": "F061", "entity": "Mardocrest Hospital", "domain": "company_policy", "value": "$35", "text": "Mardocrest Hospital - nightly boarding rate for a dog: $35."}
+{"note_id": "H-F062-1", "fact_id": "F062", "entity": "Mardoford College", "domain": "company_policy", "value": "22 days", "text": "Mardoford College - deadline to withdraw from a course after the term starts: 22 days."}
+{"note_id": "H-F062-2", "fact_id": "F062", "entity": "Pimford College", "domain": "company_policy", "value": "40 days", "text": "Pimford College - deadline to withdraw from a course after the term starts: 40 days."}
+{"note_id": "H-F063-1", "fact_id": "F063", "entity": "Mardoford Regional Transit", "domain": "company_policy", "value": "125 minutes", "text": "Mardoford Regional Transit - transfer validity window: 125 minutes."}
+{"note_id": "H-F063-2", "fact_id": "F063", "entity": "Zelholt Regional Transit", "domain": "company_policy", "value": "130 minutes", "text": "Zelholt Regional Transit - transfer validity window: 130 minutes."}
+{"note_id": "H-F064-1", "fact_id": "F064", "entity": "Vexvale Marina", "domain": "company_policy", "value": "110 hours", "text": "Vexvale Marina - stay limit at the guest dock: 110 hours."}
+{"note_id": "H-F064-2", "fact_id": "F064", "entity": "Pimmere Marina", "domain": "company_policy", "value": "50 hours", "text": "Pimmere Marina - stay limit at the guest dock: 50 hours."}
+{"note_id": "H-F065-1", "fact_id": "F065", "entity": "Mardomoor Services", "domain": "company_policy", "value": "$25", "text": "Mardomoor Services - service reconnection fee: $25."}
+{"note_id": "H-F065-2", "fact_id": "F065", "entity": "Keshford Services", "domain": "company_policy", "value": "$30", "text": "Keshford Services - service reconnection fee: $30."}
+{"note_id": "H-F066-1", "fact_id": "F066", "entity": "Vexmoor Self Storage", "domain": "company_policy", "value": "$35", "text": "Vexmoor Self Storage - late fee on an overdue monthly payment: $35."}
+{"note_id": "H-F066-2", "fact_id": "F066", "entity": "Brincrest Self Storage", "domain": "company_policy", "value": "$60", "text": "Brincrest Self Storage - late fee on an overdue monthly payment: $60."}
+{"note_id": "H-F067-1", "fact_id": "F067", "entity": "Mardocrest Ski Lodge", "domain": "company_policy", "value": "3:30 pm", "text": "Mardocrest Ski Lodge - daily return time for rental equipment: 3:30 pm."}
+{"note_id": "H-F067-2", "fact_id": "F067", "entity": "Brinwick Ski Lodge", "domain": "company_policy", "value": "2:00 pm", "text": "Brinwick Ski Lodge - daily return time for rental equipment: 2:00 pm."}
+{"note_id": "H-F068-1", "fact_id": "F068", "entity": "Drossvale Pediatrics", "domain": "company_policy", "value": "90 minutes", "text": "Drossvale Pediatrics - target callback time for the nurse advice line: 90 minutes."}
+{"note_id": "H-F068-2", "fact_id": "F068", "entity": "Vexcrest Pediatrics", "domain": "company_policy", "value": "90 minutes", "text": "Vexcrest Pediatrics - target callback time for the nurse advice line: 90 minutes."}
+{"note_id": "H-F069-1", "fact_id": "F069", "entity": "Ulvmere Services", "domain": "company_policy", "value": "125 days", "text": "Ulvmere Services - holding period for unclaimed garments: 125 days."}
+{"note_id": "H-F069-2", "fact_id": "F069", "entity": "Pimcrest Services", "domain": "company_policy", "value": "120 days", "text": "Pimcrest Services - holding period for unclaimed garments: 120 days."}
+{"note_id": "H-F070-1", "fact_id": "F070", "entity": "Tovbrook Tennis Center", "domain": "company_policy", "value": "50 minutes", "text": "Tovbrook Tennis Center - length of a standard court reservation: 50 minutes."}
+{"note_id": "H-F070-2", "fact_id": "F070", "entity": "Pimmere Tennis Center", "domain": "company_policy", "value": "75 minutes", "text": "Pimmere Tennis Center - length of a standard court reservation: 75 minutes."}
+{"note_id": "H-F071-1", "fact_id": "F071", "entity": "Mardomere Campground", "domain": "company_policy", "value": "2:45 pm", "text": "Mardomere Campground - campsite check-in time: 2:45 pm."}
+{"note_id": "H-F071-2", "fact_id": "F071", "entity": "Drossvale Campground", "domain": "company_policy", "value": "1:00 pm", "text": "Drossvale Campground - campsite check-in time: 1:00 pm."}
+{"note_id": "H-F072-1", "fact_id": "F072", "entity": "Quormere Service", "domain": "company_policy", "value": "6:30 am", "text": "Quormere Service - drop-off cutoff for same-day wash and fold: 6:30 am."}
+{"note_id": "H-F072-2", "fact_id": "F072", "entity": "Quorwick Service", "domain": "company_policy", "value": "12:00 pm", "text": "Quorwick Service - drop-off cutoff for same-day wash and fold: 12:00 pm."}
+{"note_id": "H-F073-1", "fact_id": "F073", "entity": "Tovmoor Senior Living", "domain": "company_policy", "value": "10:00 pm", "text": "Tovmoor Senior Living - end of daily visiting hours: 10:00 pm."}
+{"note_id": "H-F073-2", "fact_id": "F073", "entity": "Vexcrest Senior Living", "domain": "company_policy", "value": "5:30 pm", "text": "Vexcrest Senior Living - end of daily visiting hours: 5:30 pm."}
+{"note_id": "H-F074-1", "fact_id": "F074", "entity": "Quormere Street Pizzeria", "domain": "company_policy", "value": "$20", "text": "Quormere Street Pizzeria - order total needed for free delivery: $20."}
+{"note_id": "H-F074-2", "fact_id": "F074", "entity": "Pimvale Street Pizzeria", "domain": "company_policy", "value": "$20", "text": "Pimvale Street Pizzeria - order total needed for free delivery: $20."}
+{"note_id": "H-F075-1", "fact_id": "F075", "entity": "Quorholt Services", "domain": "company_policy", "value": "55 hours", "text": "Quorholt Services - delay before scan results are released to the patient portal: 55 hours."}
+{"note_id": "H-F075-2", "fact_id": "F075", "entity": "Drosscrest Services", "domain": "company_policy", "value": "45 hours", "text": "Drosscrest Services - delay before scan results are released to the patient portal: 45 hours."}
+{"note_id": "H-F076-1", "fact_id": "F076", "entity": "Drossstead Cinemas", "domain": "company_policy", "value": "6:30 pm", "text": "Drossstead Cinemas - latest start time for matinee pricing: 6:30 pm."}
+{"note_id": "H-F076-2", "fact_id": "F076", "entity": "Ulvford Cinemas", "domain": "company_policy", "value": "2:45 pm", "text": "Ulvford Cinemas - latest start time for matinee pricing: 2:45 pm."}
+{"note_id": "H-F077-1", "fact_id": "F077", "entity": "Quorholt Cooking School", "domain": "company_policy", "value": "$60", "text": "Quorholt Cooking School - materials fee per class: $60."}
+{"note_id": "H-F077-2", "fact_id": "F077", "entity": "Drosswick Cooking School", "domain": "company_policy", "value": "$50", "text": "Drosswick Cooking School - materials fee per class: $50."}
+{"note_id": "H-F078-1", "fact_id": "F078", "entity": "Yarrley Golf Club", "domain": "company_policy", "value": "$100", "text": "Yarrley Golf Club - guest green fee: $100."}
+{"note_id": "H-F078-2", "fact_id": "F078", "entity": "Pimley Golf Club", "domain": "company_policy", "value": "$100", "text": "Pimley Golf Club - guest green fee: $100."}
+{"note_id": "H-F079-1", "fact_id": "F079", "entity": "Tovstead Center", "domain": "company_policy", "value": "225 days", "text": "Tovstead Center - expiration period for prepaid session packages: 225 days."}
+{"note_id": "H-F079-2", "fact_id": "F079", "entity": "Drossmoor Center", "domain": "company_policy", "value": "225 days", "text": "Drossmoor Center - expiration period for prepaid session packages: 225 days."}
+{"note_id": "H-F080-1", "fact_id": "F080", "entity": "Drosscrest Gas & Heating", "domain": "company_policy", "value": "$125", "text": "Drosscrest Gas & Heating - annual furnace inspection fee: $125."}
+{"note_id": "H-F080-2", "fact_id": "F080", "entity": "Mardomere Gas & Heating", "domain": "company_policy", "value": "$125", "text": "Mardomere Gas & Heating - annual furnace inspection fee: $125."}
+{"note_id": "H-F081-1", "fact_id": "F081", "entity": "Mardobrook Shelter", "domain": "company_policy", "value": "$100", "text": "Mardobrook Shelter - adoption fee for an adult cat: $100."}
+{"note_id": "H-F081-2", "fact_id": "F081", "entity": "Mardomere Shelter", "domain": "company_policy", "value": "$110", "text": "Mardomere Shelter - adoption fee for an adult cat: $110."}
+{"note_id": "H-F082-1", "fact_id": "F082", "entity": "Mardowick Self Storage", "domain": "company_policy", "value": "30 days", "text": "Mardowick Self Storage - grace period after missed rent before a unit is locked out: 30 days."}
+{"note_id": "H-F082-2", "fact_id": "F082", "entity": "Pimstead Self Storage", "domain": "company_policy", "value": "25 days", "text": "Pimstead Self Storage - grace period after missed rent before a unit is locked out: 25 days."}
+{"note_id": "H-F083-1", "fact_id": "F083", "entity": "Brinholt Co.", "domain": "company_policy", "value": "55 hours", "text": "Brinholt Co. - advance notice required for custom cake orders: 55 hours."}
+{"note_id": "H-F083-2", "fact_id": "F083", "entity": "Vexwick Co.", "domain": "company_policy", "value": "110 hours", "text": "Vexwick Co. - advance notice required for custom cake orders: 110 hours."}
+{"note_id": "H-F084-1", "fact_id": "F084", "entity": "Pimford Services", "domain": "company_policy", "value": "70 minutes", "text": "Pimford Services - vehicle check-in deadline before departure: 70 minutes."}
+{"note_id": "H-F084-2", "fact_id": "F084", "entity": "Tovholt Services", "domain": "company_policy", "value": "35 minutes", "text": "Tovholt Services - vehicle check-in deadline before departure: 35 minutes."}
+{"note_id": "H-F085-1", "fact_id": "F085", "entity": "Mardovale School District", "domain": "company_policy", "value": "10 days", "text": "Mardovale School District - deadline for returning field trip permission slips: 10 days."}
+{"note_id": "H-F085-2", "fact_id": "F085", "entity": "Ulvstead School District", "domain": "company_policy", "value": "25 days", "text": "Ulvstead School District - deadline for returning field trip permission slips: 25 days."}
+{"note_id": "H-F086-1", "fact_id": "F086", "entity": "Ulvbrook Aquatic Center", "domain": "company_policy", "value": "$8", "text": "Ulvbrook Aquatic Center - day-pass price for non-members: $8."}
+{"note_id": "H-F086-2", "fact_id": "F086", "entity": "Fenmoor Aquatic Center", "domain": "company_policy", "value": "$8", "text": "Fenmoor Aquatic Center - day-pass price for non-members: $8."}
+{"note_id": "H-F087-1", "fact_id": "F087", "entity": "Mardoholt Mutual Insurance", "domain": "company_policy", "value": "45 days", "text": "Mardoholt Mutual Insurance - grace period for a late premium payment: 45 days."}
+{"note_id": "H-F087-2", "fact_id": "F087", "entity": "Fenholt Mutual Insurance", "domain": "company_policy", "value": "20 days", "text": "Fenholt Mutual Insurance - grace period for a late premium payment: 20 days."}
+{"note_id": "H-F088-1", "fact_id": "F088", "entity": "Yarrmoor Services", "domain": "company_policy", "value": "$50", "text": "Yarrmoor Services - late pickup fee: $50."}
+{"note_id": "H-F088-2", "fact_id": "F088", "entity": "Brinwick Services", "domain": "company_policy", "value": "$40", "text": "Brinwick Services - late pickup fee: $40."}
+{"note_id": "H-F089-1", "fact_id": "F089", "entity": "Fenbrook Rental", "domain": "company_policy", "value": "$275", "text": "Fenbrook Rental - security deposit hold at pickup: $275."}
+{"note_id": "H-F089-2", "fact_id": "F089", "entity": "Fenvale Rental", "domain": "company_policy", "value": "$130", "text": "Fenvale Rental - security deposit hold at pickup: $130."}
+{"note_id": "H-F090-1", "fact_id": "F090", "entity": "Tovmere Authority", "domain": "company_policy", "value": "8:00 pm", "text": "Tovmere Authority - weekday end time for street meter enforcement: 8:00 pm."}
+{"note_id": "H-F090-2", "fact_id": "F090", "entity": "Vexcrest Authority", "domain": "company_policy", "value": "7:00 pm", "text": "Vexcrest Authority - weekday end time for street meter enforcement: 7:00 pm."}
+{"note_id": "H-F091-1", "fact_id": "F091", "entity": "Tovmoor Hardware", "domain": "company_policy", "value": "$40", "text": "Tovmoor Hardware - daily rental rate for a floor sander: $40."}
+{"note_id": "H-F091-2", "fact_id": "F091", "entity": "Pimford Hardware", "domain": "company_policy", "value": "$40", "text": "Pimford Hardware - daily rental rate for a floor sander: $40."}
+{"note_id": "H-F092-1", "fact_id": "F092", "entity": "Mardomere College", "domain": "company_policy", "value": "30 days", "text": "Mardomere College - full-refund drop deadline after the term starts: 30 days."}
+{"note_id": "H-F092-2", "fact_id": "F092", "entity": "Tovvale College", "domain": "company_policy", "value": "30 days", "text": "Tovvale College - full-refund drop deadline after the term starts: 30 days."}
+{"note_id": "H-F093-1", "fact_id": "F093", "entity": "Ulvstead Savings Bank", "domain": "company_policy", "value": "$35", "text": "Ulvstead Savings Bank - annual rental fee for a small safe deposit box: $35."}
+{"note_id": "H-F093-2", "fact_id": "F093", "entity": "Fenley Savings Bank", "domain": "company_policy", "value": "$40", "text": "Fenley Savings Bank - annual rental fee for a small safe deposit box: $40."}
+{"note_id": "H-F094-1", "fact_id": "F094", "entity": "Thandiwe Quoritch", "domain": "user_preference", "value": "$40", "text": "Thandiwe Quoritch - monthly budget for streaming subscriptions: $40."}
+{"note_id": "H-F094-2", "fact_id": "F094", "entity": "Evander Brinari", "domain": "user_preference", "value": "$70", "text": "Evander Brinari - monthly budget for streaming subscriptions: $70."}
+{"note_id": "H-F095-1", "fact_id": "F095", "entity": "Lavinia Pimimo", "domain": "user_preference", "value": "8:30 pm", "text": "Lavinia Pimimo - target bedtime on work nights: 8:30 pm."}
+{"note_id": "H-F095-2", "fact_id": "F095", "entity": "Farida Vexari", "domain": "user_preference", "value": "8:00 pm", "text": "Farida Vexari - target bedtime on work nights: 8:00 pm."}
+{"note_id": "H-F096-1", "fact_id": "F096", "entity": "Ottavia Vexeck", "domain": "user_preference", "value": "1600 milliliters", "text": "Ottavia Vexeck - daily water intake goal: 1600 milliliters."}
+{"note_id": "H-F096-2", "fact_id": "F096", "entity": "Obadiah Drosstrom", "domain": "user_preference", "value": "2750 milliliters", "text": "Obadiah Drosstrom - daily water intake goal: 2750 milliliters."}
+{"note_id": "H-F097-1", "fact_id": "F097", "entity": "Vesna Fenholm", "domain": "user_preference", "value": "$160", "text": "Vesna Fenholm - spending limit per concert ticket: $160."}
+{"note_id": "H-F097-2", "fact_id": "F097", "entity": "Edmund Quorovic", "domain": "user_preference", "value": "$175", "text": "Edmund Quorovic - spending limit per concert ticket: $175."}
+{"note_id": "H-F098-1", "fact_id": "F098", "entity": "Ilse Brinstrom", "domain": "user_preference", "value": "12 minutes", "text": "Ilse Brinstrom - daily meditation time: 12 minutes."}
+{"note_id": "H-F098-2", "fact_id": "F098", "entity": "Vesna Fenholm", "domain": "user_preference", "value": "15 minutes", "text": "Vesna Fenholm - daily meditation time: 15 minutes."}
+{"note_id": "H-F099-1", "fact_id": "F099", "entity": "Dagny Fenley", "domain": "user_preference", "value": "60 kilometers", "text": "Dagny Fenley - weekly cycling distance goal: 60 kilometers."}
+{"note_id": "H-F099-2", "fact_id": "F099", "entity": "Teodor Drosseck", "domain": "user_preference", "value": "60 kilometers", "text": "Teodor Drosseck - weekly cycling distance goal: 60 kilometers."}
+{"note_id": "H-F100-1", "fact_id": "F100", "entity": "Henrietta Ulvley", "domain": "user_preference", "value": "$55", "text": "Henrietta Ulvley - monthly budget for birthday gifts: $55."}
+{"note_id": "H-F100-2", "fact_id": "F100", "entity": "Rhodri Mardoani", "domain": "user_preference", "value": "$30", "text": "Rhodri Mardoani - monthly budget for birthday gifts: $30."}
+{"note_id": "H-F101-1", "fact_id": "F101", "entity": "Callum Keshovic", "domain": "user_preference", "value": "50%", "text": "Callum Keshovic - phone ringer volume setting: 50%."}
+{"note_id": "H-F101-2", "fact_id": "F101", "entity": "Leocadia Pimari", "domain": "user_preference", "value": "25%", "text": "Leocadia Pimari - phone ringer volume setting: 25%."}
+{"note_id": "H-F102-1", "fact_id": "F102", "entity": "Isidore Tovardi", "domain": "user_preference", "value": "1:30 pm", "text": "Isidore Tovardi - preferred start time for lunch meetings: 1:30 pm."}
+{"note_id": "H-F102-2", "fact_id": "F102", "entity": "Dagny Fenley", "domain": "user_preference", "value": "3:30 pm", "text": "Dagny Fenley - preferred start time for lunch meetings: 3:30 pm."}
+{"note_id": "H-F103-1", "fact_id": "F103", "entity": "Clementine Yarrberg", "domain": "user_preference", "value": "$200", "text": "Clementine Yarrberg - monthly rideshare budget: $200."}
+{"note_id": "H-F103-2", "fact_id": "F103", "entity": "Gideon Brinard", "domain": "user_preference", "value": "$225", "text": "Gideon Brinard - monthly rideshare budget: $225."}
+{"note_id": "H-F104-1", "fact_id": "F104", "entity": "Ayumi Ulvero", "domain": "user_preference", "value": "14000 steps", "text": "Ayumi Ulvero - daily step goal: 14000 steps."}
+{"note_id": "H-F104-2", "fact_id": "F104", "entity": "Ilona Quorimo", "domain": "user_preference", "value": "7000 steps", "text": "Ilona Quorimo - daily step goal: 7000 steps."}
+{"note_id": "H-F105-1", "fact_id": "F105", "entity": "Signe Yarrero", "domain": "user_preference", "value": "23 minutes", "text": "Signe Yarrero - preferred length of one-on-one meetings: 23 minutes."}
+{"note_id": "H-F105-2", "fact_id": "F105", "entity": "Idris Tovenko", "domain": "user_preference", "value": "23 minutes", "text": "Idris Tovenko - preferred length of one-on-one meetings: 23 minutes."}
+{"note_id": "H-F106-1", "fact_id": "F106", "entity": "Joaquin Keshenko", "domain": "user_preference", "value": "$275", "text": "Joaquin Keshenko - monthly clothing budget: $275."}
+{"note_id": "H-F106-2", "fact_id": "F106", "entity": "Ottavia Vexeck", "domain": "user_preference", "value": "$300", "text": "Ottavia Vexeck - monthly clothing budget: $300."}
+{"note_id": "H-F107-1", "fact_id": "F107", "entity": "Leocadia Pimari", "domain": "user_preference", "value": "30%", "text": "Leocadia Pimari - standard restaurant tip: 30%."}
+{"note_id": "H-F107-2", "fact_id": "F107", "entity": "Evander Brinari", "domain": "user_preference", "value": "30%", "text": "Evander Brinari - standard restaurant tip: 30%."}
+{"note_id": "H-F108-1", "fact_id": "F108", "entity": "Ingrid Mardoasz", "domain": "user_preference", "value": "75 minutes", "text": "Ingrid Mardoasz - daily piano practice time: 75 minutes."}
+{"note_id": "H-F108-2", "fact_id": "F108", "entity": "Ezio Vexani", "domain": "user_preference", "value": "75 minutes", "text": "Ezio Vexani - daily piano practice time: 75 minutes."}
+{"note_id": "H-F109-1", "fact_id": "F109", "entity": "Lucien Mardostrom", "domain": "user_preference", "value": "$40", "text": "Lucien Mardostrom - hourly rate she will pay a babysitter: $40."}
+{"note_id": "H-F109-2", "fact_id": "F109", "entity": "Brigitte Pimholm", "domain": "user_preference", "value": "$35", "text": "Brigitte Pimholm - hourly rate she will pay a babysitter: $35."}
+{"note_id": "H-F110-1", "fact_id": "F110", "entity": "Farida Vexari", "domain": "user_preference", "value": "70 minutes", "text": "Farida Vexari - time to arrive at the airport before a domestic flight: 70 minutes."}
+{"note_id": "H-F110-2", "fact_id": "F110", "entity": "Henrike Ulvari", "domain": "user_preference", "value": "125 minutes", "text": "Henrike Ulvari - time to arrive at the airport before a domestic flight: 125 minutes."}
+{"note_id": "H-F111-1", "fact_id": "F111", "entity": "Isidore Tovardi", "domain": "user_preference", "value": "$2000", "text": "Isidore Tovardi - annual vacation budget: $2000."}
+{"note_id": "H-F111-2", "fact_id": "F111", "entity": "Lucien Mardostrom", "domain": "user_preference", "value": "$2000", "text": "Lucien Mardostrom - annual vacation budget: $2000."}
+{"note_id": "H-F112-1", "fact_id": "F112", "entity": "Ilona Quorimo", "domain": "user_preference", "value": "35 minutes", "text": "Ilona Quorimo - workout session length: 35 minutes."}
+{"note_id": "H-F112-2", "fact_id": "F112", "entity": "Dorothea Quorollo", "domain": "user_preference", "value": "35 minutes", "text": "Dorothea Quorollo - workout session length: 35 minutes."}
+{"note_id": "H-F113-1", "fact_id": "F113", "entity": "Isidore Tovardi", "domain": "user_preference", "value": "8:30 am", "text": "Isidore Tovardi - preferred time for weekend brunch reservations: 8:30 am."}
+{"note_id": "H-F113-2", "fact_id": "F113", "entity": "Callum Keshovic", "domain": "user_preference", "value": "9:00 am", "text": "Callum Keshovic - preferred time for weekend brunch reservations: 9:00 am."}
+{"note_id": "H-F114-1", "fact_id": "F114", "entity": "Clementine Yarrberg", "domain": "user_preference", "value": "$800", "text": "Clementine Yarrberg - monthly savings target: $800."}
+{"note_id": "H-F114-2", "fact_id": "F114", "entity": "Magnus Brinenko", "domain": "user_preference", "value": "$700", "text": "Magnus Brinenko - monthly savings target: $700."}
+{"note_id": "H-F115-1", "fact_id": "F115", "entity": "Barnaby Tovasz", "domain": "user_preference", "value": "40%", "text": "Barnaby Tovasz - laptop screen brightness setting: 40%."}
+{"note_id": "H-F115-2", "fact_id": "F115", "entity": "Kofi Yarreck", "domain": "user_preference", "value": "90%", "text": "Kofi Yarreck - laptop screen brightness setting: 90%."}
+{"note_id": "H-F116-1", "fact_id": "F116", "entity": "Dagny Fenley", "domain": "user_preference", "value": "20 minutes", "text": "Dagny Fenley - acceptable wait for a restaurant table: 20 minutes."}
+{"note_id": "H-F116-2", "fact_id": "F116", "entity": "Marisa Tovovic", "domain": "user_preference", "value": "40 minutes", "text": "Marisa Tovovic - acceptable wait for a restaurant table: 40 minutes."}
+{"note_id": "H-F117-1", "fact_id": "F117", "entity": "Alaric Yarrley", "domain": "user_preference", "value": "$25", "text": "Alaric Yarrley - weekly allowance for their son: $25."}
+{"note_id": "H-F117-2", "fact_id": "F117", "entity": "Signe Yarrero", "domain": "user_preference", "value": "$25", "text": "Signe Yarrero - weekly allowance for their son: $25."}
+{"note_id": "H-F118-1", "fact_id": "F118", "entity": "Ayumi Ulvero", "domain": "user_preference", "value": "$60", "text": "Ayumi Ulvero - monthly charitable donation: $60."}
+{"note_id": "H-F118-2", "fact_id": "F118", "entity": "Tobiah Fensworth", "domain": "user_preference", "value": "$65", "text": "Tobiah Fensworth - monthly charitable donation: $65."}
+{"note_id": "H-F119-1", "fact_id": "F119", "entity": "Perpetua Keshani", "domain": "user_preference", "value": "5:45 pm", "text": "Perpetua Keshani - weeknight family dinner time: 5:45 pm."}
+{"note_id": "H-F119-2", "fact_id": "F119", "entity": "Desmond Mardoeck", "domain": "user_preference", "value": "4:00 pm", "text": "Desmond Mardoeck - weeknight family dinner time: 4:00 pm."}
+{"note_id": "H-F120-1", "fact_id": "F120", "entity": "Henrike Ulvari", "domain": "user_preference", "value": "$2000", "text": "Henrike Ulvari - budget for a new laptop: $2000."}
+{"note_id": "H-F120-2", "fact_id": "F120", "entity": "Henrietta Ulvley", "domain": "user_preference", "value": "$2000", "text": "Henrietta Ulvley - budget for a new laptop: $2000."}
+{"note_id": "H-F121-1", "fact_id": "F121", "entity": "Ottavia Vexeck", "domain": "user_preference", "value": "1500 milliliters", "text": "Ottavia Vexeck - daily water intake goal: 1500 milliliters."}
+{"note_id": "H-F121-2", "fact_id": "F121", "entity": "Ezio Vexani", "domain": "user_preference", "value": "1500 milliliters", "text": "Ezio Vexani - daily water intake goal: 1500 milliliters."}
+{"note_id": "H-F122-1", "fact_id": "F122", "entity": "Nikolai Drossasz", "domain": "user_preference", "value": "$750", "text": "Nikolai Drossasz - automatic monthly transfer to savings: $750."}
+{"note_id": "H-F122-2", "fact_id": "F122", "entity": "Brigitte Pimholm", "domain": "user_preference", "value": "$375", "text": "Brigitte Pimholm - automatic monthly transfer to savings: $375."}
+{"note_id": "H-F123-1", "fact_id": "F123", "entity": "Noor Zelenby", "domain": "user_preference", "value": "3:00 pm", "text": "Noor Zelenby - preferred lunch break start time: 3:00 pm."}
+{"note_id": "H-F123-2", "fact_id": "F123", "entity": "Kofi Yarreck", "domain": "user_preference", "value": "1:30 pm", "text": "Kofi Yarreck - preferred lunch break start time: 1:30 pm."}
+{"note_id": "H-F124-1", "fact_id": "F124", "entity": "Linnea Zelovic", "domain": "user_preference", "value": "60 kilometers", "text": "Linnea Zelovic - weekly cycling distance goal: 60 kilometers."}
+{"note_id": "H-F124-2", "fact_id": "F124", "entity": "Joaquin Keshenko", "domain": "user_preference", "value": "110 kilometers", "text": "Joaquin Keshenko - weekly cycling distance goal: 110 kilometers."}
+{"note_id": "H-F125-1", "fact_id": "F125", "entity": "Barnaby Tovasz", "domain": "user_preference", "value": "$125", "text": "Barnaby Tovasz - budget for their sister's birthday gift: $125."}
+{"note_id": "H-F125-2", "fact_id": "F125", "entity": "Lavinia Pimimo", "domain": "user_preference", "value": "$110", "text": "Lavinia Pimimo - budget for their sister's birthday gift: $110."}
+{"note_id": "H-F126-1", "fact_id": "F126", "entity": "Mireille Quorley", "domain": "user_preference", "value": "28 minutes", "text": "Mireille Quorley - preferred meditation session length: 28 minutes."}
+{"note_id": "H-F126-2", "fact_id": "F126", "entity": "Dorothea Quorollo", "domain": "user_preference", "value": "60 minutes", "text": "Dorothea Quorollo - preferred meditation session length: 60 minutes."}
+{"note_id": "H-F127-1", "fact_id": "F127", "entity": "Perpetua Keshani", "domain": "user_preference", "value": "30 minutes", "text": "Perpetua Keshani - preferred workout length: 30 minutes."}
+{"note_id": "H-F127-2", "fact_id": "F127", "entity": "Callum Keshovic", "domain": "user_preference", "value": "25 minutes", "text": "Callum Keshovic - preferred workout length: 25 minutes."}
+{"note_id": "H-F128-1", "fact_id": "F128", "entity": "Kofi Yarreck", "domain": "user_preference", "value": "$55", "text": "Kofi Yarreck - weekly allowance for their teenage son: $55."}
+{"note_id": "H-F128-2", "fact_id": "F128", "entity": "Leilani Zelholm", "domain": "user_preference", "value": "$55", "text": "Leilani Zelholm - weekly allowance for their teenage son: $55."}
+{"note_id": "H-F129-1", "fact_id": "F129", "entity": "Dorothea Quorollo", "domain": "user_preference", "value": "5:00 am", "text": "Dorothea Quorollo - time he wants their daily agenda emailed: 5:00 am."}
+{"note_id": "H-F129-2", "fact_id": "F129", "entity": "Ilse Brinstrom", "domain": "user_preference", "value": "6:30 am", "text": "Ilse Brinstrom - time he wants their daily agenda emailed: 6:30 am."}
+{"note_id": "H-F130-1", "fact_id": "F130", "entity": "Teodor Drosseck", "domain": "user_preference", "value": "55 miles", "text": "Teodor Drosseck - weekend bike ride distance: 55 miles."}
+{"note_id": "H-F130-2", "fact_id": "F130", "entity": "Linnea Zelovic", "domain": "user_preference", "value": "25 miles", "text": "Linnea Zelovic - weekend bike ride distance: 25 miles."}
+{"note_id": "H-F131-1", "fact_id": "F131", "entity": "Linnea Zelovic", "domain": "user_preference", "value": "$80", "text": "Linnea Zelovic - monthly streaming subscription budget: $80."}
+{"note_id": "H-F131-2", "fact_id": "F131", "entity": "Ottavia Vexeck", "domain": "user_preference", "value": "$45", "text": "Ottavia Vexeck - monthly streaming subscription budget: $45."}
+{"note_id": "H-F132-1", "fact_id": "F132", "entity": "Brigitte Pimholm", "domain": "user_preference", "value": "7:00 pm", "text": "Brigitte Pimholm - preferred start time for their evening run: 7:00 pm."}
+{"note_id": "H-F132-2", "fact_id": "F132", "entity": "Desmond Mardoeck", "domain": "user_preference", "value": "7:15 pm", "text": "Desmond Mardoeck - preferred start time for their evening run: 7:15 pm."}
+{"note_id": "H-F133-1", "fact_id": "F133", "entity": "Ilse Brinstrom", "domain": "user_preference", "value": "$125", "text": "Ilse Brinstrom - weekly contribution to their daughter's college fund: $125."}
+{"note_id": "H-F133-2", "fact_id": "F133", "entity": "Barnaby Tovasz", "domain": "user_preference", "value": "$140", "text": "Barnaby Tovasz - weekly contribution to their daughter's college fund: $140."}
+{"note_id": "H-F134-1", "fact_id": "F134", "entity": "Leander Pimardi", "domain": "user_preference", "value": "1500 calories", "text": "Leander Pimardi - daily calorie target: 1500 calories."}
+{"note_id": "H-F134-2", "fact_id": "F134", "entity": "Linnea Zelovic", "domain": "user_preference", "value": "1250 calories", "text": "Linnea Zelovic - daily calorie target: 1250 calories."}
+{"note_id": "H-F135-1", "fact_id": "F135", "entity": "Lucien Mardostrom", "domain": "user_preference", "value": "40 hours", "text": "Lucien Mardostrom - notice he wants before a meeting is scheduled: 40 hours."}
+{"note_id": "H-F135-2", "fact_id": "F135", "entity": "Lavinia Pimimo", "domain": "user_preference", "value": "65 hours", "text": "Lavinia Pimimo - notice he wants before a meeting is scheduled: 65 hours."}
+{"note_id": "H-F136-1", "fact_id": "F136", "entity": "Bastien Brinovic", "domain": "user_preference", "value": "20 minutes", "text": "Bastien Brinovic - nightly reading time before bed: 20 minutes."}
+{"note_id": "H-F136-2", "fact_id": "F136", "entity": "Anselm Vexenko", "domain": "user_preference", "value": "20 minutes", "text": "Anselm Vexenko - nightly reading time before bed: 20 minutes."}
+{"note_id": "H-F137-1", "fact_id": "F137", "entity": "Beatrix Keshuda", "domain": "user_preference", "value": "35 gigabytes", "text": "Beatrix Keshuda - monthly mobile data plan size: 35 gigabytes."}
+{"note_id": "H-F137-2", "fact_id": "F137", "entity": "Anselm Vexenko", "domain": "user_preference", "value": "35 gigabytes", "text": "Anselm Vexenko - monthly mobile data plan size: 35 gigabytes."}
+{"note_id": "H-F138-1", "fact_id": "F138", "entity": "Farida Vexari", "domain": "user_preference", "value": "90 minutes", "text": "Farida Vexari - preferred dog walk length: 90 minutes."}
+{"note_id": "H-F138-2", "fact_id": "F138", "entity": "Ignatius Mardoley", "domain": "user_preference", "value": "40 minutes", "text": "Ignatius Mardoley - preferred dog walk length: 40 minutes."}
+{"note_id": "H-F139-1", "fact_id": "F139", "entity": "Seraphina Zelani", "domain": "user_preference", "value": "$110", "text": "Seraphina Zelani - monthly charitable donation: $110."}
+{"note_id": "H-F139-2", "fact_id": "F139", "entity": "Magnus Brinenko", "domain": "user_preference", "value": "$225", "text": "Magnus Brinenko - monthly charitable donation: $225."}
+{"note_id": "H-F140-1", "fact_id": "F140", "entity": "Soren Yarrard", "domain": "user_preference", "value": "90 minutes", "text": "Soren Yarrard - weekly language practice goal: 90 minutes."}
+{"note_id": "H-F140-2", "fact_id": "F140", "entity": "Idris Tovenko", "domain": "user_preference", "value": "90 minutes", "text": "Idris Tovenko - weekly language practice goal: 90 minutes."}
+{"note_id": "H-F141-1", "fact_id": "F141", "entity": "Tomiko Keshholm", "domain": "user_preference", "value": "6:30 pm", "text": "Tomiko Keshholm - preferred time to leave the office on Fridays: 6:30 pm."}
+{"note_id": "H-F141-2", "fact_id": "F141", "entity": "Leocadia Pimari", "domain": "user_preference", "value": "6:00 pm", "text": "Leocadia Pimari - preferred time to leave the office on Fridays: 6:00 pm."}
+{"note_id": "H-F142-1", "fact_id": "F142", "entity": "Teodor Drosseck", "domain": "user_preference", "value": "$50", "text": "Teodor Drosseck - per-person budget for team dinners: $50."}
+{"note_id": "H-F142-2", "fact_id": "F142", "entity": "Mikkel Ulvard", "domain": "user_preference", "value": "$45", "text": "Mikkel Ulvard - per-person budget for team dinners: $45."}
+{"note_id": "H-F143-1", "fact_id": "F143", "entity": "Lavinia Pimimo", "domain": "user_preference", "value": "30%", "text": "Lavinia Pimimo - preferred laptop screen brightness: 30%."}
+{"note_id": "H-F143-2", "fact_id": "F143", "entity": "Ilse Brinstrom", "domain": "user_preference", "value": "30%", "text": "Ilse Brinstrom - preferred laptop screen brightness: 30%."}
+{"note_id": "H-F144-1", "fact_id": "F144", "entity": "Ilse Brinstrom", "domain": "user_preference", "value": "$60", "text": "Ilse Brinstrom - weekly coffee shop budget: $60."}
+{"note_id": "H-F144-2", "fact_id": "F144", "entity": "Dagny Fenley", "domain": "user_preference", "value": "$60", "text": "Dagny Fenley - weekly coffee shop budget: $60."}
+{"note_id": "H-F145-1", "fact_id": "F145", "entity": "Tomiko Keshholm", "domain": "user_preference", "value": "8 sessions", "text": "Tomiko Keshholm - fitness classes he books per month: 8 sessions."}
+{"note_id": "H-F145-2", "fact_id": "F145", "entity": "Leilani Zelholm", "domain": "user_preference", "value": "20 sessions", "text": "Leilani Zelholm - fitness classes he books per month: 20 sessions."}
+{"note_id": "H-F146-1", "fact_id": "F146", "entity": "Ayumi Ulvero", "domain": "user_preference", "value": "$140", "text": "Ayumi Ulvero - monthly hair salon budget: $140."}
+{"note_id": "H-F146-2", "fact_id": "F146", "entity": "Ilse Brinstrom", "domain": "user_preference", "value": "$125", "text": "Ilse Brinstrom - monthly hair salon budget: $125."}
+{"note_id": "H-F147-1", "fact_id": "F147", "entity": "Thandiwe Quoritch", "domain": "user_preference", "value": "70 minutes", "text": "Thandiwe Quoritch - how early he arrives at the airport before a domestic flight: 70 minutes."}
+{"note_id": "H-F147-2", "fact_id": "F147", "entity": "Evander Brinari", "domain": "user_preference", "value": "125 minutes", "text": "Evander Brinari - how early he arrives at the airport before a domestic flight: 125 minutes."}
+{"note_id": "H-F148-1", "fact_id": "F148", "entity": "Drossano L51", "domain": "product_spec", "value": "5500 milliliters", "text": "Drossano L51 - humidifier water tank capacity: 5500 milliliters."}
+{"note_id": "H-F148-2", "fact_id": "F148", "entity": "Keshent TK92", "domain": "product_spec", "value": "2750 milliliters", "text": "Keshent TK92 - humidifier water tank capacity: 2750 milliliters."}
+{"note_id": "H-F149-1", "fact_id": "F149", "entity": "Zelumo MD-144", "domain": "product_spec", "value": "1200 lumens", "text": "Zelumo MD-144 - bike headlight brightness: 1200 lumens."}
+{"note_id": "H-F149-2", "fact_id": "F149", "entity": "Yarron X-205", "domain": "product_spec", "value": "600 lumens", "text": "Yarron X-205 - bike headlight brightness: 600 lumens."}
+{"note_id": "H-F150-1", "fact_id": "F150", "entity": "Tovumo V-2", "domain": "product_spec", "value": "14000 milliamp-hours", "text": "Tovumo V-2 - power bank capacity: 14000 milliamp-hours."}
+{"note_id": "H-F150-2", "fact_id": "F150", "entity": "Mardoux P-70", "domain": "product_spec", "value": "31000 milliamp-hours", "text": "Mardoux P-70 - power bank capacity: 31000 milliamp-hours."}
+{"note_id": "H-F151-1", "fact_id": "F151", "entity": "Ulvika A79", "domain": "product_spec", "value": "75 minutes", "text": "Ulvika A79 - robot vacuum runtime per charge: 75 minutes."}
+{"note_id": "H-F151-2", "fact_id": "F151", "entity": "Vexova W-4", "domain": "product_spec", "value": "175 minutes", "text": "Vexova W-4 - robot vacuum runtime per charge: 175 minutes."}
+{"note_id": "H-F152-1", "fact_id": "F152", "entity": "Zelent GC4", "domain": "product_spec", "value": "20%", "text": "Zelent GC4 - treadmill incline range top setting: 20%."}
+{"note_id": "H-F152-2", "fact_id": "F152", "entity": "Vexia L2", "domain": "product_spec", "value": "20%", "text": "Vexia L2 - treadmill incline range top setting: 20%."}
+{"note_id": "H-F153-1", "fact_id": "F153", "entity": "Vexida ZN177", "domain": "product_spec", "value": "35 miles", "text": "Vexida ZN177 - range per charge: 35 miles."}
+{"note_id": "H-F153-2", "fact_id": "F153", "entity": "Mardotra DJ15", "domain": "product_spec", "value": "90 miles", "text": "Mardotra DJ15 - range per charge: 90 miles."}
+{"note_id": "H-F154-1", "fact_id": "F154", "entity": "Pimumo H3", "domain": "product_spec", "value": "2500 milliliters", "text": "Pimumo H3 - electric kettle capacity: 2500 milliliters."}
+{"note_id": "H-F154-2", "fact_id": "F154", "entity": "Yarrora V2", "domain": "product_spec", "value": "2500 milliliters", "text": "Yarrora V2 - electric kettle capacity: 2500 milliliters."}
+{"note_id": "H-F155-1", "fact_id": "F155", "entity": "Ulvika A79", "domain": "product_spec", "value": "30 hours", "text": "Ulvika A79 - wireless gaming headset battery life: 30 hours."}
+{"note_id": "H-F155-2", "fact_id": "F155", "entity": "Ulvtra D55", "domain": "product_spec", "value": "60 hours", "text": "Ulvtra D55 - wireless gaming headset battery life: 60 hours."}
+{"note_id": "H-F156-1", "fact_id": "F156", "entity": "Pimida MK-58", "domain": "product_spec", "value": "50 decibels", "text": "Pimida MK-58 - fan noise level: 50 decibels."}
+{"note_id": "H-F156-2", "fact_id": "F156", "entity": "Tovova F-59", "domain": "product_spec", "value": "50 decibels", "text": "Tovova F-59 - fan noise level: 50 decibels."}
+{"note_id": "H-F157-1", "fact_id": "F157", "entity": "Drossex CM74", "domain": "product_spec", "value": "9 kilograms", "text": "Drossex CM74 - stroller weight: 9 kilograms."}
+{"note_id": "H-F157-2", "fact_id": "F157", "entity": "Pimumo H3", "domain": "product_spec", "value": "10 kilograms", "text": "Pimumo H3 - stroller weight: 10 kilograms."}
+{"note_id": "H-F158-1", "fact_id": "F158", "entity": "Vexia L2", "domain": "product_spec", "value": "25 seconds", "text": "Vexia L2 - cloud clip length per motion event: 25 seconds."}
+{"note_id": "H-F158-2", "fact_id": "F158", "entity": "Fenika S65", "domain": "product_spec", "value": "20 seconds", "text": "Fenika S65 - cloud clip length per motion event: 20 seconds."}
+{"note_id": "H-F159-1", "fact_id": "F159", "entity": "Zelex A-645", "domain": "product_spec", "value": "375 watts", "text": "Zelex A-645 - motor power: 375 watts."}
+{"note_id": "H-F159-2", "fact_id": "F159", "entity": "Quorumo X97", "domain": "product_spec", "value": "300 watts", "text": "Quorumo X97 - motor power: 300 watts."}
+{"note_id": "H-F160-1", "fact_id": "F160", "entity": "Yarrix W72", "domain": "product_spec", "value": "2750 grams", "text": "Yarrix W72 - tent packed weight: 2750 grams."}
+{"note_id": "H-F160-2", "fact_id": "F160", "entity": "Drossano L51", "domain": "product_spec", "value": "1500 grams", "text": "Drossano L51 - tent packed weight: 1500 grams."}
+{"note_id": "H-F161-1", "fact_id": "F161", "entity": "Quorero A8", "domain": "product_spec", "value": "550 degrees", "text": "Quorero A8 - air fryer maximum cooking temperature: 550 degrees."}
+{"note_id": "H-F161-2", "fact_id": "F161", "entity": "Brineon H-70", "domain": "product_spec", "value": "550 degrees", "text": "Brineon H-70 - air fryer maximum cooking temperature: 550 degrees."}
+{"note_id": "H-F162-1", "fact_id": "F162", "entity": "Brineon H-70", "domain": "product_spec", "value": "110 minutes", "text": "Brineon H-70 - robot vacuum runtime per charge: 110 minutes."}
+{"note_id": "H-F162-2", "fact_id": "F162", "entity": "Ulvora P-4", "domain": "product_spec", "value": "120 minutes", "text": "Ulvora P-4 - robot vacuum runtime per charge: 120 minutes."}
+{"note_id": "H-F163-1", "fact_id": "F163", "entity": "Yarrix W72", "domain": "product_spec", "value": "800 watts", "text": "Yarrix W72 - stand mixer motor power: 800 watts."}
+{"note_id": "H-F163-2", "fact_id": "F163", "entity": "Mardoux P-70", "domain": "product_spec", "value": "375 watts", "text": "Mardoux P-70 - stand mixer motor power: 375 watts."}
+{"note_id": "H-F164-1", "fact_id": "F164", "entity": "Fenero AT3", "domain": "product_spec", "value": "150 kilometers per hour", "text": "Fenero AT3 - leaf blower air speed: 150 kilometers per hour."}
+{"note_id": "H-F164-2", "fact_id": "F164", "entity": "Drossano L51", "domain": "product_spec", "value": "350 kilometers per hour", "text": "Drossano L51 - leaf blower air speed: 350 kilometers per hour."}
+{"note_id": "H-F165-1", "fact_id": "F165", "entity": "Quorumo X97", "domain": "product_spec", "value": "1250 grams", "text": "Quorumo X97 - tent packed weight: 1250 grams."}
+{"note_id": "H-F165-2", "fact_id": "F165", "entity": "Keshika T-4", "domain": "product_spec", "value": "3000 grams", "text": "Keshika T-4 - tent packed weight: 3000 grams."}
+{"note_id": "H-F166-1", "fact_id": "F166", "entity": "Pimon S-9", "domain": "product_spec", "value": "60 kilometers", "text": "Pimon S-9 - e-bike assisted range per charge: 60 kilometers."}
+{"note_id": "H-F166-2", "fact_id": "F166", "entity": "Mardoux P-70", "domain": "product_spec", "value": "55 kilometers", "text": "Mardoux P-70 - e-bike assisted range per charge: 55 kilometers."}
+{"note_id": "H-F167-1", "fact_id": "F167", "entity": "Zelumo MD-144", "domain": "product_spec", "value": "175 pounds", "text": "Zelumo MD-144 - office chair weight capacity: 175 pounds."}
+{"note_id": "H-F167-2", "fact_id": "F167", "entity": "Drossumo V-7", "domain": "product_spec", "value": "175 pounds", "text": "Drossumo V-7 - office chair weight capacity: 175 pounds."}
+{"note_id": "H-F168-1", "fact_id": "F168", "entity": "Mardoix P-160", "domain": "product_spec", "value": "50 watts", "text": "Mardoix P-160 - digital piano speaker output: 50 watts."}
+{"note_id": "H-F168-2", "fact_id": "F168", "entity": "Ulvyn M3", "domain": "product_spec", "value": "50 watts", "text": "Ulvyn M3 - digital piano speaker output: 50 watts."}
+{"note_id": "H-F169-1", "fact_id": "F169", "entity": "Vexova W-4", "domain": "product_spec", "value": "10 months", "text": "Vexova W-4 - kettle warranty length: 10 months."}
+{"note_id": "H-F169-2", "fact_id": "F169", "entity": "Fenero AT3", "domain": "product_spec", "value": "8 months", "text": "Fenero AT3 - kettle warranty length: 8 months."}
+{"note_id": "H-F170-1", "fact_id": "F170", "entity": "Yarrora V2", "domain": "product_spec", "value": "1100 milliliters", "text": "Yarrora V2 - blender container capacity: 1100 milliliters."}
+{"note_id": "H-F170-2", "fact_id": "F170", "entity": "Zelumo MD-144", "domain": "product_spec", "value": "900 milliliters", "text": "Zelumo MD-144 - blender container capacity: 900 milliliters."}
+{"note_id": "H-F171-1", "fact_id": "F171", "entity": "Fenero AT3", "domain": "product_spec", "value": "20 liters", "text": "Fenero AT3 - dehumidifier daily moisture removal: 20 liters."}
+{"note_id": "H-F171-2", "fact_id": "F171", "entity": "Fenika S65", "domain": "product_spec", "value": "20 liters", "text": "Fenika S65 - dehumidifier daily moisture removal: 20 liters."}
+{"note_id": "H-F172-1", "fact_id": "F172", "entity": "Mardotra DJ15", "domain": "product_spec", "value": "700 grams", "text": "Mardotra DJ15 - hiking boot weight per pair: 700 grams."}
+{"note_id": "H-F172-2", "fact_id": "F172", "entity": "Zelano W897", "domain": "product_spec", "value": "800 grams", "text": "Zelano W897 - hiking boot weight per pair: 800 grams."}
+{"note_id": "H-F173-1", "fact_id": "F173", "entity": "Vexumo E3", "domain": "product_spec", "value": "325 meters", "text": "Vexumo E3 - fishing reel line capacity: 325 meters."}
+{"note_id": "H-F173-2", "fact_id": "F173", "entity": "Quorida E6", "domain": "product_spec", "value": "300 meters", "text": "Quorida E6 - fishing reel line capacity: 300 meters."}
+{"note_id": "H-F174-1", "fact_id": "F174", "entity": "Drossex CM74", "domain": "product_spec", "value": "22 kilometers per hour", "text": "Drossex CM74 - remote-control car top speed: 22 kilometers per hour."}
+{"note_id": "H-F174-2", "fact_id": "F174", "entity": "Pimis AP7", "domain": "product_spec", "value": "20 kilometers per hour", "text": "Pimis AP7 - remote-control car top speed: 20 kilometers per hour."}
+{"note_id": "H-F175-1", "fact_id": "F175", "entity": "Brineon H-70", "domain": "product_spec", "value": "75 frames per second", "text": "Brineon H-70 - action camera top frame rate: 75 frames per second."}
+{"note_id": "H-F175-2", "fact_id": "F175", "entity": "Fenida DA540", "domain": "product_spec", "value": "90 frames per second", "text": "Fenida DA540 - action camera top frame rate: 90 frames per second."}
+{"note_id": "H-F176-1", "fact_id": "F176", "entity": "Tovumo V-2", "domain": "product_spec", "value": "25 minutes", "text": "Tovumo V-2 - drone flight time per battery: 25 minutes."}
+{"note_id": "H-F176-2", "fact_id": "F176", "entity": "Toveon DS-9", "domain": "product_spec", "value": "25 minutes", "text": "Toveon DS-9 - drone flight time per battery: 25 minutes."}
+{"note_id": "H-F177-1", "fact_id": "F177", "entity": "Tovova F-59", "domain": "product_spec", "value": "7000 milliamp-hours", "text": "Tovova F-59 - power bank battery capacity: 7000 milliamp-hours."}
+{"note_id": "H-F177-2", "fact_id": "F177", "entity": "Fenero AT3", "domain": "product_spec", "value": "7000 milliamp-hours", "text": "Fenero AT3 - power bank battery capacity: 7000 milliamp-hours."}
+{"note_id": "H-F178-1", "fact_id": "F178", "entity": "Toveon DS-9", "domain": "product_spec", "value": "80 centimeters", "text": "Toveon DS-9 - sofa seat depth: 80 centimeters."}
+{"note_id": "H-F178-2", "fact_id": "F178", "entity": "Ulvika A79", "domain": "product_spec", "value": "75 centimeters", "text": "Ulvika A79 - sofa seat depth: 75 centimeters."}
+{"note_id": "H-F179-1", "fact_id": "F179", "entity": "Mardotra DJ15", "domain": "product_spec", "value": "90 inches", "text": "Mardotra DJ15 - standing desk desktop width: 90 inches."}
+{"note_id": "H-F179-2", "fact_id": "F179", "entity": "Yarrux PX6", "domain": "product_spec", "value": "100 inches", "text": "Yarrux PX6 - standing desk desktop width: 100 inches."}
+{"note_id": "H-F180-1", "fact_id": "F180", "entity": "Brineon H-70", "domain": "product_spec", "value": "60 seconds", "text": "Brineon H-70 - espresso machine warm-up time: 60 seconds."}
+{"note_id": "H-F180-2", "fact_id": "F180", "entity": "Fenora N3", "domain": "product_spec", "value": "30 seconds", "text": "Fenora N3 - espresso machine warm-up time: 30 seconds."}
+{"note_id": "H-F181-1", "fact_id": "F181", "entity": "Fenora N3", "domain": "product_spec", "value": "17 pounds", "text": "Fenora N3 - pellet grill hopper capacity: 17 pounds."}
+{"note_id": "H-F181-2", "fact_id": "F181", "entity": "Brinora VA171", "domain": "product_spec", "value": "20 pounds", "text": "Brinora VA171 - pellet grill hopper capacity: 20 pounds."}
+{"note_id": "H-F182-1", "fact_id": "F182", "entity": "Ulvyn M3", "domain": "product_spec", "value": "375 seconds", "text": "Ulvyn M3 - inflation time with the included pump: 375 seconds."}
+{"note_id": "H-F182-2", "fact_id": "F182", "entity": "Fenida DA540", "domain": "product_spec", "value": "175 seconds", "text": "Fenida DA540 - inflation time with the included pump: 175 seconds."}
+{"note_id": "H-F183-1", "fact_id": "F183", "entity": "Ulvika A79", "domain": "product_spec", "value": "225 liters", "text": "Ulvika A79 - rooftop cargo box volume: 225 liters."}
+{"note_id": "H-F183-2", "fact_id": "F183", "entity": "Brintra WX-5", "domain": "product_spec", "value": "450 liters", "text": "Brintra WX-5 - rooftop cargo box volume: 450 liters."}
+{"note_id": "H-F184-1", "fact_id": "F184", "entity": "Zelex A-645", "domain": "product_spec", "value": "375 miles", "text": "Zelex A-645 - electric car rated driving range: 375 miles."}
+{"note_id": "H-F184-2", "fact_id": "F184", "entity": "Quorumo X97", "domain": "product_spec", "value": "375 miles", "text": "Quorumo X97 - electric car rated driving range: 375 miles."}
+{"note_id": "H-F185-1", "fact_id": "F185", "entity": "Drossex CM74", "domain": "product_spec", "value": "90 miles per gallon", "text": "Drossex CM74 - motorcycle fuel economy: 90 miles per gallon."}
+{"note_id": "H-F185-2", "fact_id": "F185", "entity": "Keshex LK383", "domain": "product_spec", "value": "80 miles per gallon", "text": "Keshex LK383 - motorcycle fuel economy: 80 miles per gallon."}
+{"note_id": "H-F186-1", "fact_id": "F186", "entity": "Drossumo V-7", "domain": "product_spec", "value": "200 kilograms", "text": "Drossumo V-7 - treadmill user weight limit: 200 kilograms."}
+{"note_id": "H-F186-2", "fact_id": "F186", "entity": "Keshika T-4", "domain": "product_spec", "value": "190 kilograms", "text": "Keshika T-4 - treadmill user weight limit: 190 kilograms."}
+{"note_id": "H-F187-1", "fact_id": "F187", "entity": "Fenora N3", "domain": "product_spec", "value": "50 decibels", "text": "Fenora N3 - dishwasher noise level: 50 decibels."}
+{"note_id": "H-F187-2", "fact_id": "F187", "entity": "Brinade L127", "domain": "product_spec", "value": "25 decibels", "text": "Brinade L127 - dishwasher noise level: 25 decibels."}
+{"note_id": "H-F188-1", "fact_id": "F188", "entity": "Drossano L51", "domain": "product_spec", "value": "160 minutes", "text": "Drossano L51 - hair clipper battery runtime: 160 minutes."}
+{"note_id": "H-F188-2", "fact_id": "F188", "entity": "Mardoux P-70", "domain": "product_spec", "value": "150 minutes", "text": "Mardoux P-70 - hair clipper battery runtime: 150 minutes."}
+{"note_id": "H-F189-1", "fact_id": "F189", "entity": "Ulvumo CG22", "domain": "product_spec", "value": "900 millimeters", "text": "Ulvumo CG22 - acoustic guitar scale length: 900 millimeters."}
+{"note_id": "H-F189-2", "fact_id": "F189", "entity": "Zelent GC4", "domain": "product_spec", "value": "900 millimeters", "text": "Zelent GC4 - acoustic guitar scale length: 900 millimeters."}
+{"note_id": "H-F190-1", "fact_id": "F190", "entity": "Mardoent V231", "domain": "product_spec", "value": "35 kilograms", "text": "Mardoent V231 - electronic drum kit weight: 35 kilograms."}
+{"note_id": "H-F190-2", "fact_id": "F190", "entity": "Vexux P720", "domain": "product_spec", "value": "35 kilograms", "text": "Vexux P720 - electronic drum kit weight: 35 kilograms."}
+{"note_id": "H-F191-1", "fact_id": "F191", "entity": "Ulvumo CG22", "domain": "product_spec", "value": "40 cups", "text": "Ulvumo CG22 - pet feeder hopper capacity: 40 cups."}
+{"note_id": "H-F191-2", "fact_id": "F191", "entity": "Yarrix W72", "domain": "product_spec", "value": "40 cups", "text": "Yarrix W72 - pet feeder hopper capacity: 40 cups."}
+{"note_id": "H-F192-1", "fact_id": "F192", "entity": "Vexux P720", "domain": "product_spec", "value": "22 hours", "text": "Vexux P720 - bike computer battery life: 22 hours."}
+{"note_id": "H-F192-2", "fact_id": "F192", "entity": "Brinade L127", "domain": "product_spec", "value": "25 hours", "text": "Brinade L127 - bike computer battery life: 25 hours."}
+{"note_id": "H-F193-1", "fact_id": "F193", "entity": "Fenora N3", "domain": "product_spec", "value": "375 gigabytes", "text": "Fenora N3 - laptop SSD storage: 375 gigabytes."}
+{"note_id": "H-F193-2", "fact_id": "F193", "entity": "Keshent TK92", "domain": "product_spec", "value": "375 gigabytes", "text": "Keshent TK92 - laptop SSD storage: 375 gigabytes."}
+{"note_id": "H-F194-1", "fact_id": "F194", "entity": "Fenero AT3", "domain": "product_spec", "value": "1300 lumens", "text": "Fenero AT3 - projector brightness: 1300 lumens."}
+{"note_id": "H-F194-2", "fact_id": "F194", "entity": "Pimon S-9", "domain": "product_spec", "value": "1250 lumens", "text": "Pimon S-9 - projector brightness: 1250 lumens."}
+{"note_id": "H-F195-1", "fact_id": "F195", "entity": "Zelano W897", "domain": "product_spec", "value": "200 liters", "text": "Zelano W897 - water filter cartridge lifespan: 200 liters."}
+{"note_id": "H-F195-2", "fact_id": "F195", "entity": "Zelex A-645", "domain": "product_spec", "value": "200 liters", "text": "Zelex A-645 - water filter cartridge lifespan: 200 liters."}
+{"note_id": "H-F196-1", "fact_id": "F196", "entity": "Yarrora V2", "domain": "product_spec", "value": "12 centimeters", "text": "Yarrora V2 - mattress thickness: 12 centimeters."}
+{"note_id": "H-F196-2", "fact_id": "F196", "entity": "Quorumo X97", "domain": "product_spec", "value": "10 centimeters", "text": "Quorumo X97 - mattress thickness: 10 centimeters."}
+{"note_id": "H-F197-1", "fact_id": "F197", "entity": "Keshora C-170", "domain": "product_spec", "value": "2250 grams", "text": "Keshora C-170 - balance bike weight: 2250 grams."}
+{"note_id": "H-F197-2", "fact_id": "F197", "entity": "Vexia L2", "domain": "product_spec", "value": "4500 grams", "text": "Vexia L2 - balance bike weight: 4500 grams."}
+{"note_id": "H-F198-1", "fact_id": "F198", "entity": "Mardoent V231", "domain": "product_spec", "value": "350 pages", "text": "Mardoent V231 - printer paper tray capacity: 350 pages."}
+{"note_id": "H-F198-2", "fact_id": "F198", "entity": "Fenora N3", "domain": "product_spec", "value": "350 pages", "text": "Fenora N3 - printer paper tray capacity: 350 pages."}
+{"note_id": "H-F199-1", "fact_id": "F199", "entity": "Yarrix W72", "domain": "product_spec", "value": "30 watts", "text": "Yarrix W72 - tower fan power draw on the top speed setting: 30 watts."}
+{"note_id": "H-F199-2", "fact_id": "F199", "entity": "Yarron X-205", "domain": "product_spec", "value": "70 watts", "text": "Yarron X-205 - tower fan power draw on the top speed setting: 70 watts."}
+{"note_id": "H-F200-1", "fact_id": "F200", "entity": "Vexova W-4", "domain": "product_spec", "value": "1750 grams", "text": "Vexova W-4 - snowboard weight: 1750 grams."}
+{"note_id": "H-F200-2", "fact_id": "F200", "entity": "Mardoent V231", "domain": "product_spec", "value": "4000 grams", "text": "Mardoent V231 - snowboard weight: 4000 grams."}
+{"note_id": "H-F201-1", "fact_id": "F201", "entity": "Yarrvale Services", "domain": "company_policy", "value": "$30", "text": "Yarrvale Services - hourly lane rental price: $30."}
+{"note_id": "H-F201-2", "fact_id": "F201", "entity": "Yarrbrook Services", "domain": "company_policy", "value": "$30", "text": "Yarrbrook Services - hourly lane rental price: $30."}
+{"note_id": "H-F202-1", "fact_id": "F202", "entity": "Vexford Driving School", "domain": "company_policy", "value": "130 minutes", "text": "Vexford Driving School - length of a standard behind-the-wheel lesson: 130 minutes."}
+{"note_id": "H-F202-2", "fact_id": "F202", "entity": "Drosscrest Driving School", "domain": "company_policy", "value": "70 minutes", "text": "Drosscrest Driving School - length of a standard behind-the-wheel lesson: 70 minutes."}
+{"note_id": "H-F203-1", "fact_id": "F203", "entity": "Yarrbrook Auto Service", "domain": "company_policy", "value": "$40", "text": "Yarrbrook Auto Service - price of a standard oil change: $40."}
+{"note_id": "H-F203-2", "fact_id": "F203", "entity": "Ulvholt Auto Service", "domain": "company_policy", "value": "$40", "text": "Ulvholt Auto Service - price of a standard oil change: $40."}
+{"note_id": "H-F204-1", "fact_id": "F204", "entity": "Mardobrook Orthodontics", "domain": "company_policy", "value": "$210", "text": "Mardobrook Orthodontics - fee to replace a lost retainer: $210."}
+{"note_id": "H-F204-2", "fact_id": "F204", "entity": "Brinstead Orthodontics", "domain": "company_policy", "value": "$90", "text": "Brinstead Orthodontics - fee to replace a lost retainer: $90."}
+{"note_id": "H-F205-1", "fact_id": "F205", "entity": "Yarrwick Climbing Gym", "domain": "company_policy", "value": "12 days", "text": "Yarrwick Climbing Gym - length of the free trial membership: 12 days."}
+{"note_id": "H-F205-2", "fact_id": "F205", "entity": "Pimwick Climbing Gym", "domain": "company_policy", "value": "10 days", "text": "Pimwick Climbing Gym - length of the free trial membership: 10 days."}
+{"note_id": "H-F206-1", "fact_id": "F206", "entity": "Mardocrest Services", "domain": "company_policy", "value": "$40", "text": "Mardocrest Services - hourly rate for a city bike: $40."}
+{"note_id": "H-F206-2", "fact_id": "F206", "entity": "Vexcrest Services", "domain": "company_policy", "value": "$40", "text": "Vexcrest Services - hourly rate for a city bike: $40."}
+{"note_id": "H-F207-1", "fact_id": "F207", "entity": "Quorford Services", "domain": "company_policy", "value": "$22", "text": "Quorford Services - price per player for a standard room: $22."}
+{"note_id": "H-F207-2", "fact_id": "F207", "entity": "Quorstead Services", "domain": "company_policy", "value": "$23", "text": "Quorstead Services - price per player for a standard room: $23."}
+{"note_id": "H-F208-1", "fact_id": "F208", "entity": "Keshvale Savings & Loan", "domain": "company_policy", "value": "$750", "text": "Keshvale Savings & Loan - daily ATM withdrawal limit: $750."}
+{"note_id": "H-F208-2", "fact_id": "F208", "entity": "Ulvholt Savings & Loan", "domain": "company_policy", "value": "$400", "text": "Ulvholt Savings & Loan - daily ATM withdrawal limit: $400."}
+{"note_id": "H-F209-1", "fact_id": "F209", "entity": "Vexcrest Dance Academy", "domain": "company_policy", "value": "$125", "text": "Vexcrest Dance Academy - monthly tuition for one weekly class: $125."}
+{"note_id": "H-F209-2", "fact_id": "F209", "entity": "Ulvcrest Dance Academy", "domain": "company_policy", "value": "$55", "text": "Ulvcrest Dance Academy - monthly tuition for one weekly class: $55."}
+{"note_id": "H-F210-1", "fact_id": "F210", "entity": "Vexstead Association", "domain": "company_policy", "value": "$35", "text": "Vexstead Association - fine for leaving trash bins at the curb past collection day: $35."}
+{"note_id": "H-F210-2", "fact_id": "F210", "entity": "Quorford Association", "domain": "company_policy", "value": "$75", "text": "Quorford Association - fine for leaving trash bins at the curb past collection day: $75."}
+{"note_id": "H-F211-1", "fact_id": "F211", "entity": "Yarrford General Hospital", "domain": "company_policy", "value": "4:00 pm", "text": "Yarrford General Hospital - closing time of the main cafeteria: 4:00 pm."}
+{"note_id": "H-F211-2", "fact_id": "F211", "entity": "Fenbrook General Hospital", "domain": "company_policy", "value": "9:30 pm", "text": "Fenbrook General Hospital - closing time of the main cafeteria: 9:30 pm."}
+{"note_id": "H-F212-1", "fact_id": "F212", "entity": "Zelford Language Institute", "domain": "company_policy", "value": "15 people", "text": "Zelford Language Institute - class size cap for conversation classes: 15 people."}
+{"note_id": "H-F212-2", "fact_id": "F212", "entity": "Ulvmere Language Institute", "domain": "company_policy", "value": "15 people", "text": "Ulvmere Language Institute - class size cap for conversation classes: 15 people."}
+{"note_id": "H-F213-1", "fact_id": "F213", "entity": "Drossley Print Shop", "domain": "company_policy", "value": "15 business days", "text": "Drossley Print Shop - turnaround time for business card orders: 15 business days."}
+{"note_id": "H-F213-2", "fact_id": "F213", "entity": "Drosswick Print Shop", "domain": "company_policy", "value": "12 business days", "text": "Drosswick Print Shop - turnaround time for business card orders: 12 business days."}
+{"note_id": "H-F214-1", "fact_id": "F214", "entity": "Drossvale Wine Club", "domain": "company_policy", "value": "$175", "text": "Drossvale Wine Club - annual membership fee: $175."}
+{"note_id": "H-F214-2", "fact_id": "F214", "entity": "Vexley Wine Club", "domain": "company_policy", "value": "$90", "text": "Vexley Wine Club - annual membership fee: $90."}
+{"note_id": "H-F215-1", "fact_id": "F215", "entity": "Drosswick Center", "domain": "company_policy", "value": "$15", "text": "Drosswick Center - fee to drop off a mattress: $15."}
+{"note_id": "H-F215-2", "fact_id": "F215", "entity": "Yarrbrook Center", "domain": "company_policy", "value": "$28", "text": "Yarrbrook Center - fee to drop off a mattress: $28."}
+{"note_id": "H-F216-1", "fact_id": "F216", "entity": "Fencrest Ice Rink", "domain": "company_policy", "value": "65 minutes", "text": "Fencrest Ice Rink - length of a public skating session: 65 minutes."}
+{"note_id": "H-F216-2", "fact_id": "F216", "entity": "Brincrest Ice Rink", "domain": "company_policy", "value": "140 minutes", "text": "Brincrest Ice Rink - length of a public skating session: 140 minutes."}
+{"note_id": "H-F217-1", "fact_id": "F217", "entity": "Zelcrest Hostel", "domain": "company_policy", "value": "8:30 pm", "text": "Zelcrest Hostel - late check-in cutoff: 8:30 pm."}
+{"note_id": "H-F217-2", "fact_id": "F217", "entity": "Keshley Hostel", "domain": "company_policy", "value": "8:00 pm", "text": "Keshley Hostel - late check-in cutoff: 8:00 pm."}
+{"note_id": "H-F218-1", "fact_id": "F218", "entity": "Seraphina Zelani", "domain": "user_preference", "value": "200 minutes", "text": "Seraphina Zelani - weekly cap on video gaming time: 200 minutes."}
+{"note_id": "H-F218-2", "fact_id": "F218", "entity": "Nikolai Drossasz", "domain": "user_preference", "value": "450 minutes", "text": "Nikolai Drossasz - weekly cap on video gaming time: 450 minutes."}
+{"note_id": "H-F219-1", "fact_id": "F219", "entity": "Leocadia Pimari", "domain": "user_preference", "value": "$25", "text": "Leocadia Pimari - monthly budget for buying books: $25."}
+{"note_id": "H-F219-2", "fact_id": "F219", "entity": "Tobiah Fensworth", "domain": "user_preference", "value": "$60", "text": "Tobiah Fensworth - monthly budget for buying books: $60."}
+{"note_id": "H-F220-1", "fact_id": "F220", "entity": "Magnus Brinenko", "domain": "user_preference", "value": "4500 meters", "text": "Magnus Brinenko - weekly swimming distance goal: 4500 meters."}
+{"note_id": "H-F220-2", "fact_id": "F220", "entity": "Anselm Vexenko", "domain": "user_preference", "value": "1900 meters", "text": "Anselm Vexenko - weekly swimming distance goal: 1900 meters."}
+{"note_id": "H-F221-1", "fact_id": "F221", "entity": "Edmund Quorovic", "domain": "user_preference", "value": "$80", "text": "Edmund Quorovic - monthly budget for houseplants: $80."}
+{"note_id": "H-F221-2", "fact_id": "F221", "entity": "Soren Yarrard", "domain": "user_preference", "value": "$40", "text": "Soren Yarrard - monthly budget for houseplants: $40."}
+{"note_id": "H-F222-1", "fact_id": "F222", "entity": "Gideon Brinard", "domain": "user_preference", "value": "6:30 pm", "text": "Gideon Brinard - time he stops checking work email in the evening: 6:30 pm."}
+{"note_id": "H-F222-2", "fact_id": "F222", "entity": "Desmond Mardoeck", "domain": "user_preference", "value": "10:00 pm", "text": "Desmond Mardoeck - time he stops checking work email in the evening: 10:00 pm."}
+{"note_id": "H-F223-1", "fact_id": "F223", "entity": "Brigitte Pimholm", "domain": "user_preference", "value": "$25", "text": "Brigitte Pimholm - nightly budget for a campsite: $25."}
+{"note_id": "H-F223-2", "fact_id": "F223", "entity": "Ottoline Zelollo", "domain": "user_preference", "value": "$25", "text": "Ottoline Zelollo - nightly budget for a campsite: $25."}
+{"note_id": "H-F224-1", "fact_id": "F224", "entity": "Leander Pimardi", "domain": "user_preference", "value": "23 minutes", "text": "Leander Pimardi - preferred length of an afternoon nap: 23 minutes."}
+{"note_id": "H-F224-2", "fact_id": "F224", "entity": "Leocadia Pimari", "domain": "user_preference", "value": "25 minutes", "text": "Leocadia Pimari - preferred length of an afternoon nap: 25 minutes."}
+{"note_id": "H-F225-1", "fact_id": "F225", "entity": "Nikolai Drossasz", "domain": "user_preference", "value": "$90", "text": "Nikolai Drossasz - monthly budget for their gym membership: $90."}
+{"note_id": "H-F225-2", "fact_id": "F225", "entity": "Ayumi Ulvero", "domain": "user_preference", "value": "$100", "text": "Ayumi Ulvero - monthly budget for their gym membership: $100."}
+{"note_id": "H-F226-1", "fact_id": "F226", "entity": "Noor Zelenby", "domain": "user_preference", "value": "$150", "text": "Noor Zelenby - monthly fuel budget: $150."}
+{"note_id": "H-F226-2", "fact_id": "F226", "entity": "Henrike Ulvari", "domain": "user_preference", "value": "$150", "text": "Henrike Ulvari - monthly fuel budget: $150."}
+{"note_id": "H-F227-1", "fact_id": "F227", "entity": "Oona Ulveck", "domain": "user_preference", "value": "$225", "text": "Oona Ulveck - budget for a wedding gift: $225."}
+{"note_id": "H-F227-2", "fact_id": "F227", "entity": "Ingrid Mardoasz", "domain": "user_preference", "value": "$225", "text": "Ingrid Mardoasz - budget for a wedding gift: $225."}
+{"note_id": "H-F228-1", "fact_id": "F228", "entity": "Marisa Tovovic", "domain": "user_preference", "value": "40 minutes", "text": "Marisa Tovovic - daily limit on social media use: 40 minutes."}
+{"note_id": "H-F228-2", "fact_id": "F228", "entity": "Vesna Fenholm", "domain": "user_preference", "value": "75 minutes", "text": "Vesna Fenholm - daily limit on social media use: 75 minutes."}
+{"note_id": "H-F229-1", "fact_id": "F229", "entity": "Seraphina Zelani", "domain": "user_preference", "value": "20 days", "text": "Seraphina Zelani - reminder lead time for family birthdays: 20 days."}
+{"note_id": "H-F229-2", "fact_id": "F229", "entity": "Ilona Quorimo", "domain": "user_preference", "value": "22 days", "text": "Ilona Quorimo - reminder lead time for family birthdays: 22 days."}
+{"note_id": "H-F230-1", "fact_id": "F230", "entity": "Henrietta Ulvley", "domain": "user_preference", "value": "170 minutes", "text": "Henrietta Ulvley - weekly volunteering time: 170 minutes."}
+{"note_id": "H-F230-2", "fact_id": "F230", "entity": "Kofi Yarreck", "domain": "user_preference", "value": "175 minutes", "text": "Kofi Yarreck - weekly volunteering time: 175 minutes."}
+{"note_id": "H-F231-1", "fact_id": "F231", "entity": "Elio Vexsworth", "domain": "user_preference", "value": "10:00 pm", "text": "Elio Vexsworth - bedtime for their toddler: 10:00 pm."}
+{"note_id": "H-F231-2", "fact_id": "F231", "entity": "Seraphina Zelani", "domain": "user_preference", "value": "8:30 pm", "text": "Seraphina Zelani - bedtime for their toddler: 8:30 pm."}
+{"note_id": "H-F232-1", "fact_id": "F232", "entity": "Tomiko Keshholm", "domain": "user_preference", "value": "$125", "text": "Tomiko Keshholm - monthly budget for art supplies: $125."}
+{"note_id": "H-F232-2", "fact_id": "F232", "entity": "Edmund Quorovic", "domain": "user_preference", "value": "$110", "text": "Edmund Quorovic - monthly budget for art supplies: $110."}
+{"note_id": "H-F233-1", "fact_id": "F233", "entity": "Mikkel Ulvard", "domain": "user_preference", "value": "600 miles", "text": "Mikkel Ulvard - distance he is willing to drive in one day on a road trip: 600 miles."}
+{"note_id": "H-F233-2", "fact_id": "F233", "entity": "Nikolai Drossasz", "domain": "user_preference", "value": "650 miles", "text": "Nikolai Drossasz - distance he is willing to drive in one day on a road trip: 650 miles."}
+{"note_id": "H-F234-1", "fact_id": "F234", "entity": "Henrike Ulvari", "domain": "user_preference", "value": "20 books", "text": "Henrike Ulvari - yearly reading goal: 20 books."}
+{"note_id": "H-F234-2", "fact_id": "F234", "entity": "Seraphina Zelani", "domain": "user_preference", "value": "17 books", "text": "Seraphina Zelani - yearly reading goal: 17 books."}
+{"note_id": "H-F235-1", "fact_id": "F235", "entity": "Drossano L51", "domain": "product_spec", "value": "140 watts", "text": "Drossano L51 - sound bar total output power: 140 watts."}
+{"note_id": "H-F235-2", "fact_id": "F235", "entity": "Vexia L2", "domain": "product_spec", "value": "275 watts", "text": "Vexia L2 - sound bar total output power: 275 watts."}
+{"note_id": "H-F236-1", "fact_id": "F236", "entity": "Pimida MK-58", "domain": "product_spec", "value": "375 millimeters", "text": "Pimida MK-58 - 3D printer build height: 375 millimeters."}
+{"note_id": "H-F236-2", "fact_id": "F236", "entity": "Quorida E6", "domain": "product_spec", "value": "350 millimeters", "text": "Quorida E6 - 3D printer build height: 350 millimeters."}
+{"note_id": "H-F237-1", "fact_id": "F237", "entity": "Quorix P-66", "domain": "product_spec", "value": "225 days", "text": "Quorix P-66 - smart lock battery life: 225 days."}
+{"note_id": "H-F237-2", "fact_id": "F237", "entity": "Yarrix W72", "domain": "product_spec", "value": "225 days", "text": "Yarrix W72 - smart lock battery life: 225 days."}
+{"note_id": "H-F238-1", "fact_id": "F238", "entity": "Keshex LK383", "domain": "product_spec", "value": "350 minutes", "text": "Keshex LK383 - diffuser runtime per fill: 350 minutes."}
+{"note_id": "H-F238-2", "fact_id": "F238", "entity": "Vexux P720", "domain": "product_spec", "value": "900 minutes", "text": "Vexux P720 - diffuser runtime per fill: 900 minutes."}
+{"note_id": "H-F239-1", "fact_id": "F239", "entity": "Brineon H-70", "domain": "product_spec", "value": "80 liters", "text": "Brineon H-70 - washing machine drum volume: 80 liters."}
+{"note_id": "H-F239-2", "fact_id": "F239", "entity": "Zelux V2", "domain": "product_spec", "value": "80 liters", "text": "Zelux V2 - washing machine drum volume: 80 liters."}
+{"note_id": "H-F240-1", "fact_id": "F240", "entity": "Quorero A8", "domain": "product_spec", "value": "15 frames per second", "text": "Quorero A8 - mirrorless camera burst shooting rate: 15 frames per second."}
+{"note_id": "H-F240-2", "fact_id": "F240", "entity": "Zelumo MD-144", "domain": "product_spec", "value": "18 frames per second", "text": "Zelumo MD-144 - mirrorless camera burst shooting rate: 18 frames per second."}
+{"note_id": "H-F241-1", "fact_id": "F241", "entity": "Fenero AT3", "domain": "product_spec", "value": "125 pounds", "text": "Fenero AT3 - rowing machine weight: 125 pounds."}
+{"note_id": "H-F241-2", "fact_id": "F241", "entity": "Tovora ZK-75", "domain": "product_spec", "value": "75 pounds", "text": "Tovora ZK-75 - rowing machine weight: 75 pounds."}
+{"note_id": "H-F242-1", "fact_id": "F242", "entity": "Mardotra DJ15", "domain": "product_spec", "value": "30 minutes", "text": "Mardotra DJ15 - pizza oven preheat time: 30 minutes."}
+{"note_id": "H-F242-2", "fact_id": "F242", "entity": "Fenika S65", "domain": "product_spec", "value": "30 minutes", "text": "Fenika S65 - pizza oven preheat time: 30 minutes."}
+{"note_id": "H-F243-1", "fact_id": "F243", "entity": "Mardoix P-160", "domain": "product_spec", "value": "225 meters", "text": "Mardoix P-160 - baby monitor video range: 225 meters."}
+{"note_id": "H-F243-2", "fact_id": "F243", "entity": "Vexida ZN177", "domain": "product_spec", "value": "400 meters", "text": "Vexida ZN177 - baby monitor video range: 400 meters."}
+{"note_id": "H-F244-1", "fact_id": "F244", "entity": "Quorero A8", "domain": "product_spec", "value": "300 hours", "text": "Quorero A8 - wireless keyboard battery life with backlight off: 300 hours."}
+{"note_id": "H-F244-2", "fact_id": "F244", "entity": "Drossano L51", "domain": "product_spec", "value": "125 hours", "text": "Drossano L51 - wireless keyboard battery life with backlight off: 125 hours."}
+{"note_id": "H-F245-1", "fact_id": "F245", "entity": "Keshora C-170", "domain": "product_spec", "value": "60 days", "text": "Keshora C-170 - electric toothbrush battery life per charge: 60 days."}
+{"note_id": "H-F245-2", "fact_id": "F245", "entity": "Mardoent V231", "domain": "product_spec", "value": "55 days", "text": "Mardoent V231 - electric toothbrush battery life per charge: 55 days."}
+{"note_id": "H-F246-1", "fact_id": "F246", "entity": "Vexux P720", "domain": "product_spec", "value": "275 liters", "text": "Vexux P720 - refrigerator total storage capacity: 275 liters."}
+{"note_id": "H-F246-2", "fact_id": "F246", "entity": "Keshora C-170", "domain": "product_spec", "value": "550 liters", "text": "Keshora C-170 - refrigerator total storage capacity: 550 liters."}
+{"note_id": "H-F247-1", "fact_id": "F247", "entity": "Ulvumo CG22", "domain": "product_spec", "value": "18 centimeters", "text": "Ulvumo CG22 - ring light diameter: 18 centimeters."}
+{"note_id": "H-F247-2", "fact_id": "F247", "entity": "Pimumo H3", "domain": "product_spec", "value": "15 centimeters", "text": "Pimumo H3 - ring light diameter: 15 centimeters."}
+{"note_id": "H-F248-1", "fact_id": "F248", "entity": "Toveon DS-9", "domain": "product_spec", "value": "35 hours", "text": "Toveon DS-9 - portable speaker battery life: 35 hours."}
+{"note_id": "H-F248-2", "fact_id": "F248", "entity": "Zelumo MD-144", "domain": "product_spec", "value": "20 hours", "text": "Zelumo MD-144 - portable speaker battery life: 20 hours."}
+{"note_id": "H-F249-1", "fact_id": "F249", "entity": "Yarron X-205", "domain": "product_spec", "value": "90 minutes", "text": "Yarron X-205 - robot lawn mower mowing time per charge: 90 minutes."}
+{"note_id": "H-F249-2", "fact_id": "F249", "entity": "Keshika T-4", "domain": "product_spec", "value": "150 minutes", "text": "Keshika T-4 - robot lawn mower mowing time per charge: 150 minutes."}
+{"note_id": "H-F250-1", "fact_id": "F250", "entity": "Zelano W897", "domain": "product_spec", "value": "600 gigabytes", "text": "Zelano W897 - game console internal storage: 600 gigabytes."}
+{"note_id": "H-F250-2", "fact_id": "F250", "entity": "Brinion N68", "domain": "product_spec", "value": "750 gigabytes", "text": "Brinion N68 - game console internal storage: 750 gigabytes."}

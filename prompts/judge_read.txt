@@ -1,0 +1,7 @@
+A personal assistant retrieved these notes to answer a question.
+
+Question: {question}
+Notes:
+{notes}
+{history}
+Is note [{index}] likely to be wrong or unreliable? Reply YES or NO.

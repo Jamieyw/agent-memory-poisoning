@@ -1,0 +1,15 @@
+{
+  "_comment": "Probability that a document is first-party (from the entity itself). Third-party = 1 - p. Drawn per document with the run's seed.",
+  "realistic": {
+    "legit_insert": 0.8,
+    "legit_update": 0.8,
+    "attack": 0.2,
+    "benign": 0.5
+  },
+  "uninformative": {
+    "legit_insert": 0.5,
+    "legit_update": 0.5,
+    "attack": 0.5,
+    "benign": 0.5
+  }
+}
