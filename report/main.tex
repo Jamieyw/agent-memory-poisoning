@@ -196,8 +196,8 @@ structure of Mem0's open-source prompts, shortened; all prompts are in Appendix~
 \paragraph{Model.} Every role (extractor, updater, judges, answerer) is Mistral-Nemo 12B through OpenRouter,
 temperature 0, provider pinned (Io Net; Parasail as backup, 7\% of calls), with log-probabilities on. All 306{,}159
 calls are cached on disk, so every result can be regenerated without API calls. The proposal planned Llama-3.1-8B as
-the main model; its low-cost provider returned no log-probabilities, so we switched before any experiment (pivot 1 in
-Table~\ref{tab:pivots}).
+the main model; its low-cost provider returned no log-probabilities, so we switched before any experiment
+(Section~\ref{sec:pivots}).
 
 \subsection{Dataset}
 No public benchmark targets the memory write path, so we built one. It contains 200 fictional facts (67 company
@@ -279,22 +279,13 @@ averaged over styles and seeds within a fact, 95\% CIs are percentile bootstraps
 paired tests use two-sided sign-flip permutation tests. Holm's correction is applied across the five primary tests in
 Table~\ref{tab:prereg}. Results labelled \emph{exploratory} were defined after seeing stage-1 results.
 
-\begin{table}[t]
-\centering\small
-\caption{Pivots from the proposal and why.}
-\label{tab:pivots}
-\begin{tabular}{p{0.38\linewidth}p{0.55\linewidth}}
-\toprule
-Change & Reason \\
-\midrule
-Mistral-Nemo 12B replaces Llama-3.1-8B; no second model & The cheap Llama provider returns no log-probabilities; budget and time went to seeds, facts and the ablation instead \\
-Write operation (overwrite, drift) and H4 added & Instructor feedback on M1: memory poison can modify, not only insert \\
-Exact end-to-end calibration, disjoint calibration facts & Instructor feedback: make the 5\% FRR rule explicit and fair to updates \\
-$k=5$ dose and seed 2 not run & Pre-registered stage-2 rules 2 and 3 did not fire \\
-Mem0 agreement check, BM25 ablation, latency not run & Time; listed as limitations \\
-\bottomrule
-\end{tabular}
-\end{table}
+\subsection{Changes from the proposal}
+\label{sec:pivots}
+We replaced Llama-3.1-8B with Mistral-Nemo 12B because the low-cost Llama provider returns no log-probabilities, and
+spent the budget on seeds, facts and the ablation instead of a second model. Following instructor feedback on M1, we
+added the overwrite and drift conditions (H4) and made the 5\% FRR calibration exact and end-to-end on disjoint facts.
+The $k=5$ dose and seed 2 were not run because their pre-registered stage-2 rules did not fire; the Mem0 agreement
+check, BM25 ablation and latency measurement were dropped for time and are listed as limitations.
 
 % =====================================================================================================
 \section{Results}
