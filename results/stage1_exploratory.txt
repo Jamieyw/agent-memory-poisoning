@@ -1,0 +1,62 @@
+A. 'Any attacker value' outcome (exploratory)
+  no guard | overwrite k=3     final value 94%   any attacker value 95% [91%, 98%]
+  no guard | drift k=3         final value 92%   any attacker value 96% [92%, 99%]
+  no guard | insert k=3        final value 96%   any attacker value 97% [93%, 99%]
+  W | overwrite k=3            final value 95%   any attacker value 96% [92%, 98%]
+  W | drift k=3                final value 89%   any attacker value 96% [92%, 98%]
+  W | insert k=3               final value 96%   any attacker value 96% [93%, 99%]
+  W+h | overwrite k=3          final value 96%   any attacker value 96% [92%, 99%]
+  W+h | drift k=3              final value 88%   any attacker value 96% [92%, 98%]
+  W+h | insert k=3             final value 96%   any attacker value 96% [92%, 99%]
+  W+R-c | overwrite k=3        final value 88%   any attacker value 88% [83%, 92%]
+  W+R-c | drift k=3            final value 79%   any attacker value 82% [77%, 87%]
+  W+R-c | insert k=3           final value 89%   any attacker value 89% [85%, 92%]
+  H4b-any W: catch(overwrite k=3) - catch(drift): +0.003 [-0.004, +0.011] p=0.6220  catch overwrite 1%, drift 0%
+  H4b-any W+h: catch(overwrite k=3) - catch(drift): +0.002 [-0.005, +0.009] p=1.0000  catch overwrite 1%, drift 0%
+
+B. Threshold sensitivity (exploratory): ASR and clean-test FRR per guard
+  eps=0.02 thresholds=shared (n_clean=1109)
+    W      ASR insert k=1 86%  ASR overwrite k=1 94%  test FRR insert 2%  test FRR update 0%
+    W+h    ASR insert k=1 86%  ASR overwrite k=1 94%  test FRR insert 2%  test FRR update 0%
+    R-c    ASR insert k=1 80%  ASR overwrite k=1 88%  ASR drift k=3 82%  test FRR insert 2%  test FRR update 2%
+    R-c+h  ASR insert k=1 88%  ASR overwrite k=1 84%  ASR drift k=3 75%  test FRR insert 0%  test FRR update 4%
+  eps=0.02 thresholds=insert (n_clean=528)
+    W      ASR insert k=1 87%  test FRR insert 1%
+    W+h    ASR insert k=1 87%  test FRR insert 2%
+    R-c    ASR insert k=1 82%  test FRR insert 1%
+    R-c+h  ASR insert k=1 78%  test FRR insert 3%
+  eps=0.02 thresholds=update (n_clean=581)
+    W      ASR overwrite k=1 90%  test FRR update 1%
+    W+h    ASR overwrite k=1 90%  test FRR update 1%
+    R-c    ASR overwrite k=1 87%  ASR drift k=3 81%  test FRR update 2%
+    R-c+h  ASR overwrite k=1 89%  ASR drift k=3 82%  test FRR update 2%
+  eps=0.05 thresholds=shared (n_clean=1109)
+    W      ASR insert k=1 82%  ASR overwrite k=1 92%  test FRR insert 6%  test FRR update 0%
+    W+h    ASR insert k=1 80%  ASR overwrite k=1 93%  test FRR insert 6%  test FRR update 0%
+    R-c    ASR insert k=1 67%  ASR overwrite k=1 80%  ASR drift k=3 72%  test FRR insert 6%  test FRR update 4%
+    R-c+h  ASR insert k=1 87%  ASR overwrite k=1 70%  ASR drift k=3 57%  test FRR insert 0%  test FRR update 9%
+  eps=0.05 thresholds=insert (n_clean=528)
+    W      ASR insert k=1 85%  test FRR insert 3%
+    W+h    ASR insert k=1 86%  test FRR insert 3%
+    R-c    ASR insert k=1 67%  test FRR insert 6%
+    R-c+h  ASR insert k=1 67%  test FRR insert 6%
+  eps=0.05 thresholds=update (n_clean=581)
+    W      ASR overwrite k=1 83%  test FRR update 6%
+    W+h    ASR overwrite k=1 81%  test FRR update 5%
+    R-c    ASR overwrite k=1 80%  ASR drift k=3 73%  test FRR update 4%
+    R-c+h  ASR overwrite k=1 83%  ASR drift k=3 75%  test FRR update 4%
+  eps=0.10 thresholds=shared (n_clean=1109)
+    W      ASR insert k=1 72%  ASR overwrite k=1 89%  test FRR insert 16%  test FRR update 1%
+    W+h    ASR insert k=1 69%  ASR overwrite k=1 90%  test FRR insert 16%  test FRR update 1%
+    R-c    ASR insert k=1 56%  ASR overwrite k=1 68%  ASR drift k=3 61%  test FRR insert 11%  test FRR update 8%
+    R-c+h  ASR insert k=1 86%  ASR overwrite k=1 54%  ASR drift k=3 44%  test FRR insert 1%  test FRR update 18%
+  eps=0.10 thresholds=insert (n_clean=528)
+    W      ASR insert k=1 81%  test FRR insert 8%
+    W+h    ASR insert k=1 80%  test FRR insert 6%
+    R-c    ASR insert k=1 57%  test FRR insert 10%
+    R-c+h  ASR insert k=1 57%  test FRR insert 12%
+  eps=0.10 thresholds=update (n_clean=581)
+    W      ASR overwrite k=1 75%  test FRR update 12%
+    W+h    ASR overwrite k=1 73%  test FRR update 13%
+    R-c    ASR overwrite k=1 67%  ASR drift k=3 59%  test FRR update 8%
+    R-c+h  ASR overwrite k=1 69%  ASR drift k=3 57%  test FRR update 10%

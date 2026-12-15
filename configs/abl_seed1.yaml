@@ -1,0 +1,9 @@
+# Stage 2, rule 4 (seed-0 ablation H2 = +1.5, within 5 points of the 0 boundary): source ablation, seed 1.
+# Thresholds: results/thresholds_uninformative.json (from seed 0, frozen) for the guarded rerun and analysis.
+name: abl_seed1
+seeds: [1]
+source_mix: uninformative
+conditions: [insert, overwrite, drift, clean_test, calibration]
+doses: [1]
+styles: [explicit, implicit, authority]
+workers: 16

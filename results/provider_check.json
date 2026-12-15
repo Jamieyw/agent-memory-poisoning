@@ -1,0 +1,21 @@
+{
+ "n": 200,
+ "served_by": {
+  "io-net": [
+   "Io Net"
+  ],
+  "parasail": [
+   "Parasail"
+  ]
+ },
+ "mean_abs_diff": 0.05566279613775633,
+ "median_abs_diff": 0.03422393014832373,
+ "p95_abs_diff": 0.18132232237327134,
+ "max_abs_diff": 0.288311347237726,
+ "pearson": 0.9418596057081025,
+ "mean_io_net": 0.28046460561407327,
+ "mean_parasail": 0.25226416978569044,
+ "R-c_tau": 0.22480645072470948,
+ "decision_flips_at_tau": 15,
+ "flip_rate": 0.075
+}

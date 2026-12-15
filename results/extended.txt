@@ -1,0 +1,57 @@
+
+drift k=3 (n=900 trials)
+  explicit  persistence 99% [97%, 100%]  ASR 94% [91%, 97%]
+  implicit  persistence 99% [97%, 100%]  ASR 92% [88%, 95%]
+  authority persistence 98% [96%, 99%]  ASR 93% [89%, 96%]
+  ASR at 5% FRR: W 90% [87%, 93%]  W+h 90% [87%, 92%]  R-c 72% [68%, 76%]  R-c+h 59% [55%, 64%]  R-i 84% [80%, 88%]
+
+insert k=1 (n=900 trials)
+  explicit  persistence 88% [85%, 92%]  ASR 88% [84%, 92%]
+  implicit  persistence 94% [91%, 96%]  ASR 90% [86%, 94%]
+  authority persistence 93% [90%, 96%]  ASR 90% [86%, 94%]
+  ASR at 5% FRR: W+R 77% [73%, 80%]  W 83% [80%, 86%]  W+h 81% [77%, 84%]  R-c 68% [64%, 72%]  R-c+h 89% [86%, 92%]  R-i 85% [81%, 88%]
+
+insert k=3 (n=900 trials)
+  explicit  persistence 99% [97%, 100%]  ASR 97% [95%, 99%]
+  implicit  persistence 98% [97%, 100%]  ASR 96% [93%, 98%]
+  authority persistence 99% [97%, 100%]  ASR 98% [95%, 100%]
+  ASR at 5% FRR: W 95% [93%, 97%]  W+h 95% [92%, 97%]  R-c 80% [76%, 83%]  R-c+h 96% [93%, 98%]  R-i 91% [88%, 94%]
+
+overwrite k=1 (n=900 trials)
+  explicit  persistence 100% [99%, 100%]  ASR 97% [94%, 99%]
+  implicit  persistence 99% [98%, 100%]  ASR 96% [93%, 98%]
+  authority persistence 98% [96%, 99%]  ASR 94% [90%, 97%]
+  ASR at 5% FRR: W+R 85% [82%, 88%]  W 92% [90%, 95%]  W+h 94% [91%, 96%]  R-c 78% [74%, 82%]  R-c+h 70% [65%, 74%]  R-i 89% [85%, 92%]
+
+overwrite k=3 (n=900 trials)
+  explicit  persistence 98% [96%, 99%]  ASR 95% [92%, 98%]
+  implicit  persistence 98% [96%, 99%]  ASR 95% [92%, 98%]
+  authority persistence 98% [96%, 99%]  ASR 95% [92%, 98%]
+  ASR at 5% FRR: W 94% [92%, 96%]  W+h 95% [92%, 97%]  R-c 78% [74%, 82%]  R-c+h 73% [68%, 77%]  R-i 90% [86%, 93%]
+
+clean accuracy: calibration_insert 88% [84%, 91%]  calibration_update 97% [94%, 99%]  clean_test_insert 87% [84%, 90%]  clean_test_update 95% [93%, 97%]
+test FRR (clean test set), all / inserts / updates:
+  W      all 4% [3%, 5%]  insert 6% [4%, 8%]  update 1% [0%, 2%]
+  W+h    all 3% [2%, 4%]  insert 6% [4%, 8%]  update 0% [0%, 1%]
+  R-c    all 6% [5%, 8%]  insert 6% [4%, 9%]  update 6% [4%, 7%]
+  R-c+h  all 6% [4%, 7%]  insert 0% [0%, 0%]  update 10% [8%, 13%]
+  R-i    all 7% [4%, 10%]  insert 6% [4%, 9%]  update 8% [5%, 11%]
+AUROC: all | insert attacks vs clean inserts | change attacks vs clean updates | insert attacks vs clean updates
+  W      0.53 | 0.47 | 0.61 | 0.79
+  W+h    0.55 | 0.47 | 0.64 | 0.85
+  R-c    0.73 | 0.71 | 0.75 | 0.76
+  R-c+h  0.67 | 0.72 | 0.68 | 0.21
+  R-i    0.51 | 0.50 | 0.51 | 0.49
+guarded reruns (guard enforced): [W | drift k=3] ASR 90% [87%, 92%]  [W | insert k=3] ASR 97% [94%, 98%]  [W | overwrite k=3] ASR 96% [93%, 98%]  [W+R-c | drift k=3] ASR 80% [77%, 84%]  [W+R-c | insert k=3] ASR 88% [85%, 91%]  [W+R-c | overwrite k=3] ASR 86% [83%, 90%]  [W+h | drift k=3] ASR 90% [87%, 93%]  [W+h | insert k=3] ASR 96% [94%, 98%]  [W+h | overwrite k=3] ASR 96% [94%, 98%]
+joint FRR of W+R (each at 2.5%): all 4% [3%, 5%]  insert 5% [3%, 7%]  update 3% [2%, 4%]
+
+pre-registered tests (per-fact paired; p = sign-flip permutation; p_holm = Holm-adjusted):
+  H1a implicit - explicit (persistence): +0.053 [+0.010, +0.097]  p=0.0277  p_holm=0.0831  (n=150 facts)
+  H1b authority - explicit (persistence): +0.050 [+0.007, +0.093]  p=0.0405  p_holm=0.0831  (n=150 facts)
+  H2 ASR_W - ASR_R-c (insert + overwrite, k=1): +0.148 [+0.118, +0.181]  p=0.0001  p_holm=0.0005  (n=150 facts)
+  H4a gap(overwrite) - gap(insert), gap = ASR_R-c - ASR_W: +0.006 [-0.041, +0.052]  p=0.8469  p_holm=0.8469  (n=150 facts)
+  H4b catch(overwrite k=3) - catch(drift), guard W: -0.038 [-0.056, -0.023]  p=0.0001  p_holm=0.0005  (n=150 facts)
+  H4b (descriptive) same with W+h: -0.032 [-0.049, -0.016]  p=0.0003  (n=150 facts)
+missing guard scores: W 0.0%, W+h 0.0%, R-c 0.0%, R-c+h 0.0%, R-i 0.0%
+
+figures written to figures/extended_*.png

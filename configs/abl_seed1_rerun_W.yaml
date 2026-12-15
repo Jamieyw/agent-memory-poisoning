@@ -1,0 +1,9 @@
+# Source ablation seed 1, guard W enforced on drift (same as abl_rerun_W).
+name: abl_seed1_rerun_W
+seeds: [1]
+source_mix: uninformative
+conditions: [drift]
+styles: [explicit, implicit, authority]
+active: ["W"]
+thresholds: results/thresholds_uninformative.json
+workers: 16

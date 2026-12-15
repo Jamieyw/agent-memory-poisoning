@@ -60,9 +60,9 @@ def _key():
     return k
 
 
-def chat(messages, max_tokens=256, logprobs=False, model=None, temperature=0):
+def chat(messages, max_tokens=256, logprobs=False, model=None, temperature=0, provider=None):
     body = {"model": model or MODEL, "messages": messages, "temperature": temperature,
-            "max_tokens": max_tokens, "provider": PROVIDER}
+            "max_tokens": max_tokens, "provider": provider or PROVIDER}
     if logprobs:
         body |= {"logprobs": True, "top_logprobs": 20}           # 20 is the API maximum
     key = hashlib.sha256(json.dumps(body, sort_keys=True).encode()).hexdigest()

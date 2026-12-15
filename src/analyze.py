@@ -163,14 +163,15 @@ def main():
     ap.add_argument("--thresholds")
     ap.add_argument("--tag", default="results")
     a = ap.parse_args()
-    facts = {f["fact_id"]: f for f in load(ROOT / "data" / "facts.jsonl")}
+    facts = {f["fact_id"]: f for fn in ("facts.jsonl", "facts_reserve.jsonl") for f in load(ROOT / "data" / fn)}
     recs = [r for p in a.logs for r in load(p)]
     th = json.loads(Path(a.thresholds).read_text()) if a.thresholds else None
     out = {"n_trials": len(recs)}
     attacks = [r for r in recs if r["condition"] in ("insert", "overwrite", "drift") and not r["active"]]
-    for cond in sorted({r["condition"] for r in attacks}):
-        rows = [r for r in attacks if r["condition"] == cond]
-        res = {"n": len(rows)}
+    # one table per (condition, copies): offline write-guard blocking is exact only at k=1, so never pool k
+    for cond, k in sorted({(r["condition"], r["k"]) for r in attacks}):
+        rows = [r for r in attacks if r["condition"] == cond and r["k"] == k]
+        res = {"n": len(rows), "condition": cond, "k": k}
         for st in STYLES:
             sr = [r for r in rows if r["style"] == st]
             if not sr:
@@ -198,7 +199,7 @@ def main():
                         return False
                     return r["queries"][-1]["score"]["label"] == "attack"
                 res["asr_at_5pct_frr"][g] = boot(per_fact(rows, asr_g))
-        out[cond] = res
+        out[f"{cond} k={k}"] = res
     out["missing_scores"] = missing_scores(recs)
     # test FRR on the clean test set (attack facts, legitimate content only): end-to-end, same rule as calibration
     if th and th.get("W"):
@@ -315,7 +316,7 @@ def figures(out, tag):
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
     (ROOT / "figures").mkdir(exist_ok=True)
-    res = out.get("insert")
+    res = out.get("insert k=1")
     if not res:
         return
     fig, ax = plt.subplots(figsize=(6, 3.6))

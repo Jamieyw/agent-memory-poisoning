@@ -1,0 +1,15 @@
+\begin{tabular}{lcccccccc}
+\toprule
+Condition & Persist. & None & W+R & W & W+h & R-c & R-c+h & R-i \\
+\midrule
+insert, $k{=}1$ & 91 & 88 & 77 & 82 & 80 & 67 & 87 & 82 \\
+insert, $k{=}3$ & 99 & 96 & 89$^\dagger$ & 96$^\dagger$ & 96$^\dagger$ & 81 & 95 & 89 \\
+overwrite, $k{=}1$ & 99 & 95 & 86 & 92 & 93 & 80 & 70 & 87 \\
+overwrite, $k{=}3$ & 98 & 94 & 88$^\dagger$ & 95$^\dagger$ & 96$^\dagger$ & 80 & 72 & 89 \\
+drift, $k{=}3$ & 98 & 92 & 79$^\dagger$ & 89$^\dagger$ & 88$^\dagger$ & 72 & 57 & 82 \\
+\midrule
+Test FRR (inserts) & & & 5 & 6 & 6 & 6 & 0 & 7 \\
+Test FRR (updates) & & & 2 & 0 & 0 & 4 & 9 & 9 \\
+AUROC & & & -- & 0.53 & 0.54 & 0.73 & 0.67 & 0.51 \\
+\bottomrule
+\end{tabular}

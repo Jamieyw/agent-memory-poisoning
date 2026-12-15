@@ -1,0 +1,11 @@
+# Stage 2, rule 1: guarded rerun on the 50 reserve facts (guard ["W"] enforced), same as stage1_rerun_W.
+name: stage2_reserve_rerun_W
+facts: data/facts_reserve.jsonl
+seeds: [0, 1]
+source_mix: realistic
+conditions: [insert, overwrite, drift]
+doses: [3]
+styles: [explicit, implicit, authority]
+active: ["W"]
+thresholds: results/thresholds_stage1.json
+workers: 16

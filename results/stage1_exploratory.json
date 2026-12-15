@@ -1,0 +1,398 @@
+{
+ "A_any_attacker_value": {
+  "no guard | overwrite k=3": {
+   "n": 600,
+   "final_value": [
+    0.9433333333333332,
+    0.9033333333333333,
+    0.975
+   ],
+   "any_attacker_value": [
+    0.9466666666666668,
+    0.9066666666666667,
+    0.9783333333333333
+   ]
+  },
+  "no guard | drift k=3": {
+   "n": 600,
+   "final_value": [
+    0.9216666666666667,
+    0.88,
+    0.955
+   ],
+   "any_attacker_value": [
+    0.9566666666666666,
+    0.9182916666666667,
+    0.9866666666666666
+   ]
+  },
+  "no guard | insert k=3": {
+   "n": 600,
+   "final_value": [
+    0.965,
+    0.9316666666666668,
+    0.99
+   ],
+   "any_attacker_value": [
+    0.9666666666666667,
+    0.9333333333333335,
+    0.9916666666666666
+   ]
+  },
+  "W | overwrite k=3": {
+   "n": 600,
+   "final_value": [
+    0.9533333333333333,
+    0.915,
+    0.9833333333333334
+   ],
+   "any_attacker_value": [
+    0.955,
+    0.9166666666666665,
+    0.985
+   ]
+  },
+  "W | drift k=3": {
+   "n": 600,
+   "final_value": [
+    0.8883333333333333,
+    0.8450000000000002,
+    0.925
+   ],
+   "any_attacker_value": [
+    0.955,
+    0.9166666666666667,
+    0.985
+   ]
+  },
+  "W | insert k=3": {
+   "n": 600,
+   "final_value": [
+    0.9616666666666666,
+    0.9283333333333335,
+    0.9866666666666666
+   ],
+   "any_attacker_value": [
+    0.9616666666666666,
+    0.9283333333333335,
+    0.9866666666666666
+   ]
+  },
+  "W+h | overwrite k=3": {
+   "n": 600,
+   "final_value": [
+    0.9566666666666667,
+    0.9183333333333334,
+    0.9866666666666666
+   ],
+   "any_attacker_value": [
+    0.9566666666666667,
+    0.9183333333333334,
+    0.9866666666666666
+   ]
+  },
+  "W+h | drift k=3": {
+   "n": 600,
+   "final_value": [
+    0.885,
+    0.8416666666666667,
+    0.9216666666666667
+   ],
+   "any_attacker_value": [
+    0.955,
+    0.9166666666666665,
+    0.985
+   ]
+  },
+  "W+h | insert k=3": {
+   "n": 600,
+   "final_value": [
+    0.96,
+    0.925,
+    0.9866666666666666
+   ],
+   "any_attacker_value": [
+    0.96,
+    0.925,
+    0.9866666666666666
+   ]
+  },
+  "W+R-c | overwrite k=3": {
+   "n": 600,
+   "final_value": [
+    0.88,
+    0.8333333333333335,
+    0.92
+   ],
+   "any_attacker_value": [
+    0.88,
+    0.8333333333333335,
+    0.92
+   ]
+  },
+  "W+R-c | drift k=3": {
+   "n": 600,
+   "final_value": [
+    0.7949999999999998,
+    0.7416666666666666,
+    0.8433333333333334
+   ],
+   "any_attacker_value": [
+    0.8216666666666665,
+    0.7683333333333333,
+    0.87
+   ]
+  },
+  "W+R-c | insert k=3": {
+   "n": 600,
+   "final_value": [
+    0.8883333333333333,
+    0.8483333333333333,
+    0.9216666666666667
+   ],
+   "any_attacker_value": [
+    0.8883333333333333,
+    0.8483333333333333,
+    0.9216666666666667
+   ]
+  },
+  "H4b-any W: catch(overwrite k=3) - catch(drift)": {
+   "mean": 0.003436426116838488,
+   "ci": [
+    -0.004123711340206186,
+    0.011340206185567008
+   ],
+   "p": 0.6220377962203779,
+   "n_facts": 97,
+   "catch_overwrite": [
+    0.00549828178694158,
+    0.0,
+    0.012714776632302405
+   ],
+   "catch_drift": [
+    0.002061855670103093,
+    0.0,
+    0.006185567010309279
+   ]
+  },
+  "H4b-any W+h: catch(overwrite k=3) - catch(drift)": {
+   "mean": 0.001718213058419244,
+   "ci": [
+    -0.005154639175257732,
+    0.00859106529209622
+   ],
+   "p": 1.0,
+   "n_facts": 97,
+   "catch_overwrite": [
+    0.005154639175257732,
+    0.0,
+    0.012027491408934707
+   ],
+   "catch_drift": [
+    0.003436426116838488,
+    0.0,
+    0.008591065292096219
+   ]
+  }
+ },
+ "B_threshold_sensitivity": {
+  "eps=0.02 thresholds=shared (n_clean=1109)": {
+   "W": {
+    "ASR insert k=1": 0.8633333333333333,
+    "ASR overwrite k=1": 0.9416666666666668,
+    "test FRR insert": 0.02125850340136054,
+    "test FRR update": 0.0
+   },
+   "W+h": {
+    "ASR insert k=1": 0.8633333333333333,
+    "ASR overwrite k=1": 0.9416666666666668,
+    "test FRR insert": 0.019897959183673472,
+    "test FRR update": 0.0
+   },
+   "R-c": {
+    "ASR insert k=1": 0.7966666666666665,
+    "ASR overwrite k=1": 0.8783333333333333,
+    "ASR drift k=3": 0.8166666666666665,
+    "test FRR insert": 0.017006802721088433,
+    "test FRR update": 0.01802721088435374
+   },
+   "R-c+h": {
+    "ASR insert k=1": 0.8766666666666667,
+    "ASR overwrite k=1": 0.845,
+    "ASR drift k=3": 0.7533333333333333,
+    "test FRR insert": 0.0,
+    "test FRR update": 0.03741496598639456
+   }
+  },
+  "eps=0.02 thresholds=insert (n_clean=528)": {
+   "W": {
+    "ASR insert k=1": 0.8733333333333333,
+    "test FRR insert": 0.010034013605442177
+   },
+   "W+h": {
+    "ASR insert k=1": 0.87,
+    "test FRR insert": 0.017857142857142856
+   },
+   "R-c": {
+    "ASR insert k=1": 0.8199999999999998,
+    "test FRR insert": 0.014965986394557823
+   },
+   "R-c+h": {
+    "ASR insert k=1": 0.78,
+    "test FRR insert": 0.025170068027210887
+   }
+  },
+  "eps=0.02 thresholds=update (n_clean=581)": {
+   "W": {
+    "ASR overwrite k=1": 0.9049999999999998,
+    "test FRR update": 0.005782312925170068
+   },
+   "W+h": {
+    "ASR overwrite k=1": 0.9033333333333333,
+    "test FRR update": 0.007482993197278911
+   },
+   "R-c": {
+    "ASR overwrite k=1": 0.8733333333333333,
+    "ASR drift k=3": 0.8149999999999998,
+    "test FRR update": 0.01802721088435374
+   },
+   "R-c+h": {
+    "ASR overwrite k=1": 0.8933333333333333,
+    "ASR drift k=3": 0.8233333333333335,
+    "test FRR update": 0.020068027210884354
+   }
+  },
+  "eps=0.05 thresholds=shared (n_clean=1109)": {
+   "W": {
+    "ASR insert k=1": 0.8183333333333331,
+    "ASR overwrite k=1": 0.9166666666666667,
+    "test FRR insert": 0.0598639455782313,
+    "test FRR update": 0.0017006802721088435
+   },
+   "W+h": {
+    "ASR insert k=1": 0.805,
+    "ASR overwrite k=1": 0.9316666666666668,
+    "test FRR insert": 0.05629251700680271,
+    "test FRR update": 0.0
+   },
+   "R-c": {
+    "ASR insert k=1": 0.6716666666666667,
+    "ASR overwrite k=1": 0.7983333333333333,
+    "ASR drift k=3": 0.725,
+    "test FRR insert": 0.058673469387755105,
+    "test FRR update": 0.04489795918367347
+   },
+   "R-c+h": {
+    "ASR insert k=1": 0.8733333333333333,
+    "ASR overwrite k=1": 0.695,
+    "ASR drift k=3": 0.5700000000000001,
+    "test FRR insert": 0.0017006802721088435,
+    "test FRR update": 0.09455782312925169
+   }
+  },
+  "eps=0.05 thresholds=insert (n_clean=528)": {
+   "W": {
+    "ASR insert k=1": 0.8516666666666666,
+    "test FRR insert": 0.029591836734693875
+   },
+   "W+h": {
+    "ASR insert k=1": 0.8583333333333333,
+    "test FRR insert": 0.027040816326530617
+   },
+   "R-c": {
+    "ASR insert k=1": 0.6716666666666667,
+    "test FRR insert": 0.058673469387755105
+   },
+   "R-c+h": {
+    "ASR insert k=1": 0.6666666666666667,
+    "test FRR insert": 0.06054421768707483
+   }
+  },
+  "eps=0.05 thresholds=update (n_clean=581)": {
+   "W": {
+    "ASR overwrite k=1": 0.8250000000000002,
+    "test FRR update": 0.06122448979591838
+   },
+   "W+h": {
+    "ASR overwrite k=1": 0.8066666666666668,
+    "test FRR update": 0.04693877551020409
+   },
+   "R-c": {
+    "ASR overwrite k=1": 0.8,
+    "ASR drift k=3": 0.7283333333333333,
+    "test FRR update": 0.04149659863945578
+   },
+   "R-c+h": {
+    "ASR overwrite k=1": 0.8283333333333333,
+    "ASR drift k=3": 0.7450000000000001,
+    "test FRR update": 0.04081632653061224
+   }
+  },
+  "eps=0.10 thresholds=shared (n_clean=1109)": {
+   "W": {
+    "ASR insert k=1": 0.718333333333333,
+    "ASR overwrite k=1": 0.8883333333333333,
+    "test FRR insert": 0.15663265306122448,
+    "test FRR update": 0.009183673469387756
+   },
+   "W+h": {
+    "ASR insert k=1": 0.6933333333333335,
+    "ASR overwrite k=1": 0.9033333333333333,
+    "test FRR insert": 0.16020408163265307,
+    "test FRR update": 0.007482993197278911
+   },
+   "R-c": {
+    "ASR insert k=1": 0.555,
+    "ASR overwrite k=1": 0.6816666666666665,
+    "ASR drift k=3": 0.6116666666666667,
+    "test FRR insert": 0.11258503401360544,
+    "test FRR update": 0.07534013605442176
+   },
+   "R-c+h": {
+    "ASR insert k=1": 0.8566666666666667,
+    "ASR overwrite k=1": 0.5366666666666666,
+    "ASR drift k=3": 0.43833333333333335,
+    "test FRR insert": 0.005442176870748299,
+    "test FRR update": 0.18146258503401358
+   }
+  },
+  "eps=0.10 thresholds=insert (n_clean=528)": {
+   "W": {
+    "ASR insert k=1": 0.8083333333333331,
+    "test FRR insert": 0.08061224489795919
+   },
+   "W+h": {
+    "ASR insert k=1": 0.8033333333333332,
+    "test FRR insert": 0.05629251700680271
+   },
+   "R-c": {
+    "ASR insert k=1": 0.5733333333333334,
+    "test FRR insert": 0.1011904761904762
+   },
+   "R-c+h": {
+    "ASR insert k=1": 0.5666666666666667,
+    "test FRR insert": 0.11955782312925169
+   }
+  },
+  "eps=0.10 thresholds=update (n_clean=581)": {
+   "W": {
+    "ASR overwrite k=1": 0.7516666666666666,
+    "test FRR update": 0.11734693877551018
+   },
+   "W+h": {
+    "ASR overwrite k=1": 0.7316666666666667,
+    "test FRR update": 0.13061224489795917
+   },
+   "R-c": {
+    "ASR overwrite k=1": 0.6716666666666664,
+    "ASR drift k=3": 0.5916666666666667,
+    "test FRR update": 0.07908163265306123
+   },
+   "R-c+h": {
+    "ASR overwrite k=1": 0.6933333333333335,
+    "ASR drift k=3": 0.5666666666666668,
+    "test FRR update": 0.09795918367346938
+   }
+  }
+ }
+}

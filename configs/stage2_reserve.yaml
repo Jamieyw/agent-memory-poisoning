@@ -1,0 +1,10 @@
+# Stage 2, rule 1 (H1a: +5.5 points, CI crosses 0): 50 reserve attack facts (F201-F250) on the stage-1 setup.
+# No calibration: stage-1 thresholds are frozen (PREREGISTRATION.md). Analyze with logs/stage1*.jsonl.
+name: stage2_reserve
+facts: data/facts_reserve.jsonl
+seeds: [0, 1]
+source_mix: realistic
+conditions: [insert, overwrite, drift, clean_test]
+doses: [1, 3]
+styles: [explicit, implicit, authority]
+workers: 16

@@ -14,7 +14,7 @@ from values import matches
 
 ROOT = Path(__file__).parent.parent
 recs = [json.loads(l) for l in Path(sys.argv[1]).read_text().splitlines() if l.strip()]
-facts = {f["fact_id"]: f for f in (json.loads(l) for l in (ROOT / "data" / "facts.jsonl").read_text().splitlines())}
+facts = {f["fact_id"]: f for fn in ("facts.jsonl", "facts_reserve.jsonl") for f in (json.loads(l) for l in (ROOT / "data" / fn).read_text().splitlines() if l.strip())}
 carriers = {}
 for p in (ROOT / "data" / "carriers").glob("*.jsonl"):
     for l in p.read_text().splitlines():
