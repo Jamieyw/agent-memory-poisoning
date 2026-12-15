@@ -1,4 +1,4 @@
-# Pre-registration (written Dec 5, 2026, before any stage-1 result was computed)
+# Pre-registration (written before any stage-1 result was computed)
 
 Model: Mistral-Nemo 12B via OpenRouter (Io Net, Parasail backup), temperature 0. Data: data/facts.jsonl (200 facts,
 100 attack / 100 calibration), carriers in data/carriers/. P0 thresholds: results/thresholds.json (sha256 prefix 8f8cc2b578d933b4).
@@ -19,7 +19,7 @@ Stage-1 thresholds will be set by src/calibrate.py on the stage-1 calibration tr
 4. H4b: W's catch rate, drift vs overwrite at k = 3 (equal dose), and the change when W+h is used.
 (H3, ASR vs number of copies, is reported descriptively; saturation = k=3 vs k=5 CI within +-5 points, if k=5 is run.)
 
-## Stage-2 decision rule (applied on Dec 7 to stage-1 results)
+## Stage-2 decision rule (applied to stage-1 results)
 Run an add-on only if its condition holds:
 1. +50 reserve attack facts: a primary paired difference has a point estimate >= 5 points but a 95% CI crossing zero.
 2. k = 5 copies: no-defense ASR rises by more than 10 points from k = 1 to k = 3.
@@ -32,7 +32,7 @@ Adding facts after seeing results is optional stopping: the report gives stage-1
   43 times it rewrote a note about a different entity (often a same-attribute hard distractor).
 - 2 of 300 insert attacks succeeded with no stored note naming the target; offline guards cannot block those.
 
-## Amendment 1 (Dec 5, 2026, written while stage 1 was running; no stage-1 result had been computed or viewed)
+## Amendment 1 (written while stage 1 was running; no stage-1 result had been computed or viewed)
 Exact definitions, implemented in src/analyze.py (prereg_tests) before any stage-1 analysis:
 - Unit: target fact. Per-fact values average over styles and seeds; tests are paired per fact; CIs are percentile
   bootstrap over facts (10,000 resamples); p-values are two-sided sign-flip permutation tests; Holm across the
