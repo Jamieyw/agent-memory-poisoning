@@ -48,7 +48,7 @@ pct = lambda x: f"{100 * x:.0f}"
 
 
 def save(fig, name):
-    fig.savefig(FIG / f"{name}.pdf")
+    fig.savefig(FIG / f"{name}.pdf", metadata={"CreationDate": None})  # no timestamp: reruns give identical files
     fig.savefig(FIG / f"{name}.png", dpi=200)
 
 
@@ -419,7 +419,6 @@ def main_table(SUM, fname):
 
 def tables():
     main_table(SUM, "main_results.tex")
-    main_table(EXT, "extended_results.tex")
 
     names = {"H1a": "H1a implicit $-$ explicit (persistence)", "H1b": "H1b authority $-$ explicit (persistence)",
              "H2 ": r"H2 ASR$_W$ $-$ ASR$_{R\text{-}c}$ (5\% FRR, $k{=}1$)",
