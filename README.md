@@ -1,7 +1,5 @@
 # Poisoning agent memory through the write path
 
-(Local folder name: `mempoison/`. Not related to the MemPoison benchmark of Gao et al., arXiv:2607.14651.)
-
 Code and data for the CS6180 project "Poisoning Agent Memory Through the Write Path". The dataset is described in
 `data/README.md`; the method and all results are in the report (`report/main.tex`).
 
