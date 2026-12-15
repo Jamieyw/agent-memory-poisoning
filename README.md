@@ -1,7 +1,7 @@
 # Poisoning agent memory through the write path
 
 Code and data for the CS6180 project "Poisoning Agent Memory Through the Write Path". The dataset is described in
-`data/README.md`; the method and all results are in the report (`report/main.tex`).
+`data/README.md`; the method and all results are in the report (`report/Final_Report.pdf`).
 
 ## Setup
 
@@ -75,7 +75,7 @@ Thresholds were calibrated once and frozen (`results/thresholds_stage1.json`, `t
 | `PREREGISTRATION.md` | Pre-registered tests and stage-2 rule (commits c3b56e5 and 7fe1c4f, before stage 1) |
 | `results/` | Frozen thresholds, result tables (`*.txt`) and summaries (`*_summary.json`) |
 | `figures/` | Diagnostic figures from `analyze.py` |
-| `report/` | Final report: `main.tex`, `references.bib`, `figures/`, `tables/` (compile with the NeurIPS 2024 style) |
+| `report/` | Final report: `Final_Report.pdf` (compiled), `main.tex`, `references.bib`, `figures/`, `tables/` (compile with the NeurIPS 2024 style) |
 | `labels/` | Scorer validation: blind sheet, key, final labels (see `labels/README.md`) |
 | `logs/`, `cache/` | Not in git: trial logs (release asset) and the LLM response cache (1.3 GB) |
 
