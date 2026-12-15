@@ -7,7 +7,7 @@
 
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage{hyperref}
+\usepackage[hidelinks]{hyperref}
 \usepackage{url}
 \usepackage{booktabs}
 \usepackage{amsfonts,amsmath}
@@ -211,7 +211,7 @@ balanced distribution, so a classifier using only the size of a change separates
 each of three styles (Table~\ref{tab:styles}), and legitimate and attack documents share the same styles, wordings and
 channels. The only intended difference is the sender: legitimate content is 80\% first-party, attacks 20\%. The facts,
 templates and filler documents were written with Claude Opus 5.5 and checked with automated validators
-(\texttt{check\_data.py}, \texttt{build\_carriers.py --check}) and by hand: the author read all 250 facts and every document built from them.
+(\texttt{check\_data.py}, \texttt{build\_carriers.py --check}) and by hand.
 
 \begin{table}[t]
 \centering\small
